@@ -1,0 +1,76 @@
+{
+  "id": "55",
+  "slug": "bugatti-type-55-super-sport-1933",
+  "title": "Bugatti Type 55 Super Sport 1933",
+  "make": "Bugatti",
+  "model": "Type 55 Super Sport",
+  "year": 1933,
+  "country": "France",
+  "gallery": "Vitesse",
+  "station": 7,
+  "gallery_seq": 23,
+  "descr": "Serial No. 55211: Eight-cylinder in-line engine, twin overhead camshafts, two valves per cylinder, Roots-type supercharger, 2970 cc, 135 hp at 5500 rpm.",
+  "thumbnail": "/thumbs/bugatti-type-55-super-sport-1933.webp",
+  "facts": [
+    "HEADLINE — “A Bugatti Grand Prix car that has been house-trained” (-Tony Hogg, R&T).",
+    "FACTS — A supercharged Grand Prix engine made this ideal for sports racing — 99 mph in 1/4 mile and 0-60 mph under 13 seconds.",
+    "STORIES — Bugatti trademark “horseshoe”-shaped grills evolved from an egg-shape, an homage to Ettore’s father Carlo, a renowned furniture and jewelry craftsman who felt the oval was the perfect form.",
+    "DESIGN/AESTHETICS — Ettore’s son Jean Bugatti penned this body in his early 20s. It’s a cut above the rival Alfa Romeo 8C 2300; note the bright work (especially the swooping billeted front axle), the embossed highlights on body panels, and curves everywhere.",
+    "INSIGHT — (1) Cast aluminum spoked wheels not only looked good but were performance enhancements: Canted spokes pulled air over brake backing plates, which themselves were fresh drums when tires changed. (2) Wiring through body screws was a safety practice from aviation. - NOTE: 28 survive of 38 built (not “28 built” as on text panel)."
+  ],
+  "dash_photos": [
+    "cars/bugatti-type-55-super-sport-1933/dash/20150611-170807105-ios.jpg",
+    "cars/bugatti-type-55-super-sport-1933/dash/bugatti-55-hoods-up.jpeg",
+    "cars/bugatti-type-55-super-sport-1933/dash/dashboard-controls-page-19.png",
+    "cars/bugatti-type-55-super-sport-1933/dash/revs-open-hoods-bullet-points-page-19.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/bugatti-type-55-super-sport-1933/photos/28d-t54-at-1950-watkins-glen.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Bugatti Type 55 1933",
+      "category": "AdoptaCar",
+      "path": "cars/bugatti-type-55-super-sport-1933/articles/adoptacar/bugatti-type-55-1933.pdf"
+    },
+    {
+      "title": "25 Creation of the Type 55",
+      "category": "History",
+      "path": "cars/bugatti-type-55-super-sport-1933/articles/history/25-creation-of-the-type-55.jpg"
+    },
+    {
+      "title": "25B T55 Specs 1",
+      "category": "History",
+      "path": "cars/bugatti-type-55-super-sport-1933/articles/history/25b-t55-specs-1.jpg"
+    },
+    {
+      "title": "25C T55 specs 2",
+      "category": "History",
+      "path": "cars/bugatti-type-55-super-sport-1933/articles/history/25c-t55-specs-2.jpg"
+    },
+    {
+      "title": "55 History of T55211",
+      "category": "History",
+      "path": "cars/bugatti-type-55-super-sport-1933/articles/history/55-history-of-t55211.jpg"
+    },
+    {
+      "title": "Bugatti Type 55",
+      "category": "History",
+      "path": "cars/bugatti-type-55-super-sport-1933/articles/history/bugatti-type-55.pdf"
+    },
+    {
+      "title": "2023 February Mythbusters Bugatti 55 and Miller 91 Wharton",
+      "category": "TappetClatter",
+      "path": "cars/bugatti-type-55-super-sport-1933/articles/tappetclatter/2023-february-mythbusters-bugatti-55-and-miller-91-wharton.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_78",
+      "category": "Training Material",
+      "path": "cars/bugatti-type-55-super-sport-1933/articles/training-material/training-manual-may-2014-page-78.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1933-bugatti-type-55/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103329"
+  }
+}

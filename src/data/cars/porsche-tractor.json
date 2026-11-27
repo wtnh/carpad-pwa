@@ -1,0 +1,28 @@
+{
+  "title": "Porsche Tractor",
+  "make": "Porsche",
+  "model": "RS-60 Spyder",
+  "year": 1960,
+  "country": "Germany",
+  "station": 11,
+  "gallery_seq": 5,
+  "gallery": "Porsche",
+  "thumbnail": "",
+  "descr": "Serial No. 718-041 Flat-four air-cooled engine, mounted midship, twin overhead camshafts, 1697 cc, 170 hp at 7800 rpm",
+  "facts": [
+    "HEADLINE — The Porsche that fully got Enzo Ferrari’s attention.",
+    "FACTS — Rules changes led to enough of a modification to the 718 to warrant a name change from the RSK to the RS-60, with 19 made.",
+    "STORIES — Jo Bonnier and Hans Hermann took this car to the overall win at the 1960 Targa Florio, one of Porsche’s first big wins. RS-60s won seven other 1960 World Sportscar Championship races, including Sebring, but lost the 1960 manufacturer’s championship to Ferrari in a tie-break.",
+    "DESIGN & AESTHETICS — The FIA’s “road-worthiness” rule changes forced a high windscreen, folding top and rear “luggage” space be added to the car — but the new rules also allowed for an increase in engine displacement over the previous 718 RSK’s 1,498cc. Other changes included a wider space frame chassis and trailing arms added to the wishbone rear suspension.",
+    "NON-OBVIOUS INSIGHT — While Hans Hermann co-drove this car to win gold at the 1960 Targa Florio, he also scored a bronze by co-driving the third place RS-60."
+  ],
+  "dash_photos": [],
+  "gallery_photos": [],
+  "slug": "porsche-tractor",
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1960-porsche-rs-60/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103252"
+  },
+  "id": "9",
+  "articles": []
+}

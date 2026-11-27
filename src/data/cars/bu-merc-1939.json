@@ -1,0 +1,52 @@
+{
+  "id": "64",
+  "slug": "bu-merc-1939",
+  "title": "Bu-Merc 1939",
+  "make": "Bu-Merc",
+  "model": "Racing Sports Car",
+  "year": 1939,
+  "country": "United States",
+  "gallery": "Vitesse",
+  "station": 7,
+  "gallery_seq": 28,
+  "descr": "Serial No. 33409938: Eight-cylinder in-line overhead valve engine, 320 inches (5245 cc).",
+  "thumbnail": "/thumbs/bu-merc-1939.webp",
+  "facts": [
+    "HEADLINE — This car helped build the foundation of modern sports car racing in the US.",
+    "FACTS — Briggs Cunningham’s first attempt at building a sports car, albeit a “hot rod”, and a portent of his later efforts in designing and building race cars.",
+    "STORIES — This raced in events of the Auto Racing Club of America, created by C. Miles and Sam Collier prior to WWII. Post-war ARCA morphed into the Sports Car Club of America.",
+    "DESIGN/AESTHETICS — “Bu-Merc” name comes from Briggs’ melding of a 1939 Buick Century engine and chassis with a wrecked Mercedes SS body. The modified engine was shifted down and back, and the rear suspension features an early use of coil springs.",
+    "INSIGHT — This car ran in the 1948 and ‘49 Watkins Glen Grand Prix, finishing 2nd and 3rd respectively."
+  ],
+  "dash_photos": [
+    "cars/bu-merc-1939/dash/20150324-173711187-ios.jpg",
+    "cars/bu-merc-1939/dash/dashboard-controls-page-20.png"
+  ],
+  "gallery_photos": [
+    "cars/bu-merc-1939/photos/618729-1000-0-2x.jpg",
+    "cars/bu-merc-1939/photos/body-development-rear.jpg",
+    "cars/bu-merc-1939/photos/body-development.jpg",
+    "cars/bu-merc-1939/photos/world-fair-1940.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Bu-Merc 1939",
+      "category": "AdoptaCar",
+      "path": "cars/bu-merc-1939/articles/adoptacar/bu-merc-1939.pdf"
+    },
+    {
+      "title": "Bu-Merc",
+      "category": "TappetClatter",
+      "path": "cars/bu-merc-1939/articles/tappetclatter/bu-merc.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_82",
+      "category": "Training Material",
+      "path": "cars/bu-merc-1939/articles/training-material/training-manual-may-2014-page-82.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1939-bu-merc/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103333"
+  }
+}

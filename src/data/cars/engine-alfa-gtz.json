@@ -1,0 +1,30 @@
+{
+  "id": "48",
+  "slug": "engine-alfa-gtz",
+  "title": "Engine Alfa GTZ",
+  "make": "Engine",
+  "model": "",
+  "year": null,
+  "country": "",
+  "gallery": "",
+  "station": 11,
+  "gallery_seq": 999,
+  "descr": "",
+  "thumbnail": "/thumbs/engine-alfa-gtz.webp",
+  "facts": [
+    "{",
+    "Alfa Romeo GTZ 1963",
+    "In-Line 4 Cyl twin Overhead Cam 1570cc",
+    "Originally released in 1963 the engine developed 112 hp. By 1964 with tuning it was up to 165 hp.",
+    "}"
+  ],
+  "dash_photos": [
+    "cars/engine-alfa-gtz/dash/engines-pages-page-17.jpeg"
+  ],
+  "gallery_photos": [],
+  "articles": [],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

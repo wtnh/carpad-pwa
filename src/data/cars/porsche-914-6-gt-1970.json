@@ -1,0 +1,66 @@
+{
+  "id": "17",
+  "slug": "porsche-914-6-gt-1970",
+  "title": "Porsche 914-6 GT 1970",
+  "make": "Porsche",
+  "model": "914/6 GT",
+  "year": 1970,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 22,
+  "descr": "Serial No. 9140432542 Flat-six air-cooled engine, mounted midship, single overhead camshaft, 1991 cc, 210 hp at 8000 rpm.",
+  "thumbnail": "/thumbs/porsche-914-6-gt-1970.webp",
+  "facts": [
+    "HEADLINE — A joint venture between Porsche and Volkswagen.",
+    "FACTS — This 914/6 GT represented a race-prepped version, with 32 built. The GT debuted at 1970 Le Mans where it won class and finished 6th overall behind 917s and Ferraris.",
+    "STORIES — The car was something of a failure in Europe, with the 4-cylinder version seen as  underpowered when sold at Porsche dealers or expensive at VW dealers. But, in the US both versions sold as Porsches at Porsche dealers, becoming a hot seller with over 118,000 sold with the “entry-level” 4-cyl. engine, and 3,300 sold with the robust 6-cyl.",
+    "DESIGN & AESTHETICS — Porsche and VW developed a model that both could market,  satisfying the needs to replace Porsche’s 4-cyl. 912 and VW’s Karmann-Ghia. The 914 shared a body across both companies, with brand-specific engines (the 4-cyl. for VW and the 6-cyl. for Porsche).",
+    "NON-OBVIOUS INSIGHT — Miles Collier raced this car in the early 1980s."
+  ],
+  "dash_photos": [
+    "cars/porsche-914-6-gt-1970/dash/dashboard-controls-page-95.png",
+    "cars/porsche-914-6-gt-1970/dash/porsche-914-engine-900x600.jpg",
+    "cars/porsche-914-6-gt-1970/dash/engines-pages-901-22.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/porsche-914-6-gt-1970/photos/1970-marathon-de-la-route-2.jpg",
+    "cars/porsche-914-6-gt-1970/photos/1970-marathon-de-la-route-6-1.jpg",
+    "cars/porsche-914-6-gt-1970/photos/1970-marathon-de-la-route-6.jpg",
+    "cars/porsche-914-6-gt-1970/photos/1970-marathon-de-la-route.jpg",
+    "cars/porsche-914-6-gt-1970/photos/2012-051worn-1970-b3-2-2-0004-full.jpg",
+    "cars/porsche-914-6-gt-1970/photos/2012-051worn-1970-b3-2-2-0020-full.jpg",
+    "cars/porsche-914-6-gt-1970/photos/2012-051worn-1970-b3-2-6-0012-full.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Porsche 914 6 GT 1970",
+      "category": "AdoptaCar",
+      "path": "cars/porsche-914-6-gt-1970/articles/adoptacar/porsche-914-6-gt-1970.pdf"
+    },
+    {
+      "title": "PORSCHE 914 6 GT TC Feb 2008",
+      "category": "History",
+      "path": "cars/porsche-914-6-gt-1970/articles/history/porsche-914-6-gt-tc-feb-2008.pdf"
+    },
+    {
+      "title": "porsche 914-6  1970 Race History",
+      "category": "History",
+      "path": "cars/porsche-914-6-gt-1970/articles/history/porsche-914-6-1970-race-history.pdf"
+    },
+    {
+      "title": "Porsche 914 TC Feb 2008",
+      "category": "TappetClatter",
+      "path": "cars/porsche-914-6-gt-1970/articles/tappetclatter/porsche-914-tc-feb-2008.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_163",
+      "category": "Training Materials",
+      "path": "cars/porsche-914-6-gt-1970/articles/training-materials/training-manual-may-2014-page-163.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1970-porsche-9146-gt/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103268"
+  }
+}

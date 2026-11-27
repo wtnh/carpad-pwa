@@ -1,0 +1,71 @@
+{
+  "id": "46",
+  "slug": "miller-1924",
+  "title": "Miller 1924",
+  "make": "Miller",
+  "model": "122/91 Board Track Racer",
+  "year": 1924,
+  "country": "United States",
+  "gallery": "Revs",
+  "station": 9,
+  "gallery_seq": 6,
+  "descr": "Serial No.?: Eight-cylinder in-line engine, double overhead camshafts, supercharged",
+  "thumbnail": "/thumbs/miller-1924.webp",
+  "facts": [
+    "HEADLINE — The dominant American racer of the 20s & 30s.",
+    "FACTS — Various cars with Miller/Offenhauser/Meyer-Drake motors won a total of 39 Indy 500s between 1922 and 1976.",
+    "STORIES — California carburetor and SOHC engine builder Harry Miller was asked to work on one of the first four DOHC Peugeot engines — and subsequently designed his own version! Miller machinist Fred Offenhauser acquired the business and the engine he improved on went on to dominate Indy car racing into the 1950s. Meyer-Drake was next to develop the design into the 70’s Turbo era.",
+    "DESIGN & AESTHETICS — This car is a rear-drive version made for high-speed wooden board tracks, two-dozen of which saw fast, dangerous but short-lived success in America. The car is tall and thin — only 18 inches wide, the width of the motor — to slice through the air at high speed. The engine air intake is in the cockpit. It uses a centrifugal supercharger, mounted on the firewall, and pressurized carburation for more power.",
+    "NON-OBVIOUS INSIGHT — Regarded as one of the greatest racing engineers of the 20th Century, Miller left school early and never had formal engineering training. After bankruptcy and selling out to Fred Offenhauser, Miller became a partner with Preston Tucker in Tucker’s pre-WWII pursuits."
+  ],
+  "dash_photos": [
+    "cars/miller-1924/dash/dashboard-controls-page-73.png",
+    "cars/miller-1924/dash/img-1277.jpg",
+    "cars/miller-1924/dash/img-1278.jpg",
+    "cars/miller-1924/dash/miller-board-track-car-1924-page-1.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/miller-1924/photos/boyle-special-1926.jpg"
+  ],
+  "articles": [
+    {
+      "title": "1927 Info Booklet Harry Miller Engines",
+      "category": "History",
+      "path": "cars/miller-1924/articles/history/1927-info-booklet-harry-miller-engines.pdf"
+    },
+    {
+      "title": "Miller-Offen-engine history SCI 10-1955",
+      "category": "History",
+      "path": "cars/miller-1924/articles/history/miller-offen-engine-history-sci-10-1955.pdf"
+    },
+    {
+      "title": "The Miller - Chip Halverson ",
+      "category": "History",
+      "path": "cars/miller-1924/articles/history/the-miller-chip-halverson.pdf"
+    },
+    {
+      "title": "2023 February Mythbusters Bugatti 55 and Miller 91 Wharton",
+      "category": "TappetClatter",
+      "path": "cars/miller-1924/articles/tappetclatter/2023-february-mythbusters-bugatti-55-and-miller-91-wharton.pdf"
+    },
+    {
+      "title": "TAPPET Nov 2024 Board Track Hauser (1)",
+      "category": "TappetClatter",
+      "path": "cars/miller-1924/articles/tappetclatter/tappet-nov-2024-board-track-hauser-1.pdf"
+    },
+    {
+      "title": "TAPPET Nov 2024 Board Track Hauser",
+      "category": "TappetClatter",
+      "path": "cars/miller-1924/articles/tappetclatter/tappet-nov-2024-board-track-hauser.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_122",
+      "category": "Training Material",
+      "path": "cars/miller-1924/articles/training-material/training-manual-may-2014-page-122.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1924-miller/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103281"
+  }
+}

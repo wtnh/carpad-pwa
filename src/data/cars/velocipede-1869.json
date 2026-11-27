@@ -1,0 +1,41 @@
+{
+  "id": "150",
+  "slug": "velocipede-1869",
+  "title": "Velocipede 1869",
+  "make": "Velocipede",
+  "model": "",
+  "year": null,
+  "country": "",
+  "gallery": "",
+  "station": 11,
+  "gallery_seq": 999,
+  "descr": "",
+  "thumbnail": "/thumbs/velocipede-1869.webp",
+  "facts": [
+    "{",
+    "Direct pedal drive on front wheel, twist grip rear wheel brake.",
+    "Real beginning of personal mobility.",
+    "Improved version of 1817 Hobby Horse.",
+    "More distance covered more efficiently with driven wheel.",
+    "Built by Michaux, Paris & Olivier brothers.",
+    "Pedals & spring improved control & ride.",
+    "Nicknamed the Bone Shaker from its harsh ride (see iron-shod wheels).",
+    "}"
+  ],
+  "dash_photos": [],
+  "gallery_photos": [
+    "cars/velocipede-1869/photos/pierre-lallemant-1870.jpg",
+    "cars/velocipede-1869/photos/velociped.png"
+  ],
+  "articles": [
+    {
+      "title": "Training Manual (May 2014)_Page_33",
+      "category": "History",
+      "path": "cars/velocipede-1869/articles/history/training-manual-may-2014-page-33.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

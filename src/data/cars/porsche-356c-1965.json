@@ -1,0 +1,61 @@
+{
+  "id": "98",
+  "slug": "porsche-356c-1965",
+  "title": "Porsche 356C 1965",
+  "make": "Porsche",
+  "model": "356C 1600SC Coupe",
+  "year": 1965,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 11,
+  "gallery_seq": 11,
+  "descr": "Serial No. 221877: Flat-four air-cooled pushrod engine, rear-mounted, 1582 cc, 95 hp at 5800 rpm.",
+  "thumbnail": "/thumbs/porsche-356c-1965.webp",
+  "facts": [
+    "HEADLINE — The end of an era.",
+    "FACTS — This was one of the last 356s produced. It was a custom order with many extras, including a gas-fueled cabin heater and limited-slip differential, and deletions of things like the front badge and radio.",
+    "STORIES — Ferry and Louise Porsche started 356 production in 1948 hoping to sell 5,000 cars over five years. By the end of the 356’s 17-year run, over 76,000 were sold, a third of them in America.",
+    "DESIGN & AESTHETICS — Disc brakes now replaced drum brakes, and the 1600 cc pushrod engine was the highest displacement of the series that started off 30% smaller.",
+    "NON-OBVIOUS INSIGHT — The only car in the Miles Collier Collection that’s a “one-owner” (it was Mr. Collier’s high school graduation present)."
+  ],
+  "dash_photos": [
+    "cars/porsche-356c-1965/dash/dashboard-controls-page-83.png",
+    "cars/porsche-356c-1965/dash/hoods-off-training-6-15-revised-page-23.jpeg",
+    "cars/porsche-356c-1965/dash/porsche-356-c-engine-900x600.jpg",
+    "cars/porsche-356c-1965/dash/revs-open-hoods-bullet-points-page-6.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/porsche-356c-1965/photos/janis-joplin-s-1965-porsche-356-c-goes-under-the-hammer-get-it-while-you-can-photo-gallery-15.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Porsche 356C - Adopt-a-Car by Bob Graham",
+      "category": "AdoptaCar",
+      "path": "cars/porsche-356c-1965/articles/adoptacar/porsche-356c-adopt-a-car-by-bob-graham.pdf"
+    },
+    {
+      "title": "Charlie Porsche the last 356  Ludvigsen",
+      "category": "History",
+      "path": "cars/porsche-356c-1965/articles/history/charlie-porsche-the-last-356-ludvigsen.pdf"
+    },
+    {
+      "title": "History by MC (1)",
+      "category": "History",
+      "path": "cars/porsche-356c-1965/articles/history/history-by-mc-1.pdf"
+    },
+    {
+      "title": "Porsche 356 TC Apr2016",
+      "category": "TappetClatter",
+      "path": "cars/porsche-356c-1965/articles/tappetclatter/porsche-356-tc-apr2016.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_156",
+      "category": "Training Materials",
+      "path": "cars/porsche-356c-1965/articles/training-materials/training-manual-may-2014-page-156.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1965-porsche-356c/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103261"
+  }
+}

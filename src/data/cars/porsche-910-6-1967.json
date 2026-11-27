@@ -1,0 +1,76 @@
+{
+  "id": "19",
+  "slug": "porsche-910-6-1967",
+  "title": "Porsche 910-6 1967",
+  "make": "Porsche",
+  "model": "910/6",
+  "year": 1967,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 15,
+  "descr": "Serial No. 910 007 Flat-six air-cooled engine, single overhead camshaft, fuel injected, 1991 cc, 220 hp at 8000 rpm.",
+  "thumbnail": "/thumbs/porsche-910-6-1967.webp",
+  "facts": [
+    "HEADLINE — A significant improvement on the 906.",
+    "FACTS — This car won the “home soil” 1967 Nürburgring 1000km, a significant point of pride for Porsche.",
+    "STORIES — Ferdinand Piëch’s laser-focus on lightness led to replacing the 906’s 5-lug 15” wheels with center-hub 13” magnesium wheels, and even thinner plexiglas bodies.",
+    "DESIGN & AESTHETICS — The suspension was improved from the 906, with longitudinal thrust struts in the rear, thrust struts and wishbones in the front, and coil-over springs and dampers. The flat-six motor added dual coil transistor ignition, with Bosch fuel injection below throttle slides.",
+    "NON-OBVIOUS INSIGHT — Less than 30 were built. Shorter and lighter than the preceding 906, this made for better competition with the Ford GT40 and Ferrari prototypes in WSC racing."
+  ],
+  "dash_photos": [
+    "cars/porsche-910-6-1967/dash/0158058dbe8e3798955c4976385dab81732df875f7.jpg",
+    "cars/porsche-910-6-1967/dash/dashboard-controls-page-92.png",
+    "cars/porsche-910-6-1967/dash/hoods-off-training-6-15-revised-page-24.jpeg",
+    "cars/porsche-910-6-1967/dash/porsche-910-engine-900x600.jpg",
+    "cars/porsche-910-6-1967/dash/revs-open-hoods-bullet-points-page-7.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/porsche-910-6-1967/photos/1967-1000-km-nu-rburgring-udo-schu-tz-joe-buzzetta-porsche-typ-910.jpg",
+    "cars/porsche-910-6-1967/photos/20150120-150327048-ios.jpg",
+    "cars/porsche-910-6-1967/photos/porsche-910-6-002.jpg",
+    "cars/porsche-910-6-1967/photos/porsche-910-6-02.jpg",
+    "cars/porsche-910-6-1967/photos/porsche-910-6-03.jpg"
+  ],
+  "articles": [
+    {
+      "title": "910 Race Record 1967-1970",
+      "category": "History",
+      "path": "cars/porsche-910-6-1967/articles/history/910-race-record-1967-1970.pdf"
+    },
+    {
+      "title": "Porsche 910 history - What's in a name",
+      "category": "History",
+      "path": "cars/porsche-910-6-1967/articles/history/porsche-910-history-what-s-in-a-name.pdf"
+    },
+    {
+      "title": "Porsche 910-6 1967",
+      "category": "History",
+      "path": "cars/porsche-910-6-1967/articles/history/porsche-910-6-1967.pdf"
+    },
+    {
+      "title": "Porsche 910",
+      "category": "History",
+      "path": "cars/porsche-910-6-1967/articles/history/porsche-910.pdf"
+    },
+    {
+      "title": "Rob Semmeling - Porsche_910-007_Revs",
+      "category": "History",
+      "path": "cars/porsche-910-6-1967/articles/history/rob-semmeling-porsche-910-007-revs.pdf"
+    },
+    {
+      "title": "porsche 910-6  1967 Race History",
+      "category": "History",
+      "path": "cars/porsche-910-6-1967/articles/history/porsche-910-6-1967-race-history.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_157",
+      "category": "Training Materials",
+      "path": "cars/porsche-910-6-1967/articles/training-materials/training-manual-may-2014-page-157.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1967-porsche-9106/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103259"
+  }
+}

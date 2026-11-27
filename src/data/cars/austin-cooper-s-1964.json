@@ -1,0 +1,62 @@
+{
+  "id": "96",
+  "slug": "austin-cooper-s-1964",
+  "title": "Austin Cooper S 1964",
+  "make": "Austin",
+  "model": "Cooper S",
+  "year": 1964,
+  "country": "Great Britain",
+  "gallery": "Automobility",
+  "station": 11,
+  "gallery_seq": 13,
+  "descr": "Serial No. CA2S7L563020: Four-cylinder in-line overhead valve engine. 1278cc (78 cu. in.). Horsepower: 78 bhp @ 6000 rpm.",
+  "thumbnail": "/thumbs/austin-cooper-s-1964.webp",
+  "facts": [
+    "One of the most iconic compact cars of the 1960s.",
+    "Born of 1956 Suez Canal Crisis and resulting fuel shortages and high taxes, as well as the tight confines of urban London.",
+    "The first production car with transverse engine and stacked gearbox.",
+    "Sir Alec Issigonis designed car around the passenger compartment, then kept the rest of the car as compact as possible. Efficient space utilization means 80% of the car’s volume is its interior.",
+    "Sharp handling led to adaptations for racing. This car is the Cooper S model, the high performance Mini.",
+    "6.5 million units built in 18 body styles over 42 years (before BMW acquired the rights to the name in the early 2000s and created their own version).",
+    "Inspired by this car, Mary Quant named her trendsetting ‘60s fashion design the mini skirt."
+  ],
+  "dash_photos": [
+    "cars/austin-cooper-s-1964/dash/20151029-172001345-ios.jpg",
+    "cars/austin-cooper-s-1964/dash/dashboard-controls-page-8.png"
+  ],
+  "gallery_photos": [
+    "cars/austin-cooper-s-1964/photos/austin-mini-cooper-1.jpg",
+    "cars/austin-cooper-s-1964/photos/austin-mini-cooper-4.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Mini Giants - Tom Carlstrom ",
+      "category": "History",
+      "path": "cars/austin-cooper-s-1964/articles/history/mini-giants-tom-carlstrom.pdf"
+    },
+    {
+      "title": "Mini Happy Returns CarDriver 8-1989",
+      "category": "History",
+      "path": "cars/austin-cooper-s-1964/articles/history/mini-happy-returns-cardriver-8-1989.pdf"
+    },
+    {
+      "title": "The Mini at 60 The Automobile 6-2019",
+      "category": "History",
+      "path": "cars/austin-cooper-s-1964/articles/history/the-mini-at-60-the-automobile-6-2019.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_46",
+      "category": "History",
+      "path": "cars/austin-cooper-s-1964/articles/history/training-manual-may-2014-page-46.jpeg"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_46",
+      "category": "Training Materials",
+      "path": "cars/austin-cooper-s-1964/articles/training-materials/training-manual-may-2014-page-46.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1964-austin/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103240"
+  }
+}

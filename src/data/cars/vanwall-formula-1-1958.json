@@ -1,0 +1,73 @@
+{
+  "id": "84",
+  "slug": "vanwall-formula-1-1958",
+  "title": "Vanwall Formula 1 1958",
+  "make": "Vanwall",
+  "model": "Formula 1",
+  "year": 1958,
+  "country": "Great Britain",
+  "gallery": "Revs",
+  "station": 10,
+  "gallery_seq": 16,
+  "descr": "Serial No. VW5/11: Four-cylinder in-line engine, twin overhead camshafts, fuel injected, 2490 cc, 262 hp at 7500 rpm.",
+  "thumbnail": "/thumbs/vanwall-formula-1-1958.webp",
+  "facts": [
+    "HEADLINE — The last winning front-engine car in F1.",
+    "FACTS — Vanwall was the first British constructor to be crowned F1 champion. But Ferrari’s Mike Hawthorn won the 1958 driver’s crown, by a single point over Vanwall’s Stirling Moss.",
+    "STORIES — Tony Vanderwell was originally with B.R.M. in the late-40s, but soured on their stubborn and unsuccessful “all-British components” approach. His F1 car would be sourced from the best parts from around the world.",
+    "DESIGN & AESTHETICS — The aerodynamic design was by Frank Costin and chassis by Colin Chapman. The engine was based on coupled Norton motorcycle engines, which used the Thin Wall Bearing that Vanderwell manufactured.",
+    "NON-OBVIOUS INSIGHT — The low drag body with a small frontal area was made of lightweight magnesium, a flammable solid that can ignite at relatively low temperatures. That body is carefully stored elsewhere at Revs, and this is an aluminum body for display and exercise purposes."
+  ],
+  "dash_photos": [
+    "cars/vanwall-formula-1-1958/dash/20150311-191803463-ios.jpg",
+    "cars/vanwall-formula-1-1958/dash/20160618-140753071-ios.jpg",
+    "cars/vanwall-formula-1-1958/dash/dashboard-controls-page-112.png"
+  ],
+  "gallery_photos": [
+    "cars/vanwall-formula-1-1958/photos/1956-silverstone-moss-mrvandervell-chapman-with-trophy-page-1.png",
+    "cars/vanwall-formula-1-1958/photos/1958-morroco-gp-head-on-view-on-trackl.jpg",
+    "cars/vanwall-formula-1-1958/photos/20150811-165859280-ios.jpg",
+    "cars/vanwall-formula-1-1958/photos/gpl-1958-moroccan-gp-moss-vanwall-first-nose-damage.jpg"
+  ],
+  "articles": [
+    {
+      "title": "The Valiant Vanwalls  Ludvigsen",
+      "category": "History",
+      "path": "cars/vanwall-formula-1-1958/articles/history/the-valiant-vanwalls-ludvigsen.pdf"
+    },
+    {
+      "title": "VANWALL TC Oct 2008 by Doug Nye",
+      "category": "History",
+      "path": "cars/vanwall-formula-1-1958/articles/history/vanwall-tc-oct-2008-by-doug-nye.pdf"
+    },
+    {
+      "title": "Vanwall in Formula 1 - CollierAutoMedia May 2019",
+      "category": "History",
+      "path": "cars/vanwall-formula-1-1958/articles/history/vanwall-in-formula-1-collierautomedia-may-2019.pdf"
+    },
+    {
+      "title": "vanwall 1958 Race History",
+      "category": "History",
+      "path": "cars/vanwall-formula-1-1958/articles/history/vanwall-1958-race-history.pdf"
+    },
+    {
+      "title": "Vanwall - Mark Kregg - Jan 2020",
+      "category": "TappetClatter",
+      "path": "cars/vanwall-formula-1-1958/articles/tappetclatter/vanwall-mark-kregg-jan-2020.pdf"
+    },
+    {
+      "title": "Vanwall TC Oct 2008",
+      "category": "TappetClatter",
+      "path": "cars/vanwall-formula-1-1958/articles/tappetclatter/vanwall-tc-oct-2008.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_130",
+      "category": "Training Materials",
+      "path": "cars/vanwall-formula-1-1958/articles/training-materials/training-manual-may-2014-page-130.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1958-vanwall/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103290"
+  }
+}

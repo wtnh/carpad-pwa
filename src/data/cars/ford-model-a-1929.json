@@ -1,0 +1,39 @@
+{
+  "id": "145",
+  "slug": "ford-model-a-1929",
+  "title": "Ford Model A 1929",
+  "make": "Ford",
+  "model": "Model A",
+  "year": 1929,
+  "country": "USA",
+  "gallery": "Shop",
+  "station": 11,
+  "gallery_seq": 4,
+  "descr": "4cyl in-line, 200.5 cu.in., 40hp, 3 speed Trans, 4 wheel Mechanical brakes, 2,050 lb, 65mph Top Speed, Cost $400 (roadster)to $1,400 (TownCar)",
+  "thumbnail": "/thumbs/ford-model-a-1929.webp",
+  "facts": [
+    "HEADLINE — The car that saved Ford Motor Company.",
+    "FACTS — The Model A was available in over 30 different model types, with costs ranging from $460 for the roadster to $1400 for a Town Car. Nearly 5 million were built between 1928 to ‘32.",
+    "STORIES — By 1927 the Ford Model T had been in production for for nearly two decades and had become outmoded and outclassed. Ford waited too late to come up with the next model, and had to close its factories world-wide to retool to this model. Thanks to a massive advertising blitz — and limited availability at first — the car started out as a status symbol, adding to the buzz.",
+    "DESIGN & AESTHETICS — Improvements over the “T” included a motor twice as powerful, a conventional clutch and pedal arrangement, slightly longer wheelbase, higher curb weight, hydraulic shock absorbers, water pump, safety glass, speedometer and rear view mirror. Henry Ford didn’t care about styling, but came to realize it helped sell cars and let son Edsel design the “A”.",
+    "NON-OBVIOUS INSIGHT — The Model A was the last car with a manual spark advance. It was retained, on the steering wheel, where Ford figured Model T owners already were used to finding it."
+  ],
+  "dash_photos": [
+    "cars/ford-model-a-1929/dash/img-0119.jpg"
+  ],
+  "gallery_photos": [
+    "cars/ford-model-a-1929/photos/img-0399.jpg",
+    "cars/ford-model-a-1929/photos/img-0543.jpg"
+  ],
+  "articles": [
+    {
+      "title": "1929 Ford Model A-Revised",
+      "category": "History",
+      "path": "cars/ford-model-a-1929/articles/history/1929-ford-model-a-revised.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

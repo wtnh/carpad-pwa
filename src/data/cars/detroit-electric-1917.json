@@ -1,0 +1,45 @@
+{
+  "id": "42",
+  "slug": "detroit-electric-1917",
+  "title": "Detroit Electric 1917",
+  "make": "Detroit",
+  "model": "",
+  "year": null,
+  "country": "",
+  "gallery": "",
+  "station": 11,
+  "gallery_seq": 999,
+  "descr": "",
+  "thumbnail": "/thumbs/detroit-electric-1917.webp",
+  "facts": [
+    "{",
+    "Detroit Electric 68-B 1917/1935",
+    "Vin 193503 Electric motor developing ?? HP",
+    "Built by the Anderson Electric Car Co. Approximately 12700 were built from 1907 to 1932",
+    "Built as 1917 re-fitted in 1935. Price in 1935 $1095 F.O.B.",
+    "It received more-modern wire wheels restyled fenders re-fitted electrical switching and battery compartment",
+    "The top was also Chopped to a more modern height for 1935",
+    "The 1st US made Electric car was produced in 1890. By 1900 30% US cars were Electrics",
+    "Range 80 miles at 20mph was a favorite of women and doctors.",
+    "The cheap Ford model T and Ketterings electric starter killed the first generation of electric cars",
+    "}"
+  ],
+  "dash_photos": [
+    "cars/detroit-electric-1917/dash/detroit-elec-dash-page-1.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/detroit-electric-1917/photos/17-detroit-electric-model-68.jpg",
+    "cars/detroit-electric-1917/photos/dsc2155.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Detroit Electric News Release",
+      "category": "History",
+      "path": "cars/detroit-electric-1917/articles/history/detroit-electric-news-release.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

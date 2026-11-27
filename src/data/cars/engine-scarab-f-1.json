@@ -1,0 +1,48 @@
+{
+  "id": "138",
+  "slug": "engine-scarab-f-1",
+  "title": "Engine Scarab F-1",
+  "make": "Scarab",
+  "model": "F-1 Engine",
+  "year": 1960,
+  "country": "USA",
+  "gallery": "Revs",
+  "station": 10,
+  "gallery_seq": 17,
+  "descr": "In-Line 4 Cyl, Twin Overhead Cam, 2,441cc",
+  "thumbnail": "/thumbs/engine-scarab-f-1.webp",
+  "facts": [
+    "Developed for 2.5 liter F-1 formula of 1960 was made obsolete when rules changed lowering engine size to 1.5 liter for 1961.",
+    "High tech, unusual desmodromic valve gear slowed and complicated development of the engine."
+  ],
+  "dash_photos": [
+    "cars/engine-scarab-f-1/dash/engines-pages-page-19.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/engine-scarab-f-1/photos/belgian-gp-1960-daigh.jpg",
+    "cars/engine-scarab-f-1/photos/scarab-f1-reventlow.jpg",
+    "cars/engine-scarab-f-1/photos/scarab-f1-belgian-gp-1960-chuck-daigh.jpg",
+    "cars/engine-scarab-f-1/photos/scarab-f1-monaco-1960.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Scarab F1 Matter of Timing",
+      "category": "History",
+      "path": "cars/engine-scarab-f-1/articles/history/scarab-f1-matter-of-timing.pdf"
+    },
+    {
+      "title": "Desmo - Rick Shafer - proof-1",
+      "category": "TappetClatter",
+      "path": "cars/engine-scarab-f-1/articles/tappetclatter/desmo-rick-shafer-proof-1.pdf"
+    },
+    {
+      "title": "Scarab F1 engine - Phil Panos - proof-1",
+      "category": "TappetClatter",
+      "path": "cars/engine-scarab-f-1/articles/tappetclatter/scarab-f1-engine-phil-panos-proof-1.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

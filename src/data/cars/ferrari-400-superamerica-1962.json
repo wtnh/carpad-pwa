@@ -1,0 +1,80 @@
+{
+  "id": "90",
+  "slug": "ferrari-400-superamerica-1962",
+  "title": "Ferrari 400 Superamerica 1962",
+  "make": "Ferrari",
+  "model": "400 Superamerica Aerodynamica",
+  "year": 1962,
+  "country": "Italy",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 45,
+  "descr": "Serial No. Serial Nos. - Chassis 4031SA / 3097SA - Engine 1287A: Twelve-cylinder vee overhead camshaft engine, 3967 cc, 340 bhp at 7000 rpm.",
+  "thumbnail": "/thumbs/ferrari-400-superamerica-1962.webp",
+  "facts": [
+    "HEADLINE — The boss’s car.",
+    "FACTS — Of 46 Superamericas built 1959-64, this was one of 14 short-wheelbase Aerodynamic coupes — a top-of-the-line Ferrari for ultra-exclusive clients.",
+    "STORIES — One of the few Ferraris that Enzo owned and used (though he apparently preferred Peugeots). After his year with car, Enzo had front resprayed, the tan corduroy interior changed to black leather, and the serial number changed.",
+    "DESIGN/AESTHETICS — (1) Each car’s body and interior was individually tailored by the Pininfarina design house. This was the first road-going Ferrari with disc brakes. (2) This Colombo-designed 4-liter V12 engine started life in another (prototype) chassis; the SN doesn’t match.",
+    "INSIGHT — Verde Dora (or “gilded green”) is the name for the light metallic green color, enhanced here with crushed copper and titanium; the color was also available for Maseratis and even Fiats."
+  ],
+  "dash_photos": [
+    "cars/ferrari-400-superamerica-1962/dash/20150616-182928377-ios.jpg",
+    "cars/ferrari-400-superamerica-1962/dash/dashboard-controls-page-47.png",
+    "cars/ferrari-400-superamerica-1962/dash/ferrari-page-1.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/ferrari-400-superamerica-1962/photos/20150523-200201303-ios.jpg",
+    "cars/ferrari-400-superamerica-1962/photos/20150526-171651137-ios.jpg",
+    "cars/ferrari-400-superamerica-1962/photos/ferrari-superamerica-factory-005.jpg",
+    "cars/ferrari-400-superamerica-1962/photos/ferrari-superamerica-factory-006.jpg",
+    "cars/ferrari-400-superamerica-1962/photos/ferrari-superamerica-factory-007.jpg",
+    "cars/ferrari-400-superamerica-1962/photos/ferrari-superamerica-factory-008.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Ferrari Superamerica",
+      "category": "AdoptaCar",
+      "path": "cars/ferrari-400-superamerica-1962/articles/adoptacar/ferrari-superamerica.pdf"
+    },
+    {
+      "title": "Collier AutoMedia - Feb 2019 - Ferrari 400 Superamerica",
+      "category": "History",
+      "path": "cars/ferrari-400-superamerica-1962/articles/history/collier-automedia-feb-2019-ferrari-400-superamerica.pdf"
+    },
+    {
+      "title": "Ferrari Emblem Article",
+      "category": "History",
+      "path": "cars/ferrari-400-superamerica-1962/articles/history/ferrari-emblem-article.pdf"
+    },
+    {
+      "title": "Ferrari Superamerica Long Lusso Truitt Cavalino #58",
+      "category": "History",
+      "path": "cars/ferrari-400-superamerica-1962/articles/history/ferrari-superamerica-long-lusso-truitt-cavalino-58.pdf"
+    },
+    {
+      "title": "Ferrari Superamerica Truitt Cavallino #56",
+      "category": "History",
+      "path": "cars/ferrari-400-superamerica-1962/articles/history/ferrari-superamerica-truitt-cavallino-56.pdf"
+    },
+    {
+      "title": "2023 April Mythbusters Ferrari 400 Wharton",
+      "category": "TappetClatter",
+      "path": "cars/ferrari-400-superamerica-1962/articles/tappetclatter/2023-april-mythbusters-ferrari-400-wharton.pdf"
+    },
+    {
+      "title": "Ferrari 400 TC Sep 2012",
+      "category": "TappetClatter",
+      "path": "cars/ferrari-400-superamerica-1962/articles/tappetclatter/ferrari-400-tc-sep-2012.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_99",
+      "category": "Training Materials",
+      "path": "cars/ferrari-400-superamerica-1962/articles/training-materials/training-manual-may-2014-page-99.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1962-ferrari-superamerica/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103349"
+  }
+}

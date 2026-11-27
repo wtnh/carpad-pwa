@@ -1,0 +1,51 @@
+{
+  "id": "82",
+  "slug": "alfa-romeo-giulietta-sprint-veloce-1958",
+  "title": "Alfa Romeo Giulietta Sprint Veloce 1958",
+  "make": "Alfa Romeo",
+  "model": "Giulietta Sprint Veloce",
+  "year": 1958,
+  "country": "Italy",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 44,
+  "descr": "Serial No. 1493-06924: Four-cylinder in-line engine, double overhead camshafts 1290 cc, 90 hp at 6500 rpm.",
+  "thumbnail": "/thumbs/alfa-romeo-giulietta-sprint-veloce-1958.webp",
+  "facts": [
+    "HEADLINE — Alfa Romeo’s first mass produced model.",
+    "FACTS — A fast, comfortable, driver-friendly, upper middle-class touring car.",
+    "STORIES — Alfa Romeo originally envisioned the Giulietta as the 4-door Berlina, and sold lottery chances to drum up interest and raise cash. When the Berlina faced a year of delays, Bertone was called in to fast-track the Sprint coupe for the ‘54 Turin auto show. Ultimately the Berlina, Sprint and Spider versions would all sell well, with Sprint a particular success story for Bertone.",
+    "DESIGN/AESTHETICS — A young Giorgio Giugiaro was the designer, with typical Italian flair for soft lines. Light unibody construction with high-strung twin-cam engine made for a nimble and quick ride.",
+    "INSIGHT — Giulietta was Alfa Romeo’s first new production model in 12 years. Veloce (“fast” in Italian) was a hopped-up version over standard model."
+  ],
+  "dash_photos": [
+    "cars/alfa-romeo-giulietta-sprint-veloce-1958/dash/alfa-romeo-giulietta-sprint-veloce-engine-900x600-1.jpg",
+    "cars/alfa-romeo-giulietta-sprint-veloce-1958/dash/dashboard-controls-page-4.png",
+    "cars/alfa-romeo-giulietta-sprint-veloce-1958/dash/hoods-off-training-6-15-revised-page-12.jpeg",
+    "cars/alfa-romeo-giulietta-sprint-veloce-1958/dash/revs-open-hoods-bullet-points-page-25.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/alfa-romeo-giulietta-sprint-veloce-1958/photos/veloce.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Bertone History Of giulietta",
+      "category": "History",
+      "path": "cars/alfa-romeo-giulietta-sprint-veloce-1958/articles/history/bertone-history-of-giulietta.pdf"
+    },
+    {
+      "title": "Giulietta Prototype C & SC 11-2018",
+      "category": "History",
+      "path": "cars/alfa-romeo-giulietta-sprint-veloce-1958/articles/history/giulietta-prototype-c-sc-11-2018.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_97",
+      "category": "Training Materials",
+      "path": "cars/alfa-romeo-giulietta-sprint-veloce-1958/articles/training-materials/training-manual-may-2014-page-97.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1958-alfa-romeo-giulietta/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103348"
+  }
+}

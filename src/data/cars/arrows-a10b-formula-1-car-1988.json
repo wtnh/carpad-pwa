@@ -1,0 +1,75 @@
+{
+  "id": "105",
+  "slug": "arrows-a10b-formula-1-car-1988",
+  "title": "Arrows A10B Formula 1 Car 1988",
+  "make": "Arrows",
+  "model": "A10B Formula 1 Car",
+  "year": 1988,
+  "country": "Great Britain",
+  "gallery": "Revs",
+  "station": 10,
+  "gallery_seq": 20,
+  "descr": "Serial No. A10B04: Four-cylinder in-line engine, double overhead camshafts, 1499 cc (92 cubic inches), turbocharged to 2.5 bar (75 in. hg), 650 hp at 10,500 rpm, carbon fiber composite chassis, six speed transmission.",
+  "thumbnail": "/thumbs/arrows-a10b-formula-1-car-1988.webp",
+  "facts": [
+    "HEADLINE — The culmination of eight decades of racing evolution.",
+    "FACTS — The motor was a continuation of BMW engines formerly used in F1 Brabhams. Each race motor started as a BMW passenger car engine block, “seasoned” with at least 60,000 miles of use. Added to each used stock block was a racing DOHC cylinder head with racing crankshaft, rods and pistons, and a six-speed gearbox. A turbocharger boosted horsepower to over 1000.",
+    "STORIES — To even the plane with normally-aspirated Formula One cars in the late ‘80s, cars with turbochargers had to “dial down” the boost to the motors. In this case, the potential top end of over 1000 horsepower became 650. But, the pop-off valve that limited the horsepower was misrouted in these Arrows, further handicapping them. With another example of a hunch made in desperation, the valve was moved closer to the turbo, the problem vanished, and this Arrows became the team’s most successful Formula One effort.",
+    "DESIGN & AESTHETICS — Designed by a young Ross Brawn, the monocoque chassis is composite carbon fiber, heat-molded resin-reinforced metal strands three times stronger than steel, but lighter. Weight balance was enhanced by radiators flanking the cockpit, with the fuel bladder mounted between the engine and driver. A complex three-tier rear wing assembly and large front planes account for 60% of the car’s downforce. Further downforce is provided by a rising rear diffuser under the tail (but these were NOT passive ground effects ducts; those were banned in F1 in 1982).",
+    "NON-OBVIOUS INSIGHT — Attached to the car’s tub under the profile of each rear view mirror is a matching piece of carbon fiber. These were added after a tech inspection debate over the rule that the mirrors could not extend past the edge of the car."
+  ],
+  "dash_photos": [
+    "cars/arrows-a10b-formula-1-car-1988/dash/arrows-a10b-engine-1988-page-1.jpeg",
+    "cars/arrows-a10b-formula-1-car-1988/dash/dashboard-controls-page-6.png",
+    "cars/arrows-a10b-formula-1-car-1988/dash/img-1136.jpg",
+    "cars/arrows-a10b-formula-1-car-1988/dash/img-1136a.jpg",
+    "cars/arrows-a10b-formula-1-car-1988/dash/img-1535.jpg",
+    "cars/arrows-a10b-formula-1-car-1988/dash/img-1535a.jpg"
+  ],
+  "gallery_photos": [
+    "cars/arrows-a10b-formula-1-car-1988/photos/bigb.jpg",
+    "cars/arrows-a10b-formula-1-car-1988/photos/derek-warwick-canada-1988-by-f1-history-d9o9rz7.jpg",
+    "cars/arrows-a10b-formula-1-car-1988/photos/eddie.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Arrows F1 1988",
+      "category": "AdoptaCar",
+      "path": "cars/arrows-a10b-formula-1-car-1988/articles/adoptacar/arrows-f1-1988.pdf"
+    },
+    {
+      "title": "1988 ARROWS RACE HISTORY",
+      "category": "History",
+      "path": "cars/arrows-a10b-formula-1-car-1988/articles/history/1988-arrows-race-history.jpg"
+    },
+    {
+      "title": "1988 Arrows Race History",
+      "category": "History",
+      "path": "cars/arrows-a10b-formula-1-car-1988/articles/history/1988-arrows-race-history.pdf"
+    },
+    {
+      "title": "HEINI MADER INTERVIEW-1-2014",
+      "category": "History",
+      "path": "cars/arrows-a10b-formula-1-car-1988/articles/history/heini-mader-interview-1-2014.pdf"
+    },
+    {
+      "title": "2023 April Mythbusters Arrows Wharton",
+      "category": "TappetClatter",
+      "path": "cars/arrows-a10b-formula-1-car-1988/articles/tappetclatter/2023-april-mythbusters-arrows-wharton.pdf"
+    },
+    {
+      "title": "The Lost Arrow - 1988 Arrows F1 (1)",
+      "category": "TappetClatter",
+      "path": "cars/arrows-a10b-formula-1-car-1988/articles/tappetclatter/the-lost-arrow-1988-arrows-f1-1.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_136",
+      "category": "Training Materials",
+      "path": "cars/arrows-a10b-formula-1-car-1988/articles/training-materials/training-manual-may-2014-page-136.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1988-a10b-formula-1-car/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103295"
+  }
+}

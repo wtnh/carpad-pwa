@@ -1,0 +1,68 @@
+{
+  "id": "27",
+  "slug": "simplex-1914",
+  "title": "Simplex 1914",
+  "make": "Simplex",
+  "model": "50 H.P. Speed Car",
+  "year": 1914,
+  "country": "United States",
+  "gallery": "Vitesse",
+  "station": 5,
+  "gallery_seq": 5,
+  "descr": "Serial No. 1449 Four-cylinder in-line engine, T-head, 597 cubic inches, 60 hp at 1200 rpm.",
+  "thumbnail": "/thumbs/simplex-1914.webp",
+  "facts": [
+    "HEADLINE — The “American Mercedes”",
+    "FACTS — Was high-status, fast (90 mph) and expensive ($4,500 just for chassis). Extremely well-built for the terrible US roads (note the caisson wheels).",
+    "STORIES — Company started by New York City Mercedes importers who couldn’t sell Daimler’s cars due to high tariffs. Coincidently, Simplex was the name of the latest Mercedes model.",
+    "DESIGN/AESTHETICS — Originally owned by Barron Gift Collier, then sold to Briggs Cunningham, who restored and revised it based on Simplex company catalogues and including all possible options.",
+    "INSIGHT — This car was said to have been present at the opening of the Tamiami Trail in 1928, the construction of which had been completed by Barron Collier when the State ran out of funds."
+  ],
+  "dash_photos": [
+    "cars/simplex-1914/dash/dashboard-controls-page-107.png",
+    "cars/simplex-1914/dash/simplex-engine-left-side-220x220.jpg",
+    "cars/simplex-1914/dash/simplex-engine-right-side-220x220.jpg"
+  ],
+  "gallery_photos": [
+    "cars/simplex-1914/photos/collection-car-at-unknow-modern-event.jpg",
+    "cars/simplex-1914/photos/dsc-0307.jpg",
+    "cars/simplex-1914/photos/glidden-tour-12-1951.jpg",
+    "cars/simplex-1914/photos/simplex-cunningham.jpg"
+  ],
+  "articles": [
+    {
+      "title": "1909 SIMPLEX BROCHURE",
+      "category": "History",
+      "path": "cars/simplex-1914/articles/history/1909-simplex-brochure.pdf"
+    },
+    {
+      "title": "Crane Moves in on Simplex- Walter Macllvain",
+      "category": "History",
+      "path": "cars/simplex-1914/articles/history/crane-moves-in-on-simplex-walter-macllvain.pdf"
+    },
+    {
+      "title": "Cunningham article-Connoisseurs Choice",
+      "category": "History",
+      "path": "cars/simplex-1914/articles/history/cunningham-article-connoisseurs-choice.pdf"
+    },
+    {
+      "title": "New 50 H.P. Simplex Car-The Horseless Age 12-21-1910",
+      "category": "History",
+      "path": "cars/simplex-1914/articles/history/new-50-h-p-simplex-car-the-horseless-age-12-21-1910.pdf"
+    },
+    {
+      "title": "The Simplex- Smith Hempstone Oliver ",
+      "category": "History",
+      "path": "cars/simplex-1914/articles/history/the-simplex-smith-hempstone-oliver.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_54",
+      "category": "Training Material",
+      "path": "cars/simplex-1914/articles/training-material/training-manual-may-2014-page-54.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1914-simplex/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103311"
+  }
+}

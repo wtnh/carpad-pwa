@@ -1,0 +1,67 @@
+{
+  "id": "15",
+  "slug": "porsche-abarth-carrera-gtl-1960",
+  "title": "Porsche Abarth Carrera GTL 1960",
+  "make": "Porsche",
+  "model": "Abarth Carrera GTL",
+  "year": 1960,
+  "country": "Germany/Italy",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 10,
+  "descr": "Serial No. 1001: Flat-four air-cooled engine, rear-mounted, twin overhead camshafts, 1587 cc, 135 hp at 6500 rpm.",
+  "thumbnail": "/thumbs/porsche-abarth-carrera-gtl-1960.webp",
+  "facts": [
+    "HEADLINE — German engineering with Italian flair.",
+    "FACTS — By 1960, Porsche’s preoccupation with its F1 program meant less attention and resources to develop a new sports racer. Carlo Abarth called in to run the project in Italy.",
+    "STORIES — Aerodynamics and lightening allowed top speed of 138, a class win at 1960 and a Le Mans, where it took on water from poor door seals when driven in near-constant rain.",
+    "DESIGN & AESTHETICS — This was the first of 20 lightweight aluminum bodies styled by Franco Scaglioni and built by Rocco Motto. This was a 356 platform that was chopped, shortened and narrowed by 5 inches each way. A Type 692 engine was used — a larger and a more developed version of the original 547 four-cam family.",
+    "NON-OBVIOUS INSIGHT — This was Mr. Collier’s second collection acquisition, after the red 904 Carrera GTS."
+  ],
+  "dash_photos": [
+    "cars/porsche-abarth-carrera-gtl-1960/dash/20150702-135523978-ios.jpg",
+    "cars/porsche-abarth-carrera-gtl-1960/dash/dashboard-controls-page-97.png",
+    "cars/porsche-abarth-carrera-gtl-1960/dash/porsche-abarth-1960-engine-page-1.jpeg",
+    "cars/porsche-abarth-carrera-gtl-1960/dash/porsche-abarth-engine.jpg"
+  ],
+  "gallery_photos": [
+    "cars/porsche-abarth-carrera-gtl-1960/photos/1960-porsche-le-mans-team.jpg",
+    "cars/porsche-abarth-carrera-gtl-1960/photos/356ba.jpg",
+    "cars/porsche-abarth-carrera-gtl-1960/photos/356bb.jpg",
+    "cars/porsche-abarth-carrera-gtl-1960/photos/356bc.jpg",
+    "cars/porsche-abarth-carrera-gtl-1960/photos/356bd.jpg",
+    "cars/porsche-abarth-carrera-gtl-1960/photos/356be.jpg",
+    "cars/porsche-abarth-carrera-gtl-1960/photos/porsche-abarth-1960-lemans.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Abarth Archaeology - Miles Collier ",
+      "category": "History",
+      "path": "cars/porsche-abarth-carrera-gtl-1960/articles/history/abarth-archaeology-miles-collier.pdf"
+    },
+    {
+      "title": "Porsche Abath-Carrera GTL",
+      "category": "History",
+      "path": "cars/porsche-abarth-carrera-gtl-1960/articles/history/porsche-abath-carrera-gtl.pdf"
+    },
+    {
+      "title": "porsche abarth carrera 1960 Race History",
+      "category": "History",
+      "path": "cars/porsche-abarth-carrera-gtl-1960/articles/history/porsche-abarth-carrera-1960-race-history.pdf"
+    },
+    {
+      "title": "Porsche Abarth Carrera GTL",
+      "category": "TappetClatter",
+      "path": "cars/porsche-abarth-carrera-gtl-1960/articles/tappetclatter/porsche-abarth-carrera-gtl.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_152",
+      "category": "Training Materials",
+      "path": "cars/porsche-abarth-carrera-gtl-1960/articles/training-materials/training-manual-may-2014-page-152.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1960-abarth-carrera-gtl/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103260"
+  }
+}

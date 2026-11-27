@@ -1,0 +1,75 @@
+{
+  "id": "8",
+  "slug": "maserati-8ctf-1938",
+  "title": "Maserati 8CTF 1938",
+  "make": "Maserati",
+  "model": "8CTF",
+  "year": 1938,
+  "country": "Italy",
+  "gallery": "Revs",
+  "station": 9,
+  "gallery_seq": 10,
+  "descr": "Serial No. 3030 Eight cylinder in-line engine, double overhead camshafts, twin Roots-type superchargers 2991 cc, 360 hp at 6300 rpm",
+  "thumbnail": "/thumbs/maserati-8ctf-1938.webp",
+  "facts": [
+    "HEADLINE — In Europe, the competition was too good; in America, these were a hit.",
+    "FACTS — This car, chassis number 3030, finished 10th in the 1940 Indy 500. It ran at Indy three more times after WWII, and placed second in the 1949 Pikes Peak Hillclimb. Chassis 3031 was the Indy 500 pole-sitter (finishing 26th) in 1941 and won Pikes Peak in 1946 and ‘47. Chassis 3032 won the Indy 500 in 1939 and ‘40 for “Umbrella” Mike Boyle, with Wilbur Shaw behind the wheel; it finished 3rd in 1946 and ‘47, and 4th in ‘48.",
+    "STORIES — Cars 3030 and 3031 were entered by Lucy O’Reilly Schell for the 1940 Indianapolis 500, to drum up American support for France on the eve of WWII. An expatriate American heiress living in Paris, Lucy had been one of the more successful female racers in Europe in the 20s, and married to another driver. After hanging up her helmet, she turned to owning and commissioning race cars.",
+    "DESIGN & AESTHETICS — The engine used a fixed cylinder head, or “testa fissa” — the TF in the car’s designation. With no head gasket, this allowed for higher compression.",
+    "NON-OBVIOUS INSIGHT — (1) The photo above car 3030 shows our car as it raced at Indy in 1940, with Grand Prix driver Rene Dreyfus at the wheel. However, it ran the race with Dreyfus and Rene Le Begue (“La-BECK”) splitting the driving, because Dreyfus threw a rod in practice in 3030 and the motor from Le Begue’s 3031 was used. That motor is still in the car. (2) Lucy O’Reilly Schell sent the cars to Indy with Le Mans winner Luigi Chinnetti (“KEH-netti”) serving as chief mechanic. He stayed in the States and became Enzo Ferrari’s presence in America after the War."
+  ],
+  "dash_photos": [
+    "cars/maserati-8ctf-1938/dash/20150625-140620409-ios.jpg",
+    "cars/maserati-8ctf-1938/dash/20150625-140701175-ios.jpg",
+    "cars/maserati-8ctf-1938/dash/dashboard-controls-page-62.png"
+  ],
+  "gallery_photos": [
+    "cars/maserati-8ctf-1938/photos/1940-ims-3030-in-pitts-c.jpg",
+    "cars/maserati-8ctf-1938/photos/1941-ims.jpg",
+    "cars/maserati-8ctf-1938/photos/370.jpg",
+    "cars/maserati-8ctf-1938/photos/coppa-ciano-livorno-1938-trossi-in-8ctf-behind-lang-154.jpg",
+    "cars/maserati-8ctf-1938/photos/imsc2840.jpg",
+    "cars/maserati-8ctf-1938/photos/imsc2842.jpg"
+  ],
+  "articles": [
+    {
+      "title": "1938 Maserati 8CTF From the Grand Prix Circuit to the Indy 500 - CollierAutoMedia 2019.05.02",
+      "category": "History",
+      "path": "cars/maserati-8ctf-1938/articles/history/1938-maserati-8ctf-from-the-grand-prix-circuit-to-the-indy-500-collierautomedia-2019-05-02.pdf"
+    },
+    {
+      "title": "MASERATI 8CTF 1938 - Mitch Sayers",
+      "category": "History",
+      "path": "cars/maserati-8ctf-1938/articles/history/maserati-8ctf-1938-mitch-sayers.pdf"
+    },
+    {
+      "title": "Maserati 8CTF",
+      "category": "History",
+      "path": "cars/maserati-8ctf-1938/articles/history/maserati-8ctf.pdf"
+    },
+    {
+      "title": "shaw8CTF",
+      "category": "History",
+      "path": "cars/maserati-8ctf-1938/articles/history/shaw8ctf.pdf"
+    },
+    {
+      "title": "1938 Maserati 8CTF TC November 2004 ",
+      "category": "TappetClatter",
+      "path": "cars/maserati-8ctf-1938/articles/tappetclatter/1938-maserati-8ctf-tc-november-2004.pdf"
+    },
+    {
+      "title": "2023 February Mythbusters 8TCF Wharton",
+      "category": "TappetClatter",
+      "path": "cars/maserati-8ctf-1938/articles/tappetclatter/2023-february-mythbusters-8tcf-wharton.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_126",
+      "category": "Training Material",
+      "path": "cars/maserati-8ctf-1938/articles/training-material/training-manual-may-2014-page-126.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1938-maserati-8ctf/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103285"
+  }
+}

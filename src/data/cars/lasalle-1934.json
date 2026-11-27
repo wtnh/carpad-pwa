@@ -1,0 +1,92 @@
+{
+  "id": "147",
+  "slug": "lasalle-1934",
+  "title": "LaSalle 1934",
+  "make": "LaSalle",
+  "model": "Series 350 Convertible Coupe",
+  "year": 1934,
+  "country": "USA",
+  "gallery": "Automobility",
+  "station": 3,
+  "gallery_seq": 9,
+  "descr": "Serial: 2102602, Body by Fleetwood, Flathead In-line 8, 240 cu.in., 95bhp, 3780 lbs, $1,600 (1934), Hydraulic Brakes",
+  "thumbnail": "/thumbs/lasalle-1934.webp",
+  "facts": [
+    "La Salle line introduced in 1927 as a “companion” car to Cadillac to close a price gap in GM’s product hierarchy of “a car for every price and purpose”.",
+    "Division head Harley Earl used styling cues borrowed from French Art Deco creations of the 20s, and La Salle became a success — just as the Depression hit.",
+    "By 1934, GM was poised to cut the La Salle line, but a mock-up of this car convinced GM brass to retain the brand and produce the car.",
+    "Prior to ’34, La Salles borrowed from Cadillac parts bin, but the need to trim costs and price tag led to more Oldsmobile-inspired components.",
+    "Despite contemporary styling, construction was traditional — wood frame covered with sheet metal sections.",
+    "Harley Earl survived the La Salle, its styling renown helping him to become first head of GM’s styling section, and a VP by 1940."
+  ],
+  "dash_photos": [
+    "cars/lasalle-1934/dash/dashboard-layout-1934-lasalle.jpg",
+    "cars/lasalle-1934/dash/img-0061.jpg",
+    "cars/lasalle-1934/dash/img-0062.jpg"
+  ],
+  "gallery_photos": [
+    "cars/lasalle-1934/photos/34-lasalle-350-dv-18-ai-a03.jpg",
+    "cars/lasalle-1934/photos/61f10b2f2c7d0f982dbba7ae858d5d1d.jpg"
+  ],
+  "articles": [
+    {
+      "title": "1934 LaSalle AAC Part 3",
+      "category": "AdoptaCar",
+      "path": "cars/lasalle-1934/articles/adoptacar/1934-lasalle-aac-part-3.pdf"
+    },
+    {
+      "title": "34 LaSalle AAC Part 2",
+      "category": "AdoptaCar",
+      "path": "cars/lasalle-1934/articles/adoptacar/34-lasalle-aac-part-2.pdf"
+    },
+    {
+      "title": "La Salle - Frank Brown - March 9 2022",
+      "category": "AdoptaCar",
+      "path": "cars/lasalle-1934/articles/adoptacar/la-salle-frank-brown-march-9-2022.pdf"
+    },
+    {
+      "title": "1934 CADILLAC LA SALLE",
+      "category": "History",
+      "path": "cars/lasalle-1934/articles/history/1934-cadillac-la-salle.pdf"
+    },
+    {
+      "title": "Cadillac LaSalle Tech Panel",
+      "category": "History",
+      "path": "cars/lasalle-1934/articles/history/cadillac-lasalle-tech-panel.pdf"
+    },
+    {
+      "title": "LaSalle and Airflow Handout",
+      "category": "History",
+      "path": "cars/lasalle-1934/articles/history/lasalle-and-airflow-handout.pdf"
+    },
+    {
+      "title": "Petunia (1934 LaSalle) Looks a Lot Like Christmas",
+      "category": "History",
+      "path": "cars/lasalle-1934/articles/history/petunia-1934-lasalle-looks-a-lot-like-christmas.pdf"
+    },
+    {
+      "title": "2023 February 1934 LaSalle Pt2 Brown",
+      "category": "TappetClatter",
+      "path": "cars/lasalle-1934/articles/tappetclatter/2023-february-1934-lasalle-pt2-brown.pdf"
+    },
+    {
+      "title": "2023 January 1934 LaSalle Pt1 Brown",
+      "category": "TappetClatter",
+      "path": "cars/lasalle-1934/articles/tappetclatter/2023-january-1934-lasalle-pt1-brown.pdf"
+    },
+    {
+      "title": "2023 March 1934 LaSalle Pt3 Brown",
+      "category": "TappetClatter",
+      "path": "cars/lasalle-1934/articles/tappetclatter/2023-march-1934-lasalle-pt3-brown.pdf"
+    },
+    {
+      "title": "2024 May LaSalle Crest Jacobs",
+      "category": "TappetClatter",
+      "path": "cars/lasalle-1934/articles/tappetclatter/2024-may-lasalle-crest-jacobs.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103236"
+  }
+}

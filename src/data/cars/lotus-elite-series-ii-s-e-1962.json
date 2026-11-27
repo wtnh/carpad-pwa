@@ -1,0 +1,63 @@
+{
+  "id": "92",
+  "slug": "lotus-elite-series-ii-s-e-1962",
+  "title": "Lotus Elite Series II S.E. 1962",
+  "make": "Lotus",
+  "model": "Elite Series II S.E.",
+  "year": 1962,
+  "country": " Great Britain",
+  "gallery": "Lobby",
+  "station": 1,
+  "gallery_seq": 1,
+  "descr": "Serial No. Serial No. EB 1661: Four-cylinder in-line engine, single overhead camshaft, twin SU carburetors, 1216 cc, 95 bhp at 7200 rpm.",
+  "thumbnail": "/thumbs/lotus-elite-series-ii-s-e-1962.webp",
+  "facts": [
+    "HEADLINE — “Add more lightness”.",
+    "FACTS — In 1952, Colin Chapman’s Lotus Engineering began building race cars, for customers as well as its own Team Lotus. Originally intended as an under-1.3 liter GT entry for Le Mans in 1957, the Elite project morphed into the company’s first production car. Just over 1000 Elites were produced, in three series, between 1958 and 1963. And they did race at Le Mans, claiming six class wins.",
+    "STORIES — When the Elite was first designed, the Lotus “factory” was still a former stables behind a hotel in North London, and the basic car was designed by Chapman and an accountant, amateur racer and customer Peter Kirwan-Taylor. Through an accounting client, Taylor also lined up a larger purpose-built factory for the construction of the cars.",
+    "DESIGN & AESTHETICS — The car’s extremely light weight (under 1,500 lbs.) came from the use of a plexiglas load-bearing monocoque structure of just three main molds, with the only metal being a front subframe, and anchors for the windshield and doors. Its race car suspension and sleek aerodynamics led to excellent handling and performance.",
+    "NON-OBVIOUS INSIGHT — (1) This car wore silver paint for a long time when, undergoing a recent restoration, a small patch of the original yellow was found. (2) Chapman was said to have lamented that he lost money on every Elite sold. It didn’t help that they cost more than a Porsche 356, as the most expensive four-cylinder car in the world."
+  ],
+  "dash_photos": [
+    "cars/lotus-elite-series-ii-s-e-1962/dash/20160618-134107052-ios.jpg",
+    "cars/lotus-elite-series-ii-s-e-1962/dash/revs-open-hoods-bullet-points-page-37.jpeg",
+    "cars/lotus-elite-series-ii-s-e-1962/dash/lotus-elite-dash-white.jpg"
+  ],
+  "gallery_photos": [
+    "cars/lotus-elite-series-ii-s-e-1962/photos/13-test-day-1959.jpg",
+    "cars/lotus-elite-series-ii-s-e-1962/photos/1962-le-mans.jpg",
+    "cars/lotus-elite-series-ii-s-e-1962/photos/elite-body-sections.png",
+    "cars/lotus-elite-series-ii-s-e-1962/photos/elite-body-sectionsa.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Lotus Elite 1962(Mitch Sayers 6-28-14)",
+      "category": "AdoptaCar",
+      "path": "cars/lotus-elite-series-ii-s-e-1962/articles/adoptacar/lotus-elite-1962-mitch-sayers-6-28-14.pdf"
+    },
+    {
+      "title": "Twins Separated at Birth  Lotus and McLaren F1  Collier",
+      "category": "History",
+      "path": "cars/lotus-elite-series-ii-s-e-1962/articles/history/twins-separated-at-birth-lotus-and-mclaren-f1-collier.pdf"
+    },
+    {
+      "title": "Adding Lightness - Lotus Elite",
+      "category": "TappetClatter",
+      "path": "cars/lotus-elite-series-ii-s-e-1962/articles/tappetclatter/adding-lightness-lotus-elite.pdf"
+    },
+    {
+      "title": "Lotus Elite TC May 2009",
+      "category": "TappetClatter",
+      "path": "cars/lotus-elite-series-ii-s-e-1962/articles/tappetclatter/lotus-elite-tc-may-2009.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_108",
+      "category": "Training Materials",
+      "path": "cars/lotus-elite-series-ii-s-e-1962/articles/training-materials/training-manual-may-2014-page-108.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1962-lotus-elite/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103272"
+  }
+}

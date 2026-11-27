@@ -1,0 +1,35 @@
+{
+  "id": "119",
+  "slug": "engine-porsche-547",
+  "title": "Engine Porsche 547",
+  "make": "Porsche",
+  "model": "Type 547/1 Engine",
+  "year": null,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 4,
+  "descr": "Flat 4 cyl, twin overhead Cam",
+  "thumbnail": "/thumbs/engine-porsche-547.webp",
+  "facts": [
+    "Used from 1953 to 1958 in various forms and sizes in 550, 718, and Carrera 356s.",
+    "Dual distributors in Type 1 driven off the Intake valve camshafts",
+    "Later Type 2 drove the distributors off the crankshaft to improve reliability",
+    "Roller bearing crankshaft and all gear drive cams made the engine complex but powerful and durable.",
+    "The Four Cylinder 4 Cam actually came in Three varieties 547 (1500cc), 692 (1750cc), 587 (2000cc)",
+    "There were also sub varieties of each engine as continuous development progressed",
+    "Early versions of the Porsche 904 favored the 587 4cyl. engines over the new 901 6cyl. for racing."
+  ],
+  "dash_photos": [
+    "cars/engine-porsche-547/dash/engines-pages-page-1.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/engine-porsche-547/photos/547-2.jpg",
+    "cars/engine-porsche-547/photos/ferry547engine-copyright-porsche.jpg"
+  ],
+  "articles": [],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

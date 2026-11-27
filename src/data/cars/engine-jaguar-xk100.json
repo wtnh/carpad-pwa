@@ -1,0 +1,51 @@
+{
+  "id": "132",
+  "slug": "engine-jaguar-xk100",
+  "title": "Engine Jaguar XK100",
+  "make": "Jaguar",
+  "model": "XK100 Engine",
+  "year": 1948,
+  "country": "UK",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 39,
+  "descr": "Straight 4 Cyl, Twin Overhead Cam, 1996cc",
+  "thumbnail": "/thumbs/engine-jaguar-xk100.webp",
+  "facts": [
+    "Goldie Gardner set several 2 liter records with an engine like this one.",
+    "Top speed in his streamliner almost 180 mph.",
+    "Meant to be the smaller brother of the XK120 the XK100 was abandoned due to the popularity of the XK120."
+  ],
+  "dash_photos": [
+    "cars/engine-jaguar-xk100/dash/engines-pages-page-12.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/engine-jaguar-xk100/photos/xk100-record-run-jabbeke-sept1948.jpg"
+  ],
+  "articles": [
+    {
+      "title": "1948 Jaguar XK 100 AAC engine Template - Brian Lanoway - May 2021",
+      "category": "AdoptaCar",
+      "path": "cars/engine-jaguar-xk100/articles/adoptacar/1948-jaguar-xk-100-aac-engine-template-brian-lanoway-may-2021.pdf"
+    },
+    {
+      "title": "1948 Jaguar XK 100 engine AAC report - Brian Lanoway - May 7 2021",
+      "category": "AdoptaCar",
+      "path": "cars/engine-jaguar-xk100/articles/adoptacar/1948-jaguar-xk-100-engine-aac-report-brian-lanoway-may-7-2021.pdf"
+    },
+    {
+      "title": "Jaguar XK 100 Engine AAC - Brian Lanoway",
+      "category": "AdoptaCar",
+      "path": "cars/engine-jaguar-xk100/articles/adoptacar/jaguar-xk-100-engine-aac-brian-lanoway.pdf"
+    },
+    {
+      "title": "XK100 history",
+      "category": "History",
+      "path": "cars/engine-jaguar-xk100/articles/history/xk100-history.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

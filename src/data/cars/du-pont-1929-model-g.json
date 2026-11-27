@@ -1,0 +1,54 @@
+{
+  "id": "148",
+  "slug": "du-pont-1929-model-g",
+  "title": "Du Pont 1929 Model G",
+  "make": "Du Pont",
+  "model": "Model G Four-Passenger Speedster",
+  "year": 1929,
+  "country": "USA",
+  "gallery": "Vitesse",
+  "station": 6,
+  "gallery_seq": 11,
+  "descr": "Serial No. G-924: Eight-cylinder in-line engine, two valves per cylinder, side-mounted camshaft, 6.0:1 compression ratio, 5295 cc (322 cubic inches), 140 hp (uprated).",
+  "thumbnail": "/thumbs/du-pont-1929-model-g.webp",
+  "facts": [
+    "HEADLINE — A luxurious, made-to-order machine — assembled entirely from out-sourced components.",
+    "FACTS — Founded by E. Paul Du Pont in 1919, Du Pont Motors started as a marine engine business. It found its niche as the darling of film stars, entertainers and tycoons but ended production in 1932, having sold less than 600 cars.",
+    "STORIES — Du Pont Speedsters were raced at Indianapolis in 1930 and Le Mans in 1929, but failed to finish either race. It and a Stutz Black Hawk were the last American cars at Le Mans until Briggs Cunningham’s Cadillacs In 1950.",
+    "DESIGN/AESTHETICS — The Lalique Crystal mascot is a great example of how luxury cars were personalized in the Roaring 20s. Some were illuminated, even with color wheels.  Speedster was sports car version of the ‘28 Du Pont Model G. With civilized racer looks and guaranteed 100 mph top speed, the Speedster was the darling of film stars, entertainers and tycoons.",
+    "INSIGHT — The engine was supplied by Continental, with an aluminum cover to disguise the valve-in-block design when other luxury brands were using overhead valves."
+  ],
+  "dash_photos": [],
+  "gallery_photos": [],
+  "articles": [
+    {
+      "title": "1929 Du Pont Model G Four Door Speedster  Revs Institute",
+      "category": "History",
+      "path": "cars/du-pont-1929-model-g/articles/history/1929-du-pont-model-g-four-door-speedster-revs-institute.pdf"
+    },
+    {
+      "title": "1929 duPont Speedster - narrative - Brian Lanoway - Feb 9 2022",
+      "category": "History",
+      "path": "cars/du-pont-1929-model-g/articles/history/1929-dupont-speedster-narrative-brian-lanoway-feb-9-2022.pdf"
+    },
+    {
+      "title": "1929 Du Pont Proof",
+      "category": "TappetClatter",
+      "path": "cars/du-pont-1929-model-g/articles/tappetclatter/1929-du-pont-proof.pdf"
+    },
+    {
+      "title": "1929 duPont Speedster - narrative - Brian Lanoway - Feb 9 2022",
+      "category": "Training Materials",
+      "path": "cars/du-pont-1929-model-g/articles/training-materials/1929-dupont-speedster-narrative-brian-lanoway-feb-9-2022.pdf"
+    },
+    {
+      "title": "Du Pont Speedster press release_FINAL 030922",
+      "category": "Training Materials",
+      "path": "cars/du-pont-1929-model-g/articles/training-materials/du-pont-speedster-press-release-final-030922.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1929-du-pont-model-g-four-passenger-speedster/ ",
+    "visitor_app": ""
+  }
+}

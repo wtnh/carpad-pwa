@@ -1,0 +1,56 @@
+{
+  "id": "35",
+  "slug": "benz-dos-a-dos-1901",
+  "title": "Benz Dos-à-Dos 1901",
+  "make": "Benz",
+  "model": "Dos-à-Dos",
+  "year": 1901,
+  "country": "Germany",
+  "gallery": "Vitesse",
+  "station": 3,
+  "gallery_seq": 2,
+  "descr": "Serial No. 3317: Two-cylinder, four-stroke, opposed engine. 2690 cc, 10 hp at 920 rpm",
+  "thumbnail": "/thumbs/benz-dos-a-dos-1901.webp",
+  "facts": [
+    "Benz playing it safe with an outdated platform.",
+    "Was the largest car maker in the world at the time — 603 units produced in 1900.",
+    "This 10 HP 2-cylinder boxer was the popular model.",
+    "“Back to back” layout obsolete by 1901, showing Benz resisted change — felt 18 mph sufficient since it was still faster than the horse drawn wagon.",
+    "This car was displayed at 50th anniversary of the auto in Germany in 1936, then survived WWII firebombing of Dresden stored in a salt mine.",
+    "Car displayed in East German museum until fall of the Wall and then completely restored."
+  ],
+  "dash_photos": [
+    "cars/benz-dos-a-dos-1901/dash/20151029-172239481-ios.jpg",
+    "cars/benz-dos-a-dos-1901/dash/dashboard-controls-page-14.png",
+    "cars/benz-dos-a-dos-1901/dash/dashboard-controls-page-15.png",
+    "cars/benz-dos-a-dos-1901/dash/hoods-off-training-6-15-revised-page-28.jpeg",
+    "cars/benz-dos-a-dos-1901/dash/revs-open-hoods-bullet-points-page-10.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/benz-dos-a-dos-1901/photos/benz-factory-workers-early.jpg",
+    "cars/benz-dos-a-dos-1901/photos/benz-in-m-b-museum-1938.jpg",
+    "cars/benz-dos-a-dos-1901/photos/julius-and-berta-roemmele-picture-date-unk.jpg",
+    "cars/benz-dos-a-dos-1901/photos/parade-1936-daimler-promotion.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Benz Dos-a-Dos",
+      "category": "AdoptaCar",
+      "path": "cars/benz-dos-a-dos-1901/articles/adoptacar/benz-dos-a-dos.pdf"
+    },
+    {
+      "title": "Benz Dos a Dos",
+      "category": "History",
+      "path": "cars/benz-dos-a-dos-1901/articles/history/benz-dos-a-dos.jpg"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_35",
+      "category": "Training Material",
+      "path": "cars/benz-dos-a-dos-1901/articles/training-material/training-manual-may-2014-page-35.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1901-benz-dos-a-dos/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103229"
+  }
+}

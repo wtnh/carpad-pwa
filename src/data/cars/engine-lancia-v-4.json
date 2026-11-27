@@ -1,0 +1,27 @@
+{
+  "id": "121",
+  "slug": "engine-lancia-v-4",
+  "title": "Engine Lancia V-4",
+  "make": "Lancia",
+  "model": "Lambda V-4 Engine",
+  "year": 1927,
+  "country": "Italy",
+  "gallery": "Vitesse",
+  "station": 5,
+  "gallery_seq": 9,
+  "descr": "Narrow angle V-4",
+  "thumbnail": "/thumbs/engine-lancia-v-4.webp",
+  "facts": [
+    "Narrow angle V-4 with single cylinder head",
+    "Cylinder Head has internal intake and exhaust manifolding"
+  ],
+  "dash_photos": [
+    "cars/engine-lancia-v-4/dash/engines-pages-page-8.jpeg"
+  ],
+  "gallery_photos": [],
+  "articles": [],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

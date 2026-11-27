@@ -1,0 +1,33 @@
+{
+  "id": "124",
+  "slug": "engine-porsche-916",
+  "title": "Engine Porsche 916",
+  "make": "Porsche",
+  "model": "Type 916 Engine",
+  "year": 1966,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 17,
+  "descr": "Flat 6 cyl, twin overhead cam, 1,991cc",
+  "thumbnail": "/thumbs/engine-porsche-916.webp",
+  "facts": [
+    "Rare 6 cylinder Twin Cam design used in a few 911Rs and 910 prototypes.",
+    "Basis for the later 8 cylinder 908 and 12 cylinder 912 engines"
+  ],
+  "dash_photos": [
+    "cars/engine-porsche-916/dash/engines-pages-916.jpeg"
+  ],
+  "gallery_photos": [],
+  "articles": [
+    {
+      "title": "2024 October Porsche 916 and 908 Engines Soloway",
+      "category": "TappetClatter",
+      "path": "cars/engine-porsche-916/articles/tappetclatter/2024-october-porsche-916-and-908-engines-soloway.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "78",
+  "slug": "cunningham-c-6r-1955",
+  "title": "Cunningham C-6R 1955",
+  "make": "Cunningham",
+  "model": "C-6R",
+  "year": 1955,
+  "country": "United States",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 38,
+  "descr": "Serial No. 5422R: Current Engine: bored-out 3.8-liter Jaguar D-Type. Original Engine (on stand): four-cylinder, in-line Meyer-Drake Offenhauser, 179 cubic inches (2942 cc).",
+  "thumbnail": "/thumbs/cunningham-c-6r-1955.webp",
+  "facts": [
+    "HEADLINE — The last car to bear the Cunningham Motor Company badge.",
+    "FACTS — A rules change to the 3-liter limit shelved the Chrysler Hemi engines, so Briggs switched to an Offenhauser motor. At Le Mans the “Offy” had to run on low-octane pump fuel instead of its usual methanol, leading to burned valves and a DNF after 19 hours.",
+    "STORIES — With Cunningham Motors losing money five straight years, the IRS declared it an “expensive hobby” and BSC ceased car production.",
+    "DESIGN/AESTHETICS — With a design evocative of the new D-Type Jaguar, this was the first Cunningham racer to be developed from a full set of engineering plans.",
+    "INSIGHT — (1) This wears a D-Type nose, to replace the original damaged in an accident. (2) The C-6R later ran in the US with a Jaguar 6-cyl. XK engine, which is still in the car."
+  ],
+  "dash_photos": [
+    "cars/cunningham-c-6r-1955/dash/20150528-193804329-ios.jpg",
+    "cars/cunningham-c-6r-1955/dash/c6r.jpg",
+    "cars/cunningham-c-6r-1955/dash/cunningham-c6r-1955-engine-page-1.jpeg",
+    "cars/cunningham-c-6r-1955/dash/dashboard-controls-page-35.png",
+    "cars/cunningham-c-6r-1955/dash/dashboard-controls-page-36.png"
+  ],
+  "gallery_photos": [
+    "cars/cunningham-c-6r-1955/photos/1955-lemans-c-6.jpg",
+    "cars/cunningham-c-6r-1955/photos/c6r.jpg",
+    "cars/cunningham-c-6r-1955/photos/cunningham-c6r-g-phillips-coll-lemans-1955-001.jpg",
+    "cars/cunningham-c-6r-1955/photos/elkhart-lake-9-11-1955-page-1.jpeg",
+    "cars/cunningham-c-6r-1955/photos/group-picture-with-c6r-le-mans.jpg",
+    "cars/cunningham-c-6r-1955/photos/le-mans-june-1955-on-track-page-1.jpeg",
+    "cars/cunningham-c-6r-1955/photos/left-side-view-body-wpb.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Vintage Motorsport NovDec 2014 Article - Cunningham C-6R",
+      "category": "History",
+      "path": "cars/cunningham-c-6r-1955/articles/history/vintage-motorsport-novdec-2014-article-cunningham-c-6r.pdf"
+    },
+    {
+      "title": "cunningham C-6R Race History",
+      "category": "History",
+      "path": "cars/cunningham-c-6r-1955/articles/history/cunningham-c-6r-race-history.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_92",
+      "category": "Training Materials",
+      "path": "cars/cunningham-c-6r-1955/articles/training-materials/training-manual-may-2014-page-92.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1955-cunningham-c-6r/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103343"
+  }
+}

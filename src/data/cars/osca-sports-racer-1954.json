@@ -1,0 +1,64 @@
+{
+  "id": "77",
+  "slug": "osca-sports-racer-1954",
+  "title": "Osca Sports-Racer 1954",
+  "make": "Osca",
+  "model": "MT4 1500 Sports-Racer",
+  "year": 1954,
+  "country": "Italy",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 40,
+  "descr": "Serial No. 1137: Four-cylinder in-line engine, double overhead camshafts, 1452 cc, 130 hp at 6300 rpm.",
+  "thumbnail": "/thumbs/osca-sports-racer-1954.webp",
+  "facts": [
+    "HEADLINE — A true “Giant Killer”",
+    "FACTS — At just under 1500 cc, this car achieved the smallest displacement win ever at the 12 Hours of Sebring.",
+    "STORIES — Briggs Cunningham entered this car for the 1954 Sebring against more powerful and established opposition. Stirling Moss & Bill Lloyd soldiered on while the opposition steadily dropped out, and ended up winning by five laps. It was Stirling Moss’ first race in America. His co-driver was BSC’s wife’s cousin.",
+    "DESIGN/AESTHETICS — The focus was on building a lightweight, small displacement barchetta (“little boat”) open two-seat sports car. At under 1,300 lbs, it was able to hit 120 mph with a 1.5 liter, 130 hp engine.",
+    "INSIGHT — OSCA (Officine Specializzate Costruzione Automobili, “Office Specialized in Construction Of Automobiles”) was started by three Maserati brothers after the family company was sold to industrialist Adolfo Orsi. In selling a limited number of cars at $10,000 each, OSCA only lasted a decade."
+  ],
+  "dash_photos": [
+    "cars/osca-sports-racer-1954/dash/dashboard-controls-page-78.png",
+    "cars/osca-sports-racer-1954/dash/hoods-off-training-6-15-revised-page-11.jpeg",
+    "cars/osca-sports-racer-1954/dash/osca-engine-exhaust-side-900x600.jpg",
+    "cars/osca-sports-racer-1954/dash/revs-open-hoods-bullet-points-page-24.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/osca-sports-racer-1954/photos/dev-01a-osca-devlin.jpg",
+    "cars/osca-sports-racer-1954/photos/sc54seb-osca56weta.jpg",
+    "cars/osca-sports-racer-1954/photos/sc54seb-osca56wins.jpg",
+    "cars/osca-sports-racer-1954/photos/sc54seb-vcirclea.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Osca Sports Racer 1954 - T Considine",
+      "category": "AdoptaCar",
+      "path": "cars/osca-sports-racer-1954/articles/adoptacar/osca-sports-racer-1954-t-considine.pdf"
+    },
+    {
+      "title": "OSCA -1954 Race History",
+      "category": "History",
+      "path": "cars/osca-sports-racer-1954/articles/history/osca-1954-race-history.pdf"
+    },
+    {
+      "title": "OSCA 1137 - The Little White Giant Killer (John Lamm)",
+      "category": "History",
+      "path": "cars/osca-sports-racer-1954/articles/history/osca-1137-the-little-white-giant-killer-john-lamm.pdf"
+    },
+    {
+      "title": "54 OSCA Briggs' Favorite Car",
+      "category": "TappetClatter",
+      "path": "cars/osca-sports-racer-1954/articles/tappetclatter/54-osca-briggs-favorite-car.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_95",
+      "category": "Training Material",
+      "path": "cars/osca-sports-racer-1954/articles/training-material/training-manual-may-2014-page-95.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1954-osca-sports-racer/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103346"
+  }
+}

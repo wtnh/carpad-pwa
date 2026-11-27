@@ -1,0 +1,77 @@
+{
+  "id": "44",
+  "slug": "ballot-indy-car-1919",
+  "title": "Ballot Indy car 1919",
+  "make": "Ballot",
+  "model": "Type 5/8LC Indianapolis car",
+  "year": 1919,
+  "country": "France",
+  "gallery": "Revs",
+  "station": 9,
+  "gallery_seq": 4,
+  "descr": "Serial No. 1003: Eight-cylinder in-line engine, double overhead camshafts, four valves per cylinder, 4816 cc, 140 hp at 3000 rpm.",
+  "thumbnail": "/thumbs/ballot-indy-car-1919.webp",
+  "facts": [
+    "HEADLINE — “The most advanced automobile in the word at the time” - Miles Collier.",
+    "FACTS — 1914 Indy 500 winner Rene Thomas (“Re-NAY Toe-MA”) put this car on the pole for the 1919 race at 104.7 mph, and was the first pole sitter over 100. The car led early but finished 11th, as Thomas backed off when two teammates crashed with problems due to tire/wheel issues on an extremely rough Speedway surface that hadn’t been used during World War I.",
+    "STORIES — Rene Thomas and friend Ernest Henry had collaborated on the design of the Delage that won the 1914 Indy 500. In late 1918, they convinced Ballot (“BA-low”) to tackle the 500, the world’s first major race after WWI, to burnish the Ballot brand. Before this, Ballot made motors — for cars, boats and planes — but never a complete car. In early 1919, Henry designed a car with an advanced 8-cylinder engine similar in design to the 1913 DOHC Peugeot. In just over 100 days, four cars were completed and sent to Indianapolis.",
+    "DESIGN & AESTHETICS — (1) The underslung front suspension made the car low and sleek. (2) Photo records indicated several modifications made to the car during practice at the Speedway (handhold on cowling, steering column brace, bracing bracket between seats), and these were incorporated into the most recent restoration.",
+    "NON-OBVIOUS INSIGHT — (1) Originally thought to be the number 33 car (SN 1001), “witness marks” from comparison photos showed this to be the number 31 car pole-winning car (SN 1003) during 2016-19 restoration. (2) At conclusion of latest restoration, it was repainted using original formula of linseed oil-based paint applied with a brush, as it was done in 1919, with color carefully deduced from grey-tone matching of black and while archive photos with test colors."
+  ],
+  "dash_photos": [
+    "cars/ballot-indy-car-1919/dash/dashboard-controls-page-9.png",
+    "cars/ballot-indy-car-1919/dash/img-0116.jpg",
+    "cars/ballot-indy-car-1919/dash/img-0117.jpg"
+  ],
+  "gallery_photos": [
+    "cars/ballot-indy-car-1919/photos/17-indy-1919-high-resolution-33-bablot-dnf-dxo.jpg",
+    "cars/ballot-indy-car-1919/photos/19-starting-grid-1919.jpg",
+    "cars/ballot-indy-car-1919/photos/1919-number-31.jpg",
+    "cars/ballot-indy-car-1919/photos/22-indy-1919-chassagne-33-ballot-high-resolution.jpg",
+    "cars/ballot-indy-car-1919/photos/fototechnika-scan-2-c.jpg",
+    "cars/ballot-indy-car-1919/photos/fototechnika-scan-2-ca.jpg",
+    "cars/ballot-indy-car-1919/photos/img-0061.jpg",
+    "cars/ballot-indy-car-1919/photos/num31a.jpg"
+  ],
+  "articles": [
+    {
+      "title": "AAC_Ballot 1919_Sayers_2017",
+      "category": "AdoptaCar",
+      "path": "cars/ballot-indy-car-1919/articles/adoptacar/aac-ballot-1919-sayers-2017.pdf"
+    },
+    {
+      "title": "BALLOT 1919 Indy",
+      "category": "History",
+      "path": "cars/ballot-indy-car-1919/articles/history/ballot-1919-indy.pdf"
+    },
+    {
+      "title": "Ballot Handout",
+      "category": "History",
+      "path": "cars/ballot-indy-car-1919/articles/history/ballot-handout.pdf"
+    },
+    {
+      "title": "Text Panel Ballot - 2020 Text Revised",
+      "category": "History",
+      "path": "cars/ballot-indy-car-1919/articles/history/text-panel-ballot-2020-text-revised.pdf"
+    },
+    {
+      "title": "2023 May Mythbusters Ballot Wharton",
+      "category": "TappetClatter",
+      "path": "cars/ballot-indy-car-1919/articles/tappetclatter/2023-may-mythbusters-ballot-wharton.pdf"
+    },
+    {
+      "title": "Ballot Article Edit 5",
+      "category": "TappetClatter",
+      "path": "cars/ballot-indy-car-1919/articles/tappetclatter/ballot-article-edit-5.pdf"
+    },
+    {
+      "title": "Text Panel Ballot - 2020 Text Revised",
+      "category": "Training Material",
+      "path": "cars/ballot-indy-car-1919/articles/training-material/text-panel-ballot-2020-text-revised.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.box.com/shared/static/89yapn1t8akidvnvhljlpokmtg0158wp.jpg",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103280"
+  }
+}

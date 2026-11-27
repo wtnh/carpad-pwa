@@ -1,0 +1,79 @@
+{
+  "id": "67",
+  "slug": "cadillac-series-61-lemonstre-1950",
+  "title": "Cadillac Series 61 LeMonstre 1950",
+  "make": "Cadillac",
+  "model": "Series 61 Le Mans “Petite Petaud”",
+  "year": 1950,
+  "country": "United States",
+  "gallery": "Vitesse",
+  "station": 7,
+  "gallery_seq": 31,
+  "descr": "Serial No. 506111399: Eight-cylinder, 90 degree vee engine, overhead valves, 331 cubic inches, 160 hp at 3800 rpm.",
+  "thumbnail": "/thumbs/cadillac-series-61-lemonstre-1950.webp",
+  "facts": [
+    "HEADLINE — An American brute takes on the best of Europe, Part One.",
+    "FACTS — An impressive 10th overall finish in 1950 Le Mans with a lightly modified production car, dubbed Petite Petaud (“A Little Clumsy”) by the French.",
+    "STORIES — (1) Inspired by C. Miles Collier’s effort at Le Mans in 1939, Briggs Cunningham wanted to test the waters to see how an American car could do in a 24-hour road race. When his original blended “Fordillac” entry was rejected, he obtained two Cadillac Series 61s. This car was assigned to his friends from ARCA, C. Miles and Sam Collier. (2) The car suffered late-race transmission damage after avoiding a dog that wandered onto the track.",
+    "DESIGN/AESTHETICS — The Series 61 was Cadillac’s smallest and lightest model (at 3900 lbs!) with America’s most powerful engine, the Cadillac V8.",
+    "INSIGHT — The pair of Cadillacs were the first American cars with American drivers at Le Mans in over 20 years. [Charles Moran, Jr., Du Pont G, 1929 — also 5 Stutzes]"
+  ],
+  "dash_photos": [
+    "cars/cadillac-series-61-lemonstre-1950/dash/20160618-134815522-ios.jpg",
+    "cars/cadillac-series-61-lemonstre-1950/dash/cadillac-type-61-lemans-lemonstre1950-page-1.jpeg",
+    "cars/cadillac-series-61-lemonstre-1950/dash/dashboard-controls-page-21.png",
+    "cars/cadillac-series-61-lemonstre-1950/dash/dashboard-controls-page-22.png"
+  ],
+  "gallery_photos": [
+    "cars/cadillac-series-61-lemonstre-1950/photos/004.jpg",
+    "cars/cadillac-series-61-lemonstre-1950/photos/1950lemanscpe-2.jpg",
+    "cars/cadillac-series-61-lemonstre-1950/photos/4434fed0-8825-4c74-942c-3357e0c6925c.jpg",
+    "cars/cadillac-series-61-lemonstre-1950/photos/b3536863-3a06-43e9-80fa-34decaf9520a.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Caddy50 LeMans",
+      "category": "History",
+      "path": "cars/cadillac-series-61-lemonstre-1950/articles/history/caddy50-lemans.pdf"
+    },
+    {
+      "title": "Les Monstres Return to Le Mans Car  Driver 6-1999",
+      "category": "History",
+      "path": "cars/cadillac-series-61-lemonstre-1950/articles/history/les-monstres-return-to-le-mans-car-driver-6-1999.pdf"
+    },
+    {
+      "title": "SCCA Newsletter on Cunningham-LeMans article from July-August 1950 issue",
+      "category": "History",
+      "path": "cars/cadillac-series-61-lemonstre-1950/articles/history/scca-newsletter-on-cunningham-lemans-article-from-july-august-1950-issue.pdf"
+    },
+    {
+      "title": "The Monster of Le Mans",
+      "category": "History",
+      "path": "cars/cadillac-series-61-lemonstre-1950/articles/history/the-monster-of-le-mans.pdf"
+    },
+    {
+      "title": "1951 Cadillac Engine Rebuild TC Apr2016",
+      "category": "TappetClatter",
+      "path": "cars/cadillac-series-61-lemonstre-1950/articles/tappetclatter/1951-cadillac-engine-rebuild-tc-apr2016.pdf"
+    },
+    {
+      "title": "2023 January Aero LeMonstre and Jorgensen Gurney Flap Vincent",
+      "category": "TappetClatter",
+      "path": "cars/cadillac-series-61-lemonstre-1950/articles/tappetclatter/2023-january-aero-lemonstre-and-jorgensen-gurney-flap-vincent.pdf"
+    },
+    {
+      "title": "2023 September LeMonstre at LeMans Jensen",
+      "category": "TappetClatter",
+      "path": "cars/cadillac-series-61-lemonstre-1950/articles/tappetclatter/2023-september-lemonstre-at-lemans-jensen.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_86",
+      "category": "Training Material",
+      "path": "cars/cadillac-series-61-lemonstre-1950/articles/training-material/training-manual-may-2014-page-86.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1950-cadillac-series-61/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103335"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "",
+  "slug": "fiat-600-multipla-1960",
+  "title": "Fiat 600 Multipla 1960",
+  "make": "Fiat 600",
+  "model": "Multipla",
+  "year": 1960,
+  "country": "Italy",
+  "gallery": "Shop",
+  "station": 11,
+  "gallery_seq": 3,
+  "descr": "4 cyl inline pushrod 633cc, 21.2hp @ 4,500 rpm , 1,543 lb, 4 spd manual Trans, 4/5 or 6 pass, Top Speed 57mph",
+  "thumbnail": "/thumbs/fiat-600-multipla-1960.webp",
+  "facts": [
+    "HEADLINE — The first mini-van.",
+    "FACTS — In answer to the baby-boom of post-WWII Italy, Fiat based this multi-purpose vehicle on the their 600 sedan. It came in three factory versions: A four-seat taxi, with front seat as luggage shelf, a 4 to 5 passenger “camper” with back seats folding to a bed, and the six-seat mini-van such as this one. Nearly 240,000 were built from 1956 through 1966.",
+    "STORIES — The Miles Collier Collection’s car had endured much time with rodents living inside, so a complete and faithful in-house restoration was in order. The only changes made to the car were concessions to modern traffic — a 1050 cc Fiat Abarth motor has triple the power over the car’s original 767 cc unit, and the brakes are now dual-circuit. The original cost of the car in 1960 was $1,198 (743,000 lire), and a Revs technician figured that around $100,000 was spent on the restoration. The Multipla now promotes Revs at a wide range of public events.",
+    "DESIGN & AESTHETICS — Dante Giacosa’s people-mover ended up being under 1400 lbs in weight and sat on just a 79-inch wheelbase, with the driver’s seat set far forward over the front suspension. This had the benefit of quick steering and great agility. But performance of the first models was limited by a 25 hp motor, so that 0-to-50 took 40 seconds.",
+    "NON-OBVIOUS INSIGHT — Fiat resurrected the Multipla nameplate from 1998 to 2012, as a compact multi-purpose vehicle that came to be regarded as one of the ugliest cars ever made."
+  ],
+  "dash_photos": [
+    "cars/fiat-600-multipla-1960/dash/engine-installed1.jpg",
+    "cars/fiat-600-multipla-1960/dash/fiat-multipla-dashboard-layout-starting-instructions-page-1.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/fiat-600-multipla-1960/photos/1959-fiat-600-multipla-tipo-100-108.jpg",
+    "cars/fiat-600-multipla-1960/photos/multipla-diagram.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Fiat Multipla - Collier Collierautomedia 2021",
+      "category": "History",
+      "path": "cars/fiat-600-multipla-1960/articles/history/fiat-multipla-collier-collierautomedia-2021.pdf"
+    },
+    {
+      "title": "Fiat Multipla - Lanoway TC 2-2021",
+      "category": "History",
+      "path": "cars/fiat-600-multipla-1960/articles/history/fiat-multipla-lanoway-tc-2-2021.pdf"
+    },
+    {
+      "title": "multipla - uncredited",
+      "category": "History",
+      "path": "cars/fiat-600-multipla-1960/articles/history/multipla-uncredited.pdf"
+    },
+    {
+      "title": "Fiat Multipla - Proof",
+      "category": "TappetClatter",
+      "path": "cars/fiat-600-multipla-1960/articles/tappetclatter/fiat-multipla-proof.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

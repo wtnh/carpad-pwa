@@ -1,0 +1,2 @@
+export interface CarArticle { title: string; category: string; path: string; }
+export interface CarRecord { id: string; slug: string; title: string; make: string; model: string; year: number|null; country: string; gallery: string; station: number; gallery_seq: number; descr: string; thumbnail: string; facts: string[]; dash_photos: string[]; gallery_photos: string[]; articles: CarArticle[]; links: { revs_website: string; visitor_app: string; }; }

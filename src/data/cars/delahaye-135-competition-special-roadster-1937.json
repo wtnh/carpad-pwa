@@ -1,0 +1,86 @@
+{
+  "id": "61",
+  "slug": "delahaye-135-competition-special-roadster-1937",
+  "title": "Delahaye 135 Competition Special Roadster 1937",
+  "make": "Delahaye",
+  "model": "135MS Special Roadster by Figoni & Falaschi",
+  "year": 1937,
+  "country": "France",
+  "gallery": "Vitesse",
+  "station": 7,
+  "gallery_seq": 25,
+  "descr": "Serial No. 48563: Six-cylinder in-line pushrod engine",
+  "thumbnail": "/thumbs/delahaye-135-competition-special-roadster-1937.webp",
+  "facts": [
+    "HEADLINE — High water mark of pre-WWII Art Deco styling.",
+    "FACTS — Built as a show car, but its mechanical DNA was similar to the 1938 Le Mans winning Delahaye.",
+    "STORIES — A Revs restoration, with reproduced modern iridescent paint and color recalling original “fish scale”-enhanced paint.",
+    "DESIGN/AESTHETICS — Its Figoni and Falaschi coachwork appears to be a cloud floating on air with its fluid lines, while passengers “floated” in an interior of Hermes leather. A special “Three Olives” panel forming machine, dating to the mid-1800s France, was used to make large, complex curved shapes on this and other such cars.",
+    "INSIGHT — (1) Grill bumpers were changed and middle headlamp removed after a year (see exhibit photos). (2) A scissors-jack is incorporated under each side of the car."
+  ],
+  "dash_photos": [
+    "cars/delahaye-135-competition-special-roadster-1937/dash/20150810-144722009-ios.jpg",
+    "cars/delahaye-135-competition-special-roadster-1937/dash/20150810-174307653-ios.jpg",
+    "cars/delahaye-135-competition-special-roadster-1937/dash/dashboard-controls-page-40.png"
+  ],
+  "gallery_photos": [
+    "cars/delahaye-135-competition-special-roadster-1937/photos/1936-delahaye-135-f-f.jpg",
+    "cars/delahaye-135-competition-special-roadster-1937/photos/1937-delahaye-135m-figoni-et-falaschi-side.jpg",
+    "cars/delahaye-135-competition-special-roadster-1937/photos/1948-delahaye-135m-figoni-et-falaschi-3.jpg",
+    "cars/delahaye-135-competition-special-roadster-1937/photos/20160627-065640-1.jpg",
+    "cars/delahaye-135-competition-special-roadster-1937/photos/delahaye-type-135-speedster-6cyl-001.jpg",
+    "cars/delahaye-135-competition-special-roadster-1937/photos/figoni-falaschi-delahaye-135ms-narval-1948.jpg",
+    "cars/delahaye-135-competition-special-roadster-1937/photos/talbot-lago-t23-by-figoni-et-falaschi-c1938.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Delahaye 1937",
+      "category": "AdoptaCar",
+      "path": "cars/delahaye-135-competition-special-roadster-1937/articles/adoptacar/delahaye-1937.pdf"
+    },
+    {
+      "title": "1937 Delahaye Type 135 A Paris Gown on Wheels  Gross",
+      "category": "History",
+      "path": "cars/delahaye-135-competition-special-roadster-1937/articles/history/1937-delahaye-type-135-a-paris-gown-on-wheels-gross.pdf"
+    },
+    {
+      "title": "Auction information",
+      "category": "History",
+      "path": "cars/delahaye-135-competition-special-roadster-1937/articles/history/auction-information.pdf"
+    },
+    {
+      "title": "F&F_patent_FR828030A",
+      "category": "History",
+      "path": "cars/delahaye-135-competition-special-roadster-1937/articles/history/f-f-patent-fr828030a.pdf"
+    },
+    {
+      "title": "Figoni Et Fflasche AQ Borgeson 1982c",
+      "category": "History",
+      "path": "cars/delahaye-135-competition-special-roadster-1937/articles/history/figoni-et-fflasche-aq-borgeson-1982c.pdf"
+    },
+    {
+      "title": "DELAHAYE TC Jan 2011",
+      "category": "TappetClatter",
+      "path": "cars/delahaye-135-competition-special-roadster-1937/articles/tappetclatter/delahaye-tc-jan-2011.pdf"
+    },
+    {
+      "title": "Delahaye TC Apr 2002",
+      "category": "TappetClatter",
+      "path": "cars/delahaye-135-competition-special-roadster-1937/articles/tappetclatter/delahaye-tc-apr-2002.pdf"
+    },
+    {
+      "title": "Delahaye TC Jan  2011",
+      "category": "TappetClatter",
+      "path": "cars/delahaye-135-competition-special-roadster-1937/articles/tappetclatter/delahaye-tc-jan-2011.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_74",
+      "category": "Training Material",
+      "path": "cars/delahaye-135-competition-special-roadster-1937/articles/training-material/training-manual-may-2014-page-74.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/delahaye/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103330"
+  }
+}

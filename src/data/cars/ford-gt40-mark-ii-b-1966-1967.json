@@ -1,0 +1,73 @@
+{
+  "id": "100",
+  "slug": "ford-gt40-mark-ii-b-1966-1967",
+  "title": "Ford GT40 Mark II-B 1966-1967",
+  "make": "Ford ",
+  "model": "GT40 Mark II-B",
+  "year": 1966,
+  "country": "Great Britain/United States",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 49,
+  "descr": "Serial No. P/1031/1047: Eight-cylinder 90 degree vee pushrod engine, two Holley four-choke carburetors 6982 cc, 500 bhp at 6000 rpm",
+  "thumbnail": "/thumbs/ford-gt40-mark-ii-b-1966-1967.webp",
+  "facts": [
+    "HEADLINE — Brute power to overcome continuing aerodynamic inefficiencies.",
+    "FACTS — The GT40 MKII pulls off the Le Mans win in 1966, with a 1-2-3 finish. This car ran in the ‘66 Le Mans, with Mario Andretti & Lucian Bianchi retiring after 5 hours. Dan Gurney almost won the ‘66 Sebring in it, when the engine failed in the final turn of the last lap. It won the 1000K at Reims in ‘67 (showing it’s livery from that race).",
+    "STORIES — Rules for “production” sports cars allowed for up to 7 liters, so switch was made to Ford’s 427 FE Galaxy engine used for NASCAR racing. Top speed now reached 200 mph.",
+    "DESIGN/AESTHETICS — The engine was de-tuned to 10.5 compression to improve reliability, and was Dyno tested for 45 hours to simulate Le Mans conditions and loads. Ingenious ducts from radiator pre-heated front brakes for cooler, nighttime running to ward off thermal shock (one of several innovations from Phil Remington).",
+    "INSIGHT — Note the WSC-mandated spare tire and “luggage compartment” box, holdover rules from an earlier time; the “Gurney Bump” door top, and a pit signal light set into upper left of windscreen."
+  ],
+  "dash_photos": [
+    "cars/ford-gt40-mark-ii-b-1966-1967/dash/20160102-151108075-ios.jpg",
+    "cars/ford-gt40-mark-ii-b-1966-1967/dash/20160114-144724919-ios.jpg",
+    "cars/ford-gt40-mark-ii-b-1966-1967/dash/dashboard-controls-page-49.png",
+    "cars/ford-gt40-mark-ii-b-1966-1967/dash/gt40-mkiib-dash.jpg",
+    "cars/ford-gt40-mark-ii-b-1966-1967/dash/hoods-off-training-6-15-revised-page-13.jpeg",
+    "cars/ford-gt40-mark-ii-b-1966-1967/dash/revs-open-hoods-bullet-points-page-22.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/ford-gt40-mark-ii-b-1966-1967/photos/1967-reims12h-231-005-sylvain-vi.jpg",
+    "cars/ford-gt40-mark-ii-b-1966-1967/photos/20160114-144814980-ios.jpg",
+    "cars/ford-gt40-mark-ii-b-1966-1967/photos/car-1-10.jpg",
+    "cars/ford-gt40-mark-ii-b-1966-1967/photos/car-1-11.jpg",
+    "cars/ford-gt40-mark-ii-b-1966-1967/photos/car-1-4.jpg",
+    "cars/ford-gt40-mark-ii-b-1966-1967/photos/car-1-6.jpg",
+    "cars/ford-gt40-mark-ii-b-1966-1967/photos/car-57-1.jpg",
+    "cars/ford-gt40-mark-ii-b-1966-1967/photos/car-57-15.jpg",
+    "cars/ford-gt40-mark-ii-b-1966-1967/photos/car-57-15a.jpg",
+    "cars/ford-gt40-mark-ii-b-1966-1967/photos/car-57-2.jpg",
+    "cars/ford-gt40-mark-ii-b-1966-1967/photos/car-57-24.jpg"
+  ],
+  "articles": [
+    {
+      "title": "FORD GT 40 both2",
+      "category": "AdoptaCar",
+      "path": "cars/ford-gt40-mark-ii-b-1966-1967/articles/adoptacar/ford-gt-40-both2.pdf"
+    },
+    {
+      "title": "ford GT40 MK II B Racing History",
+      "category": "History",
+      "path": "cars/ford-gt40-mark-ii-b-1966-1967/articles/history/ford-gt40-mk-ii-b-racing-history.pdf"
+    },
+    {
+      "title": "Ford v Ferrari review - John Wharton - Dec 2019",
+      "category": "TappetClatter",
+      "path": "cars/ford-gt40-mark-ii-b-1966-1967/articles/tappetclatter/ford-v-ferrari-review-john-wharton-dec-2019.pdf"
+    },
+    {
+      "title": "GT-40 MkII TC Mar 2002",
+      "category": "TappetClatter",
+      "path": "cars/ford-gt40-mark-ii-b-1966-1967/articles/tappetclatter/gt-40-mkii-tc-mar-2002.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_104",
+      "category": "Training Materials",
+      "path": "cars/ford-gt40-mark-ii-b-1966-1967/articles/training-materials/training-manual-may-2014-page-104.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1966-1967-ford-gt40-mark-ii-b/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103354"
+  }
+}

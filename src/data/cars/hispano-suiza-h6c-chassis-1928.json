@@ -1,0 +1,64 @@
+{
+  "id": "4",
+  "slug": "hispano-suiza-h6c-chassis-1928",
+  "title": "Hispano-Suiza H6C Chassis 1928",
+  "make": "Hispano-Suiza",
+  "model": "H6C Chassis",
+  "year": 1928,
+  "country": "France",
+  "gallery": "Vitesse",
+  "station": 6,
+  "gallery_seq": 14,
+  "descr": "Serial No. 2207 Six-cylinder in-line engine, single overhead camshaft, 7982 cc, 144 hp at 2500 rpm.",
+  "thumbnail": "/thumbs/hispano-suiza-h6c-chassis-1928.webp",
+  "facts": [
+    "Example of the way luxury automobiles were sold - custom coach sold separately.",
+    "One of the most advanced cars of its time.",
+    "Pioneered use of aluminum engine parts.",
+    "Chassis shows extremely high quality workmanship and attention to detail.",
+    "Its 6 cylinder engine derived from V8 engine developed by Birgit for WWI aircraft (Spad S.XII and the S.XIII)",
+    "Patented mechanical-servo brakes on all four wheels was a first, licensed to others."
+  ],
+  "dash_photos": [
+    "cars/hispano-suiza-h6c-chassis-1928/dash/dashboard-controls-page-53.png",
+    "cars/hispano-suiza-h6c-chassis-1928/dash/hoods-off-training-6-15-revised-page-7.jpeg",
+    "cars/hispano-suiza-h6c-chassis-1928/dash/revs-open-hoods-bullet-points-page-18.jpeg"
+  ],
+  "gallery_photos": [],
+  "articles": [
+    {
+      "title": "AAC_Hispano Suiza H6C by Kellner 1928_Billowes_2011",
+      "category": "AdoptaCar",
+      "path": "cars/hispano-suiza-h6c-chassis-1928/articles/adoptacar/aac-hispano-suiza-h6c-by-kellner-1928-billowes-2011.pdf"
+    },
+    {
+      "title": "Hispano-Suiza Stork Mascot",
+      "category": "History",
+      "path": "cars/hispano-suiza-h6c-chassis-1928/articles/history/hispano-suiza-stork-mascot.pdf"
+    },
+    {
+      "title": "HISPANO H6C TC Feb 2011",
+      "category": "TappetClatter",
+      "path": "cars/hispano-suiza-h6c-chassis-1928/articles/tappetclatter/hispano-h6c-tc-feb-2011.pdf"
+    },
+    {
+      "title": "HS Brake article proof",
+      "category": "TappetClatter",
+      "path": "cars/hispano-suiza-h6c-chassis-1928/articles/tappetclatter/hs-brake-article-proof.pdf"
+    },
+    {
+      "title": "Hispano-Suiza H6C TC Feb  2011",
+      "category": "TappetClatter",
+      "path": "cars/hispano-suiza-h6c-chassis-1928/articles/tappetclatter/hispano-suiza-h6c-tc-feb-2011.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_64",
+      "category": "Training Material",
+      "path": "cars/hispano-suiza-h6c-chassis-1928/articles/training-material/training-manual-may-2014-page-64.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1928-hispano-suiza-h6c-chassis/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103320"
+  }
+}

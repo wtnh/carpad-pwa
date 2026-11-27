@@ -1,0 +1,33 @@
+{
+  "id": "129",
+  "slug": "engine-cadillac-331",
+  "title": "Engine Cadillac 331",
+  "make": "Cadillac",
+  "model": "'331' Engine",
+  "year": 1950,
+  "country": "USA",
+  "gallery": "Vitesse",
+  "station": 7,
+  "gallery_seq": 31,
+  "descr": "V-8 Cyl, Pushrod OHV, 331 cu.in.",
+  "thumbnail": "/thumbs/engine-cadillac-331.webp",
+  "facts": [
+    "Ed Cole project set V-8 engine standards for next 30 years.",
+    "Larger Bore than stroke (over square) allowed high revs and compact size.",
+    "Display engine 1952 version with aftermarket Dual Carb manifold.",
+    "Forerunner of the iconic 'Small Block' Chevrolet engine."
+  ],
+  "dash_photos": [
+    "cars/engine-cadillac-331/dash/engines-pages-page-9.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/engine-cadillac-331/photos/caddy-rebuild-2.jpg",
+    "cars/engine-cadillac-331/photos/caddy-rebuild-3.jpg",
+    "cars/engine-cadillac-331/photos/caddy-rebuild-1.jpg"
+  ],
+  "articles": [],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

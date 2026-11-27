@@ -1,0 +1,78 @@
+{
+  "id": "13",
+  "slug": "porsche-906-carrera-6-1966",
+  "title": "Porsche 906 Carrera 6 1966",
+  "make": "Porsche",
+  "model": "906 Carrera 6",
+  "year": 1966,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 14,
+  "descr": "Serial No. 906125: Flat-six air-cooled engine, mounted midship, single overhead camshaft, 1991 cc, 210 hp at 8000 rpm.",
+  "thumbnail": "/thumbs/porsche-906-carrera-6-1966.webp",
+  "facts": [
+    "HEADLINE — The start of the Ferdinand Piëch design era.",
+    "FACTS — The 906 was developed in response to success of Ferrari Dino 196 in the early 60s. With a reduction in homologation from 100 to 50 cars, Piëch abandons the “outdated”  904 for this new one. Sister cars to this finished 4th through 7th behind the Ford GT40s at the 1966 Le Mans. A total of 62 were made, 52 of them with the 2-liter motor, at $11,000 each.",
+    "STORIES — Ferry’s son “Butzi” was ousted from head of design by cousin Ferdinand “Burli” Piëch, who hired 200 engineers focused on producing cars to win Le Mans.",
+    "DESIGN & AESTHETICS — (1) This marked a transition to the 6-cylinder Type 901/20 race engines, and a return to a tube frame, given reduced homologation requirements and issues repairing the 904’s box frame. Its high wheel arches were dictated by the use of surplus 904 15 in. 5-bolt wheels, brakes and suspensions. (2) This was the first Porsche design to be wind-tunnel tested.",
+    "NON-OBVIOUS INSIGHT — (1) The 906 was the last truly road-worthy Porsche racer (though no longer available through dealerships). (2) This car appeared on screen, playing a key role in season 2, episode 16 of the ‘80s TV series Miami Vice."
+  ],
+  "dash_photos": [
+    "cars/porsche-906-carrera-6-1966/dash/porsche-906-labelled.jpeg",
+    "cars/porsche-906-carrera-6-1966/dash/porsche-906-dash-900x600.jpg",
+    "cars/porsche-906-carrera-6-1966/dash/porsche-906-engine-900x600.jpg"
+  ],
+  "gallery_photos": [
+    "cars/porsche-906-carrera-6-1966/photos/906-125-nurburgring-1.jpg",
+    "cars/porsche-906-carrera-6-1966/photos/906-125-nurburgring-2.jpg",
+    "cars/porsche-906-carrera-6-1966/photos/miami-vice.jpg",
+    "cars/porsche-906-carrera-6-1966/photos/race-history-porsche-906-125.jpg"
+  ],
+  "articles": [
+    {
+      "title": "PORSCHE 906 Carrera 6 1966 by Jim Claeys",
+      "category": "AdoptaCar",
+      "path": "cars/porsche-906-carrera-6-1966/articles/adoptacar/porsche-906-carrera-6-1966-by-jim-claeys.pdf"
+    },
+    {
+      "title": "MC article 4-2013 906 value",
+      "category": "History",
+      "path": "cars/porsche-906-carrera-6-1966/articles/history/mc-article-4-2013-906-value.pdf"
+    },
+    {
+      "title": "Race History 906 1966-1969",
+      "category": "History",
+      "path": "cars/porsche-906-carrera-6-1966/articles/history/race-history-906-1966-1969.jpg"
+    },
+    {
+      "title": "Race History 906-125 1966-1970",
+      "category": "History",
+      "path": "cars/porsche-906-carrera-6-1966/articles/history/race-history-906-125-1966-1970.jpg"
+    },
+    {
+      "title": "porsche 906 1966 Race History",
+      "category": "History",
+      "path": "cars/porsche-906-carrera-6-1966/articles/history/porsche-906-1966-race-history.pdf"
+    },
+    {
+      "title": "Porsche 906-125 proof",
+      "category": "TappetClatter",
+      "path": "cars/porsche-906-carrera-6-1966/articles/tappetclatter/porsche-906-125-proof.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_155",
+      "category": "Training Materials",
+      "path": "cars/porsche-906-carrera-6-1966/articles/training-materials/training-manual-may-2014-page-155.jpeg"
+    },
+    {
+      "title": "Dash layout in German",
+      "category": "General",
+      "path": "cars/porsche-906-carrera-6-1966/articles/general/dash-layout-in-german.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1966-porsche-906-carrera-6/",
+    "visitor_app": ""
+  }
+}

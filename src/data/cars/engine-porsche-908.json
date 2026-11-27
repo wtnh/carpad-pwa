@@ -1,0 +1,34 @@
+{
+  "id": "126",
+  "slug": "engine-porsche-908",
+  "title": "Engine Porsche 908",
+  "make": "Porsche",
+  "model": "Type 908 Engine",
+  "year": 1968,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 18,
+  "descr": "Flat 8 Cyl, Twin Overhead Cam, 2,996 cc",
+  "thumbnail": "/thumbs/engine-porsche-908.webp",
+  "facts": [
+    "Built to race head to head in the 3 liter class with Ferrari and others.",
+    "Took only four months to get the first prototype into testing.",
+    "Based on the design of the 6 cyl. 916 engine."
+  ],
+  "dash_photos": [
+    "cars/engine-porsche-908/dash/engines-pages-908.jpeg"
+  ],
+  "gallery_photos": [],
+  "articles": [
+    {
+      "title": "2024 October Porsche 916 and 908 Engines Soloway",
+      "category": "TappetClatter",
+      "path": "cars/engine-porsche-908/articles/tappetclatter/2024-october-porsche-916-and-908-engines-soloway.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

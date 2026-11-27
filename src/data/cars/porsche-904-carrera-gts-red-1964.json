@@ -1,0 +1,68 @@
+{
+  "id": "22",
+  "slug": "porsche-904-carrera-gts-red-1964",
+  "title": "Porsche 904 Carrera GTS (Red) 1964",
+  "make": "Porsche",
+  "model": "904 Carrera GTS (Red)",
+  "year": 1964,
+  "country": "Germany",
+  "gallery": "Lobby",
+  "station": 1,
+  "gallery_seq": 5,
+  "descr": "Serial No. 904 046 Two liter (1966cc), twin overhead camshaft, Flat four, air cooled engine mounted midship, 180 hp at 7000rpm.",
+  "thumbnail": "/thumbs/porsche-904-carrera-gts-red-1964.webp",
+  "facts": [
+    "HEADLINE — A radical departure for Porsche sports racing.",
+    "FACTS — This was the successor to the 718 RSK, and marked Porsche’s return to focusing on sports car racing after its ill-fated foray in Formula One. At least 104 were built for homologation as a production class racer, with half intended as street cars at a cost of $7,000. It was the last Porsche racer you could buy from a dealership.",
+    "STORIES — (1) In street guise, the 904 was called the Carrera GTS, given the trademark Peugeot had on passenger car number-names with zeros in the middle. But, since Peugeot was only concerned with passenger cars, the race-designated versions of this car could be called 904s. There wasn’t much difference between the two designations. (2) While labeled as a street car, this car raced the Targa Florio and the Nurburgring 1000K in 1964.",
+    "DESIGN & AESTHETICS — The design was headed up by Dr. Porsche’s grandson/Ferry’s son “Butzi” while in his late 20s. The traditional Porsche tube frame design was ditched in favor of a more production-friendly steel perimeter box frame with a fiberglass body bonded on. It was the last Porsche to use the fabled Fuhrmann 4-cam motor.",
+    "NON-OBVIOUS INSIGHT — The idea for Porsche’s crest logo came from US distributor Max Hoffman, to convey the company’s roots. The horse represents Stuttgart’s city seal and it’s origin as a horse-breeding capitol."
+  ],
+  "dash_photos": [
+    "cars/porsche-904-carrera-gts-red-1964/dash/dashboard-controls-page-86.png",
+    "cars/porsche-904-carrera-gts-red-1964/dash/hoods-off-training-6-15-revised-page-6.jpeg",
+    "cars/porsche-904-carrera-gts-red-1964/dash/porsche-904-carrera-gts-engine-900x600.jpg",
+    "cars/porsche-904-carrera-gts-red-1964/dash/revs-open-hoods-bullet-points-page-4.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/porsche-904-carrera-gts-red-1964/photos/edward-ver-schneider-ownership-7-1967.jpg",
+    "cars/porsche-904-carrera-gts-red-1964/photos/edward-ver-schneider-ownership-7-1967a.jpg",
+    "cars/porsche-904-carrera-gts-red-1964/photos/letter-5-2010-ownership-history.jpg"
+  ],
+  "articles": [
+    {
+      "title": "904 Porsche Road Test R&T 7-1964",
+      "category": "History",
+      "path": "cars/porsche-904-carrera-gts-red-1964/articles/history/904-porsche-road-test-r-t-7-1964.pdf"
+    },
+    {
+      "title": "904 Racing Bill Wuesthoff",
+      "category": "History",
+      "path": "cars/porsche-904-carrera-gts-red-1964/articles/history/904-racing-bill-wuesthoff.pdf"
+    },
+    {
+      "title": "Porsche 904 GTS",
+      "category": "History",
+      "path": "cars/porsche-904-carrera-gts-red-1964/articles/history/porsche-904-gts.pdf"
+    },
+    {
+      "title": "Porsche 904 History Classic Porsche 12-2018",
+      "category": "History",
+      "path": "cars/porsche-904-carrera-gts-red-1964/articles/history/porsche-904-history-classic-porsche-12-2018.pdf"
+    },
+    {
+      "title": "porsche 904 red 1964 Race History",
+      "category": "History",
+      "path": "cars/porsche-904-carrera-gts-red-1964/articles/history/porsche-904-red-1964-race-history.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_111",
+      "category": "Training Materials",
+      "path": "cars/porsche-904-carrera-gts-red-1964/articles/training-materials/training-manual-may-2014-page-111.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1964-porsche-carrera-gts/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103270"
+  }
+}

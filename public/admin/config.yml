@@ -1,0 +1,71 @@
+backend:
+  name: proxy
+  proxy_url: http://localhost:8081/api/v1
+
+media_folder: "public/thumbs"
+public_folder: "/thumbs"
+
+collections:
+  - name: "cars"
+    label: "Collection Cars"
+    folder: "src/data/cars"
+    extension: "json"
+    format: "json"
+    create: true
+    slug: "{{slug}}"
+    identifier_field: "title"
+    summary: "{{title}} (Station {{station}})"
+    fields:
+      - { label: "Display Title", name: "title", widget: "string" }
+      - { label: "Make", name: "make", widget: "string", required: false }
+      - { label: "Model", name: "model", widget: "string", required: false }
+      - { label: "Year", name: "year", widget: "number", required: false }
+      - { label: "Country", name: "country", widget: "string", required: false }
+      - { label: "Station (1-11)", name: "station", widget: "number", default: 11 }
+      - { label: "Sightline Sequence", name: "gallery_seq", widget: "number", default: 999 }
+      - { label: "Gallery", name: "gallery", widget: "string", required: false }
+      - { label: "Thumbnail", name: "thumbnail", widget: "image", required: false }
+      - { label: "Mechanical Summary", name: "descr", widget: "text", required: false }
+      - { label: "Car Facts", name: "facts", widget: "list", field: { label: "Fact", name: "fact", widget: "string" } }
+      - { label: "Photos Button (R2 Image Paths)", name: "gallery_photos", widget: "list", required: false, field: { label: "R2 Path", name: "path", widget: "string" } }
+      - { label: "Dash & Engine Button (R2 Image Paths)", name: "dash_photos", widget: "list", required: false, field: { label: "R2 Path", name: "path", widget: "string" } }
+      - label: "Articles & PDF Buttons"
+        name: "articles"
+        widget: "list"
+        required: false
+        fields:
+          - { label: "Button Label (Title)", name: "title", widget: "string" }
+          - { label: "Category", name: "category", widget: "string", default: "General" }
+          - { label: "R2 PDF Path", name: "path", widget: "string" }
+      - label: "External Link Buttons"
+        name: "links"
+        widget: "object"
+        required: false
+        fields:
+          - { label: "Revs Website URL", name: "revs_website", widget: "string", required: false }
+          - { label: "Visitor App (OnCell) URL", name: "visitor_app", widget: "string", required: false }
+
+  - name: "settings"
+    label: "App Menus"
+    files:
+      - name: "aux_menu"
+        label: "Auxiliary Menu (Top-Left Drawer)"
+        file: "src/data/menu.json"
+        fields:
+          - label: "R2 Document Folders (Manufacturers, People, Places, etc.)"
+            name: "categories"
+            widget: "list"
+            fields:
+              - { label: "Folder Name", name: "name", widget: "string" }
+              - label: "Documents in Folder"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Document Title", name: "title", widget: "string" }
+                  - { label: "R2 File Path", name: "path", widget: "string" }
+          - label: "External Web Links"
+            name: "external_links"
+            widget: "list"
+            fields:
+              - { label: "Menu Label", name: "label", widget: "string" }
+              - { label: "URL", name: "url", widget: "string" }

@@ -1,0 +1,49 @@
+{
+  "id": "49",
+  "slug": "lancia-lambda-1927",
+  "title": "Lancia Lambda 1927",
+  "make": "Lancia",
+  "model": "Lambda Torpedo Tourer",
+  "year": 1927,
+  "country": "Italy",
+  "gallery": "Vitesse",
+  "station": 11,
+  "gallery_seq": 9,
+  "descr": "Serial No. 17181: Narrow angle (14 degree) V4 engine, two valves per cylinder, single overhead camshaft 2370 cc, 59 hp at 3250 rpm",
+  "thumbnail": "/thumbs/lancia-lambda-1927.webp",
+  "facts": [
+    "HEADLINE — The first unibody production car.",
+    "FACTS — Lighter weight meant no dependence on a big motor to go fast. The (first production) V4 engine was perfectly capable of making this a performance car.",
+    "STORIES — A rough sea cruise crossing is said to have inspired Vincenzo Lancia to emulate the stressed panel hull of ships for automobiles, a radical departure from conventional ladder-frame chassis construction of the day.",
+    "DESIGN/AESTHETICS — Unibody allowed lower passenger compartment, and resulting driveshaft tunnel gave even more rigidity.",
+    "INSIGHT — (1) Only car in the Collection with a “sliding pillar” independent front suspension, as also seen on Morgan three-wheelers at that time. (2) Lancia Automobile founders Vincenzo Lancia and Claudio Fogolin formed the company while they were Fiat race drivers. Vincenzo came to Fiat as an inspector, then driver, after Turin Technical School (studying bookkeeping)."
+  ],
+  "dash_photos": [
+    "cars/lancia-lambda-1927/dash/20150623-135616701-ios.jpg",
+    "cars/lancia-lambda-1927/dash/dashboard-controls-page-60.png"
+  ],
+  "gallery_photos": [
+    "cars/lancia-lambda-1927/photos/20151207-143357127-ios.jpg",
+    "cars/lancia-lambda-1927/photos/7th-factory-john-turner.jpg",
+    "cars/lancia-lambda-1927/photos/ab20-large-guy-griffiths.jpg",
+    "cars/lancia-lambda-1927/photos/lambda-i927-mm-r-100dpi-001.jpg",
+    "cars/lancia-lambda-1927/photos/lambda-mm-hr003s.jpg",
+    "cars/lancia-lambda-1927/photos/beatson-gardiner-john-turner.jpg"
+  ],
+  "articles": [
+    {
+      "title": "2023 January Unibody Lancia Jensen",
+      "category": "TappetClatter",
+      "path": "cars/lancia-lambda-1927/articles/tappetclatter/2023-january-unibody-lancia-jensen.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_58",
+      "category": "Training Material",
+      "path": "cars/lancia-lambda-1927/articles/training-material/training-manual-may-2014-page-58.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.box.com/s/raywb0nkuwpg0ym6t8naabzac4k48y9a",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103315"
+  }
+}

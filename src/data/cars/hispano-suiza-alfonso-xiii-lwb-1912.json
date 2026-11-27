@@ -1,0 +1,60 @@
+{
+  "id": "26",
+  "slug": "hispano-suiza-alfonso-xiii-lwb-1912",
+  "title": "Hispano Suiza Alfonso XIII LWB 1912",
+  "make": "Hispano Suiza",
+  "model": "15T Alfonso XIII Torpedo Sport (LWB)",
+  "year": 1912,
+  "country": "Spain",
+  "gallery": "Vitesse",
+  "station": 5,
+  "gallery_seq": 1,
+  "descr": "Serial No. 1858 4-cyl, 3619 cc, 40-45 HP, HP to WT Ratio: 39.2, Weight: 1764 pounds",
+  "thumbnail": "/thumbs/hispano-suiza-alfonso-xiii-lwb-1912.webp",
+  "facts": [
+    "HEADLINE — An early brand known for meticulous engineering, quality, performance and style.",
+    "FACTS — Preserved after 82 years in the same family. This is one of seven of the long wheelbase models that survive, and it’s in virtually original and running condition. Electric system and instrument panel were improvements added later.",
+    "STORIES — This car was built in France, where the factory moved for better labor contracts and importing, but spent most of its time in Spain. Vintage car expert Eddie Berrisford found “witness marks” in rear floor for apparent machine gun mounts (perhaps this participated in the Spanish Civil War?).",
+    "DESIGN/AESTHETICS — The long-wheelbase touring design was not necessarily a sports car, but the sporting underpinnings are there.",
+    "NON-OBVIOUS INSIGHT — Co-owner and Swiss engineer Marc Birkgit designed dozens of cars (including EVs and a hybrid), as well as aviation motors, from 1905 to 1938. He started as a watchmaker."
+  ],
+  "dash_photos": [
+    "cars/hispano-suiza-alfonso-xiii-lwb-1912/dash/20150616-134940536-ios.jpg",
+    "cars/hispano-suiza-alfonso-xiii-lwb-1912/dash/dashboard-controls-page-54.png"
+  ],
+  "gallery_photos": [
+    "cars/hispano-suiza-alfonso-xiii-lwb-1912/photos/l-1916-m-2174-r-2110-uk-1950s-001b.jpg",
+    "cars/hispano-suiza-alfonso-xiii-lwb-1912/photos/hs-a13-100.jpg"
+  ],
+  "articles": [
+    {
+      "title": "1912 Hispano LWB master copy opened 27 8 19-1",
+      "category": "History",
+      "path": "cars/hispano-suiza-alfonso-xiii-lwb-1912/articles/history/1912-hispano-lwb-master-copy-opened-27-8-19-1.pdf"
+    },
+    {
+      "title": "HISPANO-SUIZA Alfonso TC ARTICLE Feb 09",
+      "category": "History",
+      "path": "cars/hispano-suiza-alfonso-xiii-lwb-1912/articles/history/hispano-suiza-alfonso-tc-article-feb-09.pdf"
+    },
+    {
+      "title": "Specifications 45Hp -Emilio Polo",
+      "category": "History",
+      "path": "cars/hispano-suiza-alfonso-xiii-lwb-1912/articles/history/specifications-45hp-emilio-polo.pdf"
+    },
+    {
+      "title": "HISPANO-SUIZA Alfonso TC ARTICLE Feb 09",
+      "category": "TappetClatter",
+      "path": "cars/hispano-suiza-alfonso-xiii-lwb-1912/articles/tappetclatter/hispano-suiza-alfonso-tc-article-feb-09.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_51",
+      "category": "Training Material",
+      "path": "cars/hispano-suiza-alfonso-xiii-lwb-1912/articles/training-material/training-manual-may-2014-page-51.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1912-hispano-suiza-alfonso-xiii-lwb/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103307"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "16",
+  "slug": "porsche-917-pa-1969",
+  "title": "Porsche 917 PA 1969",
+  "make": "Porsche",
+  "model": "917 PA",
+  "year": 1969,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 20,
+  "descr": "Serial No. 917 028 Flat-twelve air-cooled engine, mounted midship, twin overhead camshafts, fuel injected, 4494 cc, 580 hp at 8400 rpm.",
+  "thumbnail": "/thumbs/porsche-917-pa-1969.webp",
+  "facts": [
+    "HEADLINE — The first foray into eventual dominance of the Can-Am series.",
+    "FACTS — Despite early domination of the Can-Am series by McLarens (with 10% more hp) this car was relatively successful “out of the box”, finishing 4th in the 1969 championship. When the flat-12 engine later was turbocharged for up to 1,100 hp, Mark Donohue went on to dominate the Can-Am series by 1972 in the 917/30.",
+    "STORIES — “Burli” Piëch was persuaded to build this for Can-Am after Volkswagen of America agreed to sponsor the program (as “Porsche-Audi – PA”) and driver Jo Siffert added his voice.",
+    "DESIGN & AESTHETICS — The car’s body was inspired by the 908/02 “Flunder”.",
+    "NON-OBVIOUS INSIGHT — Porsche was finishing development of a 16 cylinder engine when the Can-Am rules were changed for 1974, virtually ending the series."
+  ],
+  "dash_photos": [
+    "cars/porsche-917-pa-1969/dash/917-pa-cockpit-crop-900x600.jpg",
+    "cars/porsche-917-pa-1969/dash/917-pa-engine-900x600.jpg",
+    "cars/porsche-917-pa-1969/dash/porsche-917-pa-labelled.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/porsche-917-pa-1969/photos/20160416-134938003-ios.jpg",
+    "cars/porsche-917-pa-1969/photos/20160419-210417073-ios.jpg",
+    "cars/porsche-917-pa-1969/photos/siffert-917shell.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Porsche 917 PA 1969",
+      "category": "AdoptaCar",
+      "path": "cars/porsche-917-pa-1969/articles/adoptacar/porsche-917-pa-1969.pdf"
+    },
+    {
+      "title": "PDF300A_20061204_143120",
+      "category": "History",
+      "path": "cars/porsche-917-pa-1969/articles/history/pdf300a-20061204-143120.pdf"
+    },
+    {
+      "title": "Porsche 917 PA 1969",
+      "category": "History",
+      "path": "cars/porsche-917-pa-1969/articles/history/porsche-917-pa-1969.pdf"
+    },
+    {
+      "title": "Porsche 917 PA at 2014 Goodwood",
+      "category": "History",
+      "path": "cars/porsche-917-pa-1969/articles/history/porsche-917-pa-at-2014-goodwood.pdf"
+    },
+    {
+      "title": "Porsche Turbo Unfair Advantage",
+      "category": "History",
+      "path": "cars/porsche-917-pa-1969/articles/history/porsche-turbo-unfair-advantage.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_159",
+      "category": "Training Materials",
+      "path": "cars/porsche-917-pa-1969/articles/training-materials/training-manual-may-2014-page-159.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1969-porsche-917-pa/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103266"
+  }
+}

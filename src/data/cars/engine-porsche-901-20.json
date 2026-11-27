@@ -1,0 +1,38 @@
+{
+  "id": "123",
+  "slug": "engine-porsche-901-20",
+  "title": "Engine Porsche 901-20",
+  "make": "Porsche",
+  "model": "Type 901/20 Engine",
+  "year": null,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 17,
+  "descr": "Flat 6 Cyl, Single Overhead Cam, 1,991cc",
+  "thumbnail": "/thumbs/engine-porsche-901-20.webp",
+  "facts": [
+    "119 pounds lighter and at 210 HP was 25% more powerful that a stock 901 engine.",
+    "Used in Carrera versions of 911 and 904, 906."
+  ],
+  "dash_photos": [
+    "cars/engine-porsche-901-20/dash/engines-pages-page-2.jpeg"
+  ],
+  "gallery_photos": [],
+  "articles": [
+    {
+      "title": "Type 901 engine ",
+      "category": "History",
+      "path": "cars/engine-porsche-901-20/articles/history/type-901-engine.pdf"
+    },
+    {
+      "title": "2024 September Porsche 901 Engine Soloway",
+      "category": "TappetClatter",
+      "path": "cars/engine-porsche-901-20/articles/tappetclatter/2024-september-porsche-901-engine-soloway.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

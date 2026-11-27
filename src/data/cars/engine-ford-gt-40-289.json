@@ -1,0 +1,28 @@
+{
+  "id": "135",
+  "slug": "engine-ford-gt-40-289",
+  "title": "Engine Ford GT-40 289",
+  "make": "Ford",
+  "model": "Windsor 289 Engine",
+  "year": 1965,
+  "country": "USA",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 50,
+  "descr": "V-8 Cyl, Pushrod OHV, 289 cu.in.",
+  "thumbnail": "/thumbs/engine-ford-gt-40-289.webp",
+  "facts": [
+    "In 1965 Carroll Shelby brought the 289 cu. in. Ford engine from his Cobras to the GT40 to replace the Ford 256 “Indy” Engine.",
+    "30 of the 87 Mk. I GT-40s had engines detuned for use on the street, from 380 hp to “only” 335.",
+    "Mk. I GT-40s first raced in 1964, but 289 versions went on to win LeMans in 1968 & ’69."
+  ],
+  "dash_photos": [
+    "cars/engine-ford-gt-40-289/dash/engines-pages-page-16.jpeg"
+  ],
+  "gallery_photos": [],
+  "articles": [],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

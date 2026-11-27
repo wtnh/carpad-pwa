@@ -1,0 +1,73 @@
+{
+  "id": "57",
+  "slug": "packard-twelve-sport-phaeton-1933",
+  "title": "Packard Twelve Sport Phaeton 1933",
+  "make": "Packard",
+  "model": "Twelve Dual Cowl Sport Phaeton",
+  "year": 1933,
+  "country": "United States",
+  "gallery": "Automobility",
+  "station": 3,
+  "gallery_seq": 8,
+  "descr": "Serial No. 2069-5491: Twelve-cylinder, 67 degree vee engine, 445.47 cubic inches, 160 hp at 3200 rpm.",
+  "thumbnail": "/thumbs/packard-twelve-sport-phaeton-1933.webp",
+  "facts": [
+    "More understated luxury than the Duesenberg.",
+    "Appealed more to corporate and government leaders than to movie stars.",
+    "Custom coach-built body by Dietrich of Detroit. Raymond Dietrich had earlier co-founded LaBaron coach works, responsible for the body of the adjacent Duesenberg.",
+    "Dual cowl windshield for rear seat passengers was true luxury feature; rolls down behind front seat.",
+    "Survived the Depression by appealing to a wider audience.",
+    "V12 engine was one way to differentiate in a limited market.",
+    "Smoothness and power of earlier Packard “Twin-Six” V12 motors inspired Enzo Ferrari to use V12s in his early Ferraris."
+  ],
+  "dash_photos": [
+    "cars/packard-twelve-sport-phaeton-1933/dash/dashboard-controls-page-79.png",
+    "cars/packard-twelve-sport-phaeton-1933/dash/hoods-off-training-6-15-revised-page-32.jpeg",
+    "cars/packard-twelve-sport-phaeton-1933/dash/revs-open-hoods-bullet-points-page-13.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/packard-twelve-sport-phaeton-1933/photos/20150602-134239947-ios.jpg",
+    "cars/packard-twelve-sport-phaeton-1933/photos/201442651-mike-ellis-onaiaphoto-com.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Packard  1933 Adopt-a-Car",
+      "category": "AdoptaCar",
+      "path": "cars/packard-twelve-sport-phaeton-1933/articles/adoptacar/packard-1933-adopt-a-car.pdf"
+    },
+    {
+      "title": "Dietrich-Coachbuilder R&T 8-1964",
+      "category": "History",
+      "path": "cars/packard-twelve-sport-phaeton-1933/articles/history/dietrich-coachbuilder-r-t-8-1964.pdf"
+    },
+    {
+      "title": "Le Baron and Packard by Hugo Pfau",
+      "category": "History",
+      "path": "cars/packard-twelve-sport-phaeton-1933/articles/history/le-baron-and-packard-by-hugo-pfau.pdf"
+    },
+    {
+      "title": "PACKARD Sports Phaeton 1933",
+      "category": "History",
+      "path": "cars/packard-twelve-sport-phaeton-1933/articles/history/packard-sports-phaeton-1933.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_43",
+      "category": "History",
+      "path": "cars/packard-twelve-sport-phaeton-1933/articles/history/training-manual-may-2014-page-43.jpeg"
+    },
+    {
+      "title": "Packard V12 proof",
+      "category": "TappetClatter",
+      "path": "cars/packard-twelve-sport-phaeton-1933/articles/tappetclatter/packard-v12-proof.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_43",
+      "category": "Training Material",
+      "path": "cars/packard-twelve-sport-phaeton-1933/articles/training-material/training-manual-may-2014-page-43.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1933-packard-twelve-sport-phaeton/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103235"
+  }
+}

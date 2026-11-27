@@ -1,0 +1,61 @@
+{
+  "id": "31",
+  "slug": "vauxhall-quicksilver-1927",
+  "title": "Vauxhall Quicksilver 1927",
+  "make": "Vauxhall",
+  "model": "30/98 Type 0E Velox",
+  "year": 1927,
+  "country": "Great Britain",
+  "gallery": "Vitesse",
+  "station": 6,
+  "gallery_seq": 10,
+  "descr": "Serial No. OE 305 Four-cylinder in-line pushrod engine, 4224 cc, 120+ hp at 3500 rpm.",
+  "thumbnail": "/thumbs/vauxhall-quicksilver-1927.webp",
+  "facts": [
+    "HEADLINE — An eye-catching “hot rodded” European touring car.",
+    "FACTS — One of the last built of this model, spanning 596 cars over 14 years.",
+    "STORIES — Originally owned (in blue) by a young Henry B. DuPont, it was acquired after WWII by Col. George Felton, who hot-rodded it…",
+    "DESIGN/AESTHETICS — …Felton beefed up the engine, brakes and suspension, and replaced the running boards with cycle fenders. He also stripped the paint down to polished aluminum (hence “Quicksilver”).",
+    "INSIGHT — (1) Raced in first post-WWII road race at Watkins Glen GP in 1948 (DNF); 9th in ’49 (as pictured in exhibit photo). This was two decades after the car was built. (2) Tonneau cover over the back seat was used for ‘streamlining”."
+  ],
+  "dash_photos": [
+    "cars/vauxhall-quicksilver-1927/dash/20151103-143342423-ios.jpg",
+    "cars/vauxhall-quicksilver-1927/dash/20151103-143353663-ios.jpg",
+    "cars/vauxhall-quicksilver-1927/dash/dashboard-controls-vaux1927-quicksilver.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/vauxhall-quicksilver-1927/photos/20151207-143823240-ios.jpg",
+    "cars/vauxhall-quicksilver-1927/photos/618729-1000-0-2x.jpg"
+  ],
+  "articles": [
+    {
+      "title": "AAC_Vauxhall 30-98 Type OE 1927_Briggs_2010",
+      "category": "AdoptaCar",
+      "path": "cars/vauxhall-quicksilver-1927/articles/adoptacar/aac-vauxhall-30-98-type-oe-1927-briggs-2010.pdf"
+    },
+    {
+      "title": "vauxhall  1927 Velox 30-98 Race History",
+      "category": "History",
+      "path": "cars/vauxhall-quicksilver-1927/articles/history/vauxhall-1927-velox-30-98-race-history.pdf"
+    },
+    {
+      "title": "VAUXHALL Quicksilver TC Mar 2010",
+      "category": "TappetClatter",
+      "path": "cars/vauxhall-quicksilver-1927/articles/tappetclatter/vauxhall-quicksilver-tc-mar-2010.pdf"
+    },
+    {
+      "title": "Vauxhaul QS TC Mar 2010",
+      "category": "TappetClatter",
+      "path": "cars/vauxhall-quicksilver-1927/articles/tappetclatter/vauxhaul-qs-tc-mar-2010.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_60",
+      "category": "Training Material",
+      "path": "cars/vauxhall-quicksilver-1927/articles/training-material/training-manual-may-2014-page-60.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1927-vauxhall-oe/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103312"
+  }
+}

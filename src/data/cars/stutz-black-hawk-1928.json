@@ -1,0 +1,56 @@
+{
+  "id": "51",
+  "slug": "stutz-black-hawk-1928",
+  "title": "Stutz Black Hawk 1928",
+  "make": "Stutz",
+  "model": "BB Black Hawk Boattail Speedster",
+  "year": 1928,
+  "country": "United States",
+  "gallery": "Vitesse",
+  "station": 6,
+  "gallery_seq": 12,
+  "descr": "Serial No. B8612-BA29C: Eight-cylinder in-line engine, single overhead camshaft, 298 cubic inches, 115 hp at 3600 rpm. HP to WT Ratio: 38.94",
+  "thumbnail": "/thumbs/stutz-black-hawk-1928.webp",
+  "facts": [
+    "HEADLINE — A US supercar of the Roaring 20s.",
+    "FACTS — The powerful overhead cam straight-eight engine was developed with testing at the Indianapolis Motor Speedway in Stutz’s hometown.",
+    "STORIES — A 24-hour match race to a Hispano-Souza led to a 1928 Black Hawk Le Mans entry — by Hispano-Suiza’s CEO Charles Weymann! The 1928 Weymann entry placed 2nd at Le Mans. In 1929, five Stutzes and a Du Pont were the last American cars at Le Mans until Briggs Cunningham’s Cadillacs In 1950.",
+    "DESIGN/AESTHETICS — Harry C. Stutz came up with this “under-slung chassis” design early in his career, for the American Car Company.",
+    "INSIGHT — Stutz originally painted the car blue. Later it was repainted white with a red drive train. When the car was restored in 2007, it was painted in the same manner — first blue, then white; the inside of the hood is blue."
+  ],
+  "dash_photos": [
+    "cars/stutz-black-hawk-1928/dash/20150611-170854983-ios.jpg",
+    "cars/stutz-black-hawk-1928/dash/dashboard-controls-page-108.jpg",
+    "cars/stutz-black-hawk-1928/dash/dashboard-controls-page-109.jpg",
+    "cars/stutz-black-hawk-1928/dash/stutz-page-1.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/stutz-black-hawk-1928/photos/image054.jpg",
+    "cars/stutz-black-hawk-1928/photos/image055.jpg",
+    "cars/stutz-black-hawk-1928/photos/image056.jpg",
+    "cars/stutz-black-hawk-1928/photos/stutz-1.jpg",
+    "cars/stutz-black-hawk-1928/photos/stutz-blackhawk-dud-wilson.jpg",
+    "cars/stutz-black-hawk-1928/photos/tappet-feb-2020-clubs.jpg"
+  ],
+  "articles": [
+    {
+      "title": "From Bearcat to Blackhawk - history of Stutz Motor Co. - Mecum",
+      "category": "History",
+      "path": "cars/stutz-black-hawk-1928/articles/history/from-bearcat-to-blackhawk-history-of-stutz-motor-co-mecum.pdf"
+    },
+    {
+      "title": "Stutz Mors TC Oct 2007",
+      "category": "TappetClatter",
+      "path": "cars/stutz-black-hawk-1928/articles/tappetclatter/stutz-mors-tc-oct-2007.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_62",
+      "category": "Training Material",
+      "path": "cars/stutz-black-hawk-1928/articles/training-material/training-manual-may-2014-page-62.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1928-stutz/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103318"
+  }
+}

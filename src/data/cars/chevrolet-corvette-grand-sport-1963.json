@@ -1,0 +1,86 @@
+{
+  "id": "93",
+  "slug": "chevrolet-corvette-grand-sport-1963",
+  "title": "Chevrolet Corvette Grand Sport 1963",
+  "make": "Chevrolet",
+  "model": "Corvette Grand Sport",
+  "year": 1963,
+  "country": "United States",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 48,
+  "descr": "Serial No. 004: V8 - 377 cubic inches (6.2 liters), 4 dual throat Weber Carburetors",
+  "thumbnail": "/thumbs/chevrolet-corvette-grand-sport-1963.webp",
+  "facts": [
+    "HEADLINE — A Cobra-killer created in a “skunkworks” deep inside General Motors.",
+    "FACTS — Corvette program chief Zora Duntov and Chevy head “Bunkie” Knudsen defied GM’s adherence to the American Automobile Manufacturers Association ban on racing. (Ford had already sidestepped AMA ban on racing and was supplying engines and tech to Carroll Shelby, who was busy building Cobras.) With Knudsen’s blessing, Duntov started a secret operation to build 5 heavily-modified Corvettes, with an intent to eventually build 100 to satisfy homologation.",
+    "STORIES — Three of the five cars were issued to trusted teams for 1963 Nassau Speed Week, where they dominated the Cobras. When the Press hailed the new Corvette race car, GM’s Chairman found out and ordered the program killed and the cars destroyed. Duntov doled the cars out to privateers, such as Texas oilman John Mecum who had this one. (Note the Texas flag)",
+    "DESIGN/AESTHETICS — 1,100 lbs. lighter than a street ‘Vette, with a lightweight aluminum frame and chassis, a ultra-thin fiberglass body, and Lexan in place of most of the glass.  Further weight savings came with an aluminum V8, bored out to 377 cu. in. and producing 485 hp.",
+    "INSIGHT — (1) All five cars survive today. This car was sold a dozen times and raced into the early 80s; all told, the car probably has more than 30,000 miles on it. (2) Original aluminum motor removed by GM, another aluminum version is on the display stand; a cast-iron Traco race motor is in the car."
+  ],
+  "dash_photos": [
+    "cars/chevrolet-corvette-grand-sport-1963/dash/corvette-gs-2-labelled-page-1.jpg",
+    "cars/chevrolet-corvette-grand-sport-1963/dash/corvette-gs-labelled-page-1.jpg",
+    "cars/chevrolet-corvette-grand-sport-1963/dash/corvette-gran-sport-engine-900x600.jpg",
+    "cars/chevrolet-corvette-grand-sport-1963/dash/hoods-off-training-6-15-revised-page-21.jpeg",
+    "cars/chevrolet-corvette-grand-sport-1963/dash/revs-open-hoods-bullet-points-page-23.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/chevrolet-corvette-grand-sport-1963/photos/20160607-165306074-ios-2.jpg",
+    "cars/chevrolet-corvette-grand-sport-1963/photos/8-1963-connellsville-pa-dick-thompson-winning.jpg",
+    "cars/chevrolet-corvette-grand-sport-1963/photos/corvette-gs-sebring-1964-collection-car-03.jpg",
+    "cars/chevrolet-corvette-grand-sport-1963/photos/corvette-gs-sebring-1964-collection-car-04.jpg",
+    "cars/chevrolet-corvette-grand-sport-1963/photos/corvette-gs-sebring-1964-collection-car-11.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Corvette GS 1963",
+      "category": "History",
+      "path": "cars/chevrolet-corvette-grand-sport-1963/articles/history/corvette-gs-1963.pdf"
+    },
+    {
+      "title": "Corvette Grand Sport Restoration - Link to full article and photos!",
+      "category": "History",
+      "path": "cars/chevrolet-corvette-grand-sport-1963/articles/history/corvette-grand-sport-restoration-link-to-full-article-and-photos.pdf"
+    },
+    {
+      "title": "Corvette emblem - Linkov - proof",
+      "category": "History",
+      "path": "cars/chevrolet-corvette-grand-sport-1963/articles/history/corvette-emblem-linkov-proof.pdf"
+    },
+    {
+      "title": "Corvette exhibit",
+      "category": "History",
+      "path": "cars/chevrolet-corvette-grand-sport-1963/articles/history/corvette-exhibit.pdf"
+    },
+    {
+      "title": "Duntov's Stealth Fighters (Revised June, 2018)",
+      "category": "History",
+      "path": "cars/chevrolet-corvette-grand-sport-1963/articles/history/duntov-s-stealth-fighters-revised-june-2018.pdf"
+    },
+    {
+      "title": "Grand Sport",
+      "category": "History",
+      "path": "cars/chevrolet-corvette-grand-sport-1963/articles/history/grand-sport.pdf"
+    },
+    {
+      "title": "Revs Institute Corvette Grand Sport to Monterey 2013",
+      "category": "History",
+      "path": "cars/chevrolet-corvette-grand-sport-1963/articles/history/revs-institute-corvette-grand-sport-to-monterey-2013.pdf"
+    },
+    {
+      "title": "2023 April Mythbusters Corvette GS Wharton",
+      "category": "TappetClatter",
+      "path": "cars/chevrolet-corvette-grand-sport-1963/articles/tappetclatter/2023-april-mythbusters-corvette-gs-wharton.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_103",
+      "category": "Training Materials",
+      "path": "cars/chevrolet-corvette-grand-sport-1963/articles/training-materials/training-manual-may-2014-page-103.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1963-chevrolet-corvette-grand-sport/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103355"
+  }
+}

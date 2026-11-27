@@ -1,0 +1,51 @@
+{
+  "id": "102",
+  "slug": "fiat-abarth-tcr-1970",
+  "title": "Fiat Abarth TCR 1970",
+  "make": "Fiat Abarth",
+  "model": "TCR Berlina Corsa",
+  "year": 1970,
+  "country": "Italy",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 47,
+  "descr": "Serial No. 2395315: Four-cylinder in-line engine, pushrods with hemispherical combustion chambers, 982 cc, 112 bhp at 8200 rpm.",
+  "thumbnail": "/thumbs/fiat-abarth-tcr-1970.webp",
+  "facts": [
+    "HEADLINE — The only way to keep it from winning was to wreck it.",
+    "FACTS — This car was campaigned by Alfred Consentino, who formed an aftermarket import part company FAZA (Fiat Abarth Zagato Allemano) in 1963. This was the last the Fiat Abarths he raced to an astounding record of 52 wins of 53 races over five years. The one time he didn’t win was when he was wrecked while leading.",
+    "STORIES — Carlo Abarth’s first commercial products were low-restriction exhaust systems. Ferrari adopted them as standard for its cars. Abarth moved on to building parts for tuner versions of the Fiat 600. Abarth parts were attractive to the small racing community but not commercially successful. Abarth’s company was acquired by Fiat in 1971.",
+    "DESIGN/AESTHETICS — In 1966, Abarth introduced the radiale cylinder head for the Fiat engine, allowing a 1000cc engine to develop over 100 hp. The head featured a two-valve hemispherical combustion chamber operated by the stock in-block pushrod system.",
+    "INSIGHT — Something of a packrat, Consentino collected much Abarth historical data and photos which have been digitized and can now be viewed on the Revs Institute Digital Library."
+  ],
+  "dash_photos": [
+    "cars/fiat-abarth-tcr-1970/dash/dashboard-controls-page-1.png",
+    "cars/fiat-abarth-tcr-1970/dash/tc-r-1000-berlina-corsa-engine-900x600.jpg"
+  ],
+  "gallery_photos": [
+    "cars/fiat-abarth-tcr-1970/photos/abarth-1000-tcr-10.jpg",
+    "cars/fiat-abarth-tcr-1970/photos/abarth-1000-tcr-5.jpg",
+    "cars/fiat-abarth-tcr-1970/photos/abarth-1000-tcr-7.jpg",
+    "cars/fiat-abarth-tcr-1970/photos/index-166.gif",
+    "cars/fiat-abarth-tcr-1970/photos/index-255.gif",
+    "cars/fiat-abarth-tcr-1970/photos/index-255.jpg",
+    "cars/fiat-abarth-tcr-1970/photos/index-259.gif",
+    "cars/fiat-abarth-tcr-1970/photos/index-259.jpg"
+  ],
+  "articles": [
+    {
+      "title": "abarth TCR",
+      "category": "History",
+      "path": "cars/fiat-abarth-tcr-1970/articles/history/abarth-tcr.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_100",
+      "category": "Training Materials",
+      "path": "cars/fiat-abarth-tcr-1970/articles/training-materials/training-manual-may-2014-page-100.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/fiat-abarth/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103356"
+  }
+}

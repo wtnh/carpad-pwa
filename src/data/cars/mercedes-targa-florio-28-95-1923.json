@@ -1,0 +1,109 @@
+{
+  "id": "6",
+  "slug": "mercedes-targa-florio-28-95-1923",
+  "title": "Mercedes Targa Florio 28-95 1923",
+  "make": "Mercedes",
+  "model": "28/95 Sports Model",
+  "year": 1921,
+  "country": "Germany",
+  "gallery": "Vitesse",
+  "station": 5,
+  "gallery_seq": 7,
+  "descr": "Serial No. 54148 Six-cylinder in-line engine, single overhead camshaft, 7272 cc, 95 hp at 1800 rpm.",
+  "thumbnail": "/thumbs/mercedes-targa-florio-28-95-1923.webp",
+  "facts": [
+    "HEADLINE — A factory team racer with “another past”.",
+    "FACTS — The six cylinder engine is inspired from an aero design, and is cast in 3 blocks of 2 cylinders, with two updraft carburetors.",
+    "STORIES — Mercedes-Benz archives helped prove to Revs volunteers Paul Kiersten and Eric Judson that this is actually a 1921 Mercedes Sport model rather than the ‘23 Targa Florio it was thought to be by previous owner, Briggs Cunningham.",
+    "DESIGN/AESTHETICS — Car went from a two-seat racer to a four-seat tourer, then to a two-seat Targa Florio-style configuration around 1947.",
+    "INSIGHT - Daimler capitalized on the racing success of customer (and later board member) Emil Jellinek, who commissioned three-dozen cars and named them after his beloved daughter, Mercedes. Later he had his name legally changed to add the Mercedes name."
+  ],
+  "dash_photos": [
+    "cars/mercedes-targa-florio-28-95-1923/dash/20150721-135749939-ios.jpg",
+    "cars/mercedes-targa-florio-28-95-1923/dash/dashboard-controls-page-68.png",
+    "cars/mercedes-targa-florio-28-95-1923/dash/mercedes-targa-florio-1923-page-1.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/mercedes-targa-florio-28-95-1923/photos/1922-winning-car-targa-florio-giulio-masetti.jpg",
+    "cars/mercedes-targa-florio-28-95-1923/photos/ims-1923-shows-targa-florio-hr.jpg",
+    "cars/mercedes-targa-florio-28-95-1923/photos/indy-1923-mercedes-team-drivers-mechanics-2.jpg",
+    "cars/mercedes-targa-florio-28-95-1923/photos/mercedes-targa-florio.jpg",
+    "cars/mercedes-targa-florio-28-95-1923/photos/sailer-at-ims-with-a-28-95-in-background.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Mercedes 28_95 AAC",
+      "category": "AdoptaCar",
+      "path": "cars/mercedes-targa-florio-28-95-1923/articles/adoptacar/mercedes-28-95-aac.pdf"
+    },
+    {
+      "title": "Mercedes Sport 1921 (formerly 1923 Mercedes Targa Florio) - Eric Judson - April 1 2022",
+      "category": "AdoptaCar",
+      "path": "cars/mercedes-targa-florio-28-95-1923/articles/adoptacar/mercedes-sport-1921-formerly-1923-mercedes-targa-florio-eric-judson-april-1-2022.pdf"
+    },
+    {
+      "title": "Mercedes Sport 1921 template (formerly 1923 Mercedes Targa Florio) - Eric Judson - April 1 2022",
+      "category": "AdoptaCar",
+      "path": "cars/mercedes-targa-florio-28-95-1923/articles/adoptacar/mercedes-sport-1921-template-formerly-1923-mercedes-targa-florio-eric-judson-april-1-2022.pdf"
+    },
+    {
+      "title": "BSC turn over sheet info",
+      "category": "History",
+      "path": "cars/mercedes-targa-florio-28-95-1923/articles/history/bsc-turn-over-sheet-info.pdf"
+    },
+    {
+      "title": "IMS 1923-pg52",
+      "category": "History",
+      "path": "cars/mercedes-targa-florio-28-95-1923/articles/history/ims-1923-pg52.pdf"
+    },
+    {
+      "title": "IMS 1923-pg53",
+      "category": "History",
+      "path": "cars/mercedes-targa-florio-28-95-1923/articles/history/ims-1923-pg53.pdf"
+    },
+    {
+      "title": "IMS 1923-pg54",
+      "category": "History",
+      "path": "cars/mercedes-targa-florio-28-95-1923/articles/history/ims-1923-pg54.pdf"
+    },
+    {
+      "title": "IMS 1923-pg55",
+      "category": "History",
+      "path": "cars/mercedes-targa-florio-28-95-1923/articles/history/ims-1923-pg55.pdf"
+    },
+    {
+      "title": "Mercedes Jellinek - Hemmings",
+      "category": "History",
+      "path": "cars/mercedes-targa-florio-28-95-1923/articles/history/mercedes-jellinek-hemmings.pdf"
+    },
+    {
+      "title": "Ownership over view",
+      "category": "History",
+      "path": "cars/mercedes-targa-florio-28-95-1923/articles/history/ownership-over-view.pdf"
+    },
+    {
+      "title": "2023 May Mercedes Sport Judson",
+      "category": "TappetClatter",
+      "path": "cars/mercedes-targa-florio-28-95-1923/articles/tappetclatter/2023-may-mercedes-sport-judson.pdf"
+    },
+    {
+      "title": "2023 May Mythbusters 1921 Mercedes Wharton",
+      "category": "TappetClatter",
+      "path": "cars/mercedes-targa-florio-28-95-1923/articles/tappetclatter/2023-may-mythbusters-1921-mercedes-wharton.pdf"
+    },
+    {
+      "title": "Mercedes 28_95 AAC",
+      "category": "TappetClatter",
+      "path": "cars/mercedes-targa-florio-28-95-1923/articles/tappetclatter/mercedes-28-95-aac.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_56",
+      "category": "Training Material",
+      "path": "cars/mercedes-targa-florio-28-95-1923/articles/training-material/training-manual-may-2014-page-56.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1923-mercedes-targa-florio-2895/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103313"
+  }
+}

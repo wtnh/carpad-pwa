@@ -1,0 +1,98 @@
+{
+  "id": "107",
+  "slug": "mclaren-f1-1995",
+  "title": "McLaren F1 1995",
+  "make": "McLaren",
+  "model": "F1",
+  "year": 1995,
+  "country": "Great Britain",
+  "gallery": "Lobby",
+  "station": 1,
+  "gallery_seq": 2,
+  "descr": "Serial No. 022: Twelve-cylinder 60-degree vee engine, 6064cc (370 cu in), 627hp at 7400rpm, double overhead camshafts, four valves per cylinder",
+  "thumbnail": "/thumbs/mclaren-f1-1995.webp",
+  "facts": [
+    "HEADLINE — The ultimate supercar of the 20th Century.",
+    "FACTS — Between 1993 to ’98, just over 100 F1s were built — a few XP1 prototypes, 64 street-use F1s like this, 5 higher-performance LM Le Mans tribute cars, and the rest race-prepared GTR cars. Five GTRs ran at Le Mans in 1995, finishing 1st, 3rd, 4th, 5th and 13th, as production cars. It was the last production-class car to win Le Mans outright.",
+    "STORIES — Miles Collier is this car’s third owner. First was banker and racer Thomas Bscher, who commuted at over 200 mph on the Autobahn, when the car was its original Mid Blue Pearl color. Reggae-rapper Wyclef Jean was next; he had a white and yellow interior installed.",
+    "DESIGN & AESTHETICS — This was McLaren’s first street car, and the first production car with all-carbon fiber monocoque construction. Conceived by Gordon Murray and designed by Peter Stevens by hand (with no computer aid). Sixteen grams of heat-reflecting gold foil surrounds the mid-engine BMW V12. A pure driver’s car, the F1 has no power-assist or computer-aided driving enhancements, and has a center driving position for optimum visibility and weight distribution. Top speed is just over 240 mph — still the fastest normally aspirated production car.",
+    "NON-OBVIOUS INSIGHT — The original price tag for an F1 in 1993 was just under $1 million. One like this sold at auction in 2021, for $20.4 million. Just the windshield alone costs $33,000 (2023 dollars) to replace."
+  ],
+  "dash_photos": [
+    "cars/mclaren-f1-1995/dash/20160618-134131880-ios.jpg",
+    "cars/mclaren-f1-1995/dash/dashboard-controls-page-64.png",
+    "cars/mclaren-f1-1995/dash/mclaren-f1-hoods-up-page-1.jpeg",
+    "cars/mclaren-f1-1995/dash/revs-open-hoods-bullet-points-page-3.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/mclaren-f1-1995/photos/20151024-134221790-ios.jpg",
+    "cars/mclaren-f1-1995/photos/dscn2849.jpg",
+    "cars/mclaren-f1-1995/photos/lm953.jpg"
+  ],
+  "articles": [
+    {
+      "title": "McLaren F1 1995",
+      "category": "AdoptaCar",
+      "path": "cars/mclaren-f1-1995/articles/adoptacar/mclaren-f1-1995.pdf"
+    },
+    {
+      "title": "ArticleCollier-1",
+      "category": "History",
+      "path": "cars/mclaren-f1-1995/articles/history/articlecollier-1.jpg"
+    },
+    {
+      "title": "ArticleCollier-2",
+      "category": "History",
+      "path": "cars/mclaren-f1-1995/articles/history/articlecollier-2.jpg"
+    },
+    {
+      "title": "December 2020 Road & Track - The Greatest Sports Car of All Time",
+      "category": "History",
+      "path": "cars/mclaren-f1-1995/articles/history/december-2020-road-track-the-greatest-sports-car-of-all-time.pdf"
+    },
+    {
+      "title": "McLaren F-1 Ultimate Investment - Hagerty 2020",
+      "category": "History",
+      "path": "cars/mclaren-f1-1995/articles/history/mclaren-f-1-ultimate-investment-hagerty-2020.pdf"
+    },
+    {
+      "title": "McLaren F1 - Collier Auto Media Website",
+      "category": "History",
+      "path": "cars/mclaren-f1-1995/articles/history/mclaren-f1-collier-auto-media-website.pdf"
+    },
+    {
+      "title": "McLaren Greatest Owner's Manual Ever Article - Hagerty 2019",
+      "category": "History",
+      "path": "cars/mclaren-f1-1995/articles/history/mclaren-greatest-owner-s-manual-ever-article-hagerty-2019.pdf"
+    },
+    {
+      "title": "Shooting a Grail Car with Road & Track (McLaren @ Lime Rock)",
+      "category": "History",
+      "path": "cars/mclaren-f1-1995/articles/history/shooting-a-grail-car-with-road-track-mclaren-lime-rock.pdf"
+    },
+    {
+      "title": "Twins Separated at Birth  Lotus and McLaren F1  Collier",
+      "category": "History",
+      "path": "cars/mclaren-f1-1995/articles/history/twins-separated-at-birth-lotus-and-mclaren-f1-collier.pdf"
+    },
+    {
+      "title": "McLaren Influences from Tochigi - Acura NSX",
+      "category": "TappetClatter",
+      "path": "cars/mclaren-f1-1995/articles/tappetclatter/mclaren-influences-from-tochigi-acura-nsx.pdf"
+    },
+    {
+      "title": "Nov 2005 TC McLaren",
+      "category": "TappetClatter",
+      "path": "cars/mclaren-f1-1995/articles/tappetclatter/nov-2005-tc-mclaren.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_107",
+      "category": "Training Materials",
+      "path": "cars/mclaren-f1-1995/articles/training-materials/training-manual-may-2014-page-107.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1995-mclaren/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103273"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "133",
+  "slug": "engine-jaguar-xk6",
+  "title": "Engine Jaguar XK6",
+  "make": "Jaguar",
+  "model": "Series XK Engine",
+  "year": 1948,
+  "country": "UK",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 42,
+  "descr": "Straight 6 Cyl, Twin Overhead Cam, 3,442 cc",
+  "thumbnail": "/thumbs/engine-jaguar-xk6.webp",
+  "facts": [
+    "Remarkable engine in production for 38 years",
+    "5 LeMans victories",
+    "Built in several sizes including 3.8 and 4.2 liters for the Jaguar XKE"
+  ],
+  "dash_photos": [
+    "cars/engine-jaguar-xk6/dash/engines-pages-page-13.jpeg"
+  ],
+  "gallery_photos": [],
+  "articles": [],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

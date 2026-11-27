@@ -1,0 +1,63 @@
+{
+  "id": "54",
+  "slug": "bentley-8-litre-1932",
+  "title": "Bentley 8 Litre 1932",
+  "make": "Bentley",
+  "model": "8 Litre Corsica Sports Tourer",
+  "year": 1932,
+  "country": "Great Britain",
+  "gallery": "Vitesse",
+  "station": 6,
+  "gallery_seq": 20,
+  "descr": "Serial No. Serial No. YX5117, Engine No. YX5120: Six-cylinder in-line engine, single overhead camshaft, four valves per cylinder, three SU carburetors, 7983 cc (487.12 cubic inches), 250 hp at 3500 rpm.",
+  "thumbnail": "/thumbs/bentley-8-litre-1932.webp",
+  "facts": [
+    "HEADLINE — W.O. Bentley’s last effort to stay afloat, by taking on Rolls-Royce.",
+    "FACTS — The most advanced Bentley design to date, this was an intentional shift to a more-luxury platform. It also carried more of a limousine price tag — $9,000 (~$200K in today’s dollar).",
+    "STORIES — Ironically, while meant to challenge Rolls-Royce, this was the last Bentley before the company went into receivership and was taken over… by Rolls-Royce.",
+    "DESIGN/AESTHETICS — An immense two seater, with an eight-liter six cylinder motor in a 144-inch wheelbase — and this was a shortened version! The chassis incorporated a longitudinal reinforcing bar.",
+    "INSIGHT — This car was built in 1931 as a long-wheelbase four-door Saloon style, in two-tone grey on grey. It was then modified to a short-wheelbase two-door convertible, one of two such made by North London Corsica Coach works."
+  ],
+  "dash_photos": [
+    "cars/bentley-8-litre-1932/dash/bentley-8-liter-corsica-1932-page-1.jpeg",
+    "cars/bentley-8-litre-1932/dash/bentley-8-liter-corsica-engine-900x600-1.jpg",
+    "cars/bentley-8-litre-1932/dash/dashboard-controls-page-11.png"
+  ],
+  "gallery_photos": [
+    "cars/bentley-8-litre-1932/photos/20151207-153609535-ios.jpg",
+    "cars/bentley-8-litre-1932/photos/bentley-8-liter-orignal-body.jpg",
+    "cars/bentley-8-litre-1932/photos/buckingham-market-sq-18-sep-1938.jpg",
+    "cars/bentley-8-litre-1932/photos/gy-88-1.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Bentley 8 Litre 1931",
+      "category": "AdoptaCar",
+      "path": "cars/bentley-8-litre-1932/articles/adoptacar/bentley-8-litre-1931.pdf"
+    },
+    {
+      "title": "Bentley Corsica 8 Litre",
+      "category": "AdoptaCar",
+      "path": "cars/bentley-8-litre-1932/articles/adoptacar/bentley-corsica-8-litre.pdf"
+    },
+    {
+      "title": "Cunningham Turnover sheet  8 liter",
+      "category": "History",
+      "path": "cars/bentley-8-litre-1932/articles/history/cunningham-turnover-sheet-8-liter.pdf"
+    },
+    {
+      "title": "YX 5117 Time Line003",
+      "category": "History",
+      "path": "cars/bentley-8-litre-1932/articles/history/yx-5117-time-line003.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_73",
+      "category": "Training Material",
+      "path": "cars/bentley-8-litre-1932/articles/training-material/training-manual-may-2014-page-73.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1932-bentley-8-litre/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103325"
+  }
+}

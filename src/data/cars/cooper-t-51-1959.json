@@ -1,0 +1,54 @@
+{
+  "id": "85",
+  "slug": "cooper-t-51-1959",
+  "title": "Cooper T-51 1959",
+  "make": "Cooper",
+  "model": "T-51",
+  "year": 1959,
+  "country": "Great Britain",
+  "gallery": "Revs",
+  "station": 10,
+  "gallery_seq": 15,
+  "descr": "Serial No. F2-26-59: Four-cylinder in-line engine, twin overhead camshafts, 2495 cc, 239 hp at 6750 rpm.",
+  "thumbnail": "/thumbs/cooper-t-51-1959.webp",
+  "facts": [
+    "HEADLINE — The nail in the coffin of the front-engine leviathans.",
+    "FACTS — The T-51 was the first mid-engine car to win F1 Constructors’ Championship, for the Cooper factory team in 1959 and ‘60 with Jack Brabham winning the driver’s crown both years.",
+    "STORIES — This T-51 is one of three customer cars Cooper built for Yeoman Credit Racing, originally an F2 team started by Stirling Moss’s father (and manager) Alfred as British Racing Partnership. The Yeoman name for the 1960 F1 season came from commercial arrangements that made this the first sponsor-named team in Formula One, a decade before John Player and Yardley.",
+    "DESIGN & AESTHETICS — Designer Owen Maddock improved on the T-43, most notably its weakness in Citroen and Coletti gearboxes. The T-51 featured a Hewland gearbox, as well as integral midship fuel tanks, and was more sophisticated than the T-43, with disc brakes and front wishbone suspension with coil springs.",
+    "NON-OBVIOUS INSIGHT — The Yeoman team had mixed results in 1960, and two drivers were killed — one of them being Harry Schell, a son of Lucy O’Reilly Schell. He had been a proponent of roll bars for F1 cars, and they were adopted in 1961."
+  ],
+  "dash_photos": [
+    "cars/cooper-t-51-1959/dash/20160109-210613467-ios.jpg",
+    "cars/cooper-t-51-1959/dash/dashboard-controls-page-26.png",
+    "cars/cooper-t-51-1959/dash/hoods-off-training-6-15-revised-page-19.jpeg",
+    "cars/cooper-t-51-1959/dash/revs-open-hoods-bullet-points-page-31.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/cooper-t-51-1959/photos/1959-sept-coulton-park-eng-bruce-mc-laren.jpg",
+    "cars/cooper-t-51-1959/photos/20160109-210542316-ios.jpg",
+    "cars/cooper-t-51-1959/photos/20160109-210556357-ios.jpg",
+    "cars/cooper-t-51-1959/photos/watkins-glen-winner-1-1959.jpg"
+  ],
+  "articles": [
+    {
+      "title": "COOPER F1 both",
+      "category": "AdoptaCar",
+      "path": "cars/cooper-t-51-1959/articles/adoptacar/cooper-f1-both.pdf"
+    },
+    {
+      "title": "Coopers - Feb 2016",
+      "category": "TappetClatter",
+      "path": "cars/cooper-t-51-1959/articles/tappetclatter/coopers-feb-2016.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_132",
+      "category": "Training Materials",
+      "path": "cars/cooper-t-51-1959/articles/training-materials/training-manual-may-2014-page-132.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1959-cooper-type-51/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103291"
+  }
+}

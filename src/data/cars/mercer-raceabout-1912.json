@@ -1,0 +1,69 @@
+{
+  "id": "39",
+  "slug": "mercer-raceabout-1912",
+  "title": "Mercer Raceabout 1912",
+  "make": "Mercer",
+  "model": "35-C Raceabout",
+  "year": 1912,
+  "country": "United States",
+  "gallery": "Vitesse",
+  "station": 5,
+  "gallery_seq": 3,
+  "descr": "Serial No. 764: Four-cylinder in-line T-head engine, 300 cubic inches, 58 hp at 1700 rpm.",
+  "thumbnail": "/thumbs/mercer-raceabout-1912.webp",
+  "facts": [
+    "HEADLINE — Considered to be America’s first sports car.",
+    "FACT — Large motor and well-balanced chassis made for a car built for racing right off the showroom floor.",
+    "STORIES — Company owned by the steel-making Roebling family (of Brooklyn Bridge fame) and built in Mercer County, New Jersey. Also in 1912: Family head Washington Roebling went down with the Titanic.",
+    "DESIGN/AESTHETICS — Muscular when compared to the Hispano–Suiza T-15, its sturdy caisson wheels were necessary to survive the bad American roads of the time.",
+    "INSIGHT — Capable of top speed of at least 70 mph with barely adequate brakes."
+  ],
+  "dash_photos": [
+    "cars/mercer-raceabout-1912/dash/20150721-135941794-ios.jpg",
+    "cars/mercer-raceabout-1912/dash/dashboard-controls-page-70.png",
+    "cars/mercer-raceabout-1912/dash/revs-open-hoods-bullet-points-page-36.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/mercer-raceabout-1912/photos/1911-riverhead-l-i-charles-kittrell-raceabout.jpg",
+    "cars/mercer-raceabout-1912/photos/1912-elgin-eddie-pullen-information-page-1.jpeg",
+    "cars/mercer-raceabout-1912/photos/1912-elgin-ill-8-30-1912-eddie-pullen.jpg",
+    "cars/mercer-raceabout-1912/photos/1912-ims-hughie-hughes-1.jpg",
+    "cars/mercer-raceabout-1912/photos/1912-ims-hughie-hughes.jpg",
+    "cars/mercer-raceabout-1912/photos/1913-ims-ralph-de-palma.jpg",
+    "cars/mercer-raceabout-1912/photos/dg-30-nov-2010-1-page-1.jpg",
+    "cars/mercer-raceabout-1912/photos/dg-30-nov-2010-3-page-1.jpg",
+    "cars/mercer-raceabout-1912/photos/schndrmillerlatta1915tac.jpg",
+    "cars/mercer-raceabout-1912/photos/schneider-specail-date-and-location-unknown.jpg"
+  ],
+  "articles": [
+    {
+      "title": "1912 Mercer Sales Booklet-part 1-SSD",
+      "category": "History",
+      "path": "cars/mercer-raceabout-1912/articles/history/1912-mercer-sales-booklet-part-1-ssd.pdf"
+    },
+    {
+      "title": "Mercer Time Line1907-1925",
+      "category": "History",
+      "path": "cars/mercer-raceabout-1912/articles/history/mercer-time-line1907-1925.pdf"
+    },
+    {
+      "title": "Top Brass - The Mercer Raceabout - more thann the sum of its parts",
+      "category": "History",
+      "path": "cars/mercer-raceabout-1912/articles/history/top-brass-the-mercer-raceabout-more-thann-the-sum-of-its-parts.pdf"
+    },
+    {
+      "title": "Text Panel mercer 1912 raceabout NEW",
+      "category": "Training Material",
+      "path": "cars/mercer-raceabout-1912/articles/training-material/text-panel-mercer-1912-raceabout-new.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_53",
+      "category": "Training Material",
+      "path": "cars/mercer-raceabout-1912/articles/training-material/training-manual-may-2014-page-53.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1912-mercer-raceabout/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103309"
+  }
+}

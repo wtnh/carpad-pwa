@@ -1,0 +1,36 @@
+{
+  "id": "146",
+  "slug": "alfa-romeo-autodelta-1600-gta-1967",
+  "title": "Alfa Romeo Autodelta 1600 GTA 1967",
+  "make": "Alfa Romeo",
+  "model": "Autodelta 1600 GTA Prototype",
+  "year": 1967,
+  "country": "Italy",
+  "gallery": "Shop",
+  "station": 11,
+  "gallery_seq": 4,
+  "descr": "Inline 4 Cyl, 1600 cc, front engine, rear drive",
+  "thumbnail": "/thumbs/alfa-romeo-autodelta-1600-gta-1967.webp",
+  "facts": [
+    "HEADLINE — An original-condition racer being carefully preserved.",
+    "FACTS — This is an all-original Alfa Romeo Giulia Sprint GTA (“Gran Turismo Alleggerita” (or “lightened”).  Less than 500 GTAs were built, with 50 prepped for competition by Autodelta, Alfa’s racing arm. This car was first thought to be a GTA Corse (race) prototype prepared by Autodelta. But careful inspection has led us to believe this is a Stradale (road) version, fitted with some lightweight fiberglass parts for amateur racing instead of the lightweight aluminum typical to an Autodelta Corse GTA.",
+    "STORIES — This car was kept for years in a garage in California before being purchased for the Miles Collier Collections and featured in his book, The Archaeological Automobile. As the first project in the Active Matter preservation lab, parts of the car have been removed either to return the part to working order, or to halt the progression of decay. The car then will be carefully reassembled to retain as much originality as possible. The entire process is taking place in public, with updates and summaries as we go along.",
+    "DESIGN & AESTHETICS — In addition to the use of aluminum alloy for the road cars and fiberglass for the racers, the GTA was further lightened with the aluminum motors proven in the Alfa TZ. Even the windshield was lightened, for a total curb weight for the Corse version of only 1500 lbs..",
+    "NON-OBVIOUS INSIGHT — Close inspection of the paint, original to the car, shows that a second layer was applied shortly after the first. Instead of removing and reapplying the decals, it appears the painter was careful to mask them, as the top layer of paint is slightly higher than the decals."
+  ],
+  "dash_photos": [
+    "cars/alfa-romeo-autodelta-1600-gta-1967/dash/img-0161.jpg",
+    "cars/alfa-romeo-autodelta-1600-gta-1967/dash/img-0163.jpg",
+    "cars/alfa-romeo-autodelta-1600-gta-1967/dash/img-0164.jpg",
+    "cars/alfa-romeo-autodelta-1600-gta-1967/dash/serial-alfaautodelta.jpg"
+  ],
+  "gallery_photos": [
+    "cars/alfa-romeo-autodelta-1600-gta-1967/photos/alfa-large.jpg",
+    "cars/alfa-romeo-autodelta-1600-gta-1967/photos/img-0162.jpg"
+  ],
+  "articles": [],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

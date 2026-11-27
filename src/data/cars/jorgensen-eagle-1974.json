@@ -1,0 +1,53 @@
+{
+  "id": "104",
+  "slug": "jorgensen-eagle-1974",
+  "title": "Jorgensen Eagle 1974",
+  "make": "Jorgensen",
+  "model": "Eagle",
+  "year": 1974,
+  "country": "United States",
+  "gallery": "Revs",
+  "station": 10,
+  "gallery_seq": 19,
+  "descr": "Serial No. 74004: Four-cylinder in-line engine, four valves per cylinder, turbocharged, dry sump lubrication, 161.5 cubic inches.",
+  "thumbnail": "/thumbs/jorgensen-eagle-1974.webp",
+  "facts": [
+    "HEADLINE — Winner of the 1975 Indianapolis 500.",
+    "FACTS — Bobby Unser won the rain-shortened 1975 Indianapolis 500 in this Eagle, at an average speed over 435 miles of 149.213 mph. He had finished 2nd in this car the previous year, when he also won the USAC National Championship.",
+    "STORIES — Unser and Johnny Rutherford had been dueling for the lead for a dozen laps when the skies opened up over the Indianapolis Motor Speedway on lap 174. With the field of cars running on dry weather slicks, they began hydroplaning all over the track. The race was called, with Unser in the leading All American Racers Eagle declared the winner.",
+    "DESIGN & AESTHETICS — The car was designed by Roman Slobodynskij (“Slaw-bo-DIN-skee”), who also did the Lotus 38 that Jim Clark drove to the 1965 Indy 500 win. The low aluminum monocoque chassis managed the air instead of trying to cheat it, with a chiseled nose (thanks to side-pod radiators), and inverted airfoils to create a negative air pressure effect to pull the car down to the track at speed.",
+    "NON-OBVIOUS INSIGHT — (1) The thin, right-angle strip of aluminum on the trailing edge of the rear wing was what Bobby Unser called “the biggest thing ever in race car handling”. This “Gurney Flap” (or wickerbill) was borne out of desperation in an ugly testing session at Phoenix in ’72. After Gurney had a crudely-bent strip of aluminum pop-riveted on, the stability of the car instantly improved, and and the idea has become an aerodynamic staple ever since. It has the effect of creating downforce with negligible drag. (2) This 1000 horsepower, turbocharged Meyer-Drake Offenhauser shares the same basic architecture with the engine in the 1913 Peugeot, but is actually slightly smaller."
+  ],
+  "dash_photos": [
+    "cars/jorgensen-eagle-1974/dash/20140426-162655345-ios.jpg",
+    "cars/jorgensen-eagle-1974/dash/20140426-162806970-ios.jpg",
+    "cars/jorgensen-eagle-1974/dash/revs-open-hoods-bullet-points-page-32.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/jorgensen-eagle-1974/photos/1975-indy-b-unser-eagle.jpg",
+    "cars/jorgensen-eagle-1974/photos/5465165449-7d75decbf1-z.jpg",
+    "cars/jorgensen-eagle-1974/photos/89b559bbaadc247ffacd8193104ff6df.jpg",
+    "cars/jorgensen-eagle-1974/photos/gurney-1975-bobby-unser.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Jorgensen Eagle Race Record",
+      "category": "History",
+      "path": "cars/jorgensen-eagle-1974/articles/history/jorgensen-eagle-race-record.pdf"
+    },
+    {
+      "title": "2023 January Aero LeMonstre and Jorgensen Gurney Flap Vincent",
+      "category": "TappetClatter",
+      "path": "cars/jorgensen-eagle-1974/articles/tappetclatter/2023-january-aero-lemonstre-and-jorgensen-gurney-flap-vincent.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_135",
+      "category": "Training Materials",
+      "path": "cars/jorgensen-eagle-1974/articles/training-materials/training-manual-may-2014-page-135.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1974-jorgensen-eagle/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103294"
+  }
+}

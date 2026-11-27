@@ -1,0 +1,53 @@
+{
+  "id": "135",
+  "slug": "engine-ford-indy-1965",
+  "title": "Engine Ford Indy 1965",
+  "make": "Ford",
+  "model": "Windsor 289 Engine",
+  "year": 1965,
+  "country": "USA",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 50,
+  "descr": "V-8 Cyl, Pushrod OHV, 289 cu.in.",
+  "thumbnail": "/thumbs/engine-ford-indy-1965.webp",
+  "facts": [
+    "In 1965 Carroll Shelby brought the 289 cu. in. Ford engine from his Cobras to the GT40 to replace the Ford 256 “Indy” Engine.",
+    "30 of the 87 Mk. I GT-40s had engines detuned for use on the street, from 380 hp to “only” 335.",
+    "Mk. I GT-40s first raced in 1964, but 289 versions went on to win LeMans in 1968 & ’69."
+  ],
+  "dash_photos": [
+    "cars/engine-ford-indy-1965/dash/engines-pages-page-22.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/engine-ford-indy-1965/photos/2-42-jim-clark-winner-82-lotus-ford-1965-indianapolis-500-ims-archives.jpg",
+    "cars/engine-ford-indy-1965/photos/foyt-67-indy.jpg",
+    "cars/engine-ford-indy-1965/photos/hill-indianapolis-500-1966.jpg"
+  ],
+  "articles": [
+    {
+      "title": "1965 Ford Indy Engine - Shawn Schroeder - Final",
+      "category": "AdoptaCar",
+      "path": "cars/engine-ford-indy-1965/articles/adoptacar/1965-ford-indy-engine-shawn-schroeder-final.pdf"
+    },
+    {
+      "title": "Ford Indy Engine 1965 - narrative - Shawn Schroeder - Jan 19 2022",
+      "category": "AdoptaCar",
+      "path": "cars/engine-ford-indy-1965/articles/adoptacar/ford-indy-engine-1965-narrative-shawn-schroeder-jan-19-2022.pdf"
+    },
+    {
+      "title": "Ford Indy engine 1965 - factual template - Shawn Schroeder - Jan 19 2022",
+      "category": "AdoptaCar",
+      "path": "cars/engine-ford-indy-1965/articles/adoptacar/ford-indy-engine-1965-factual-template-shawn-schroeder-jan-19-2022.pdf"
+    },
+    {
+      "title": "Ford Indy engine template - Shawn Schroeder - Jan 6 2022",
+      "category": "AdoptaCar",
+      "path": "cars/engine-ford-indy-1965/articles/adoptacar/ford-indy-engine-template-shawn-schroeder-jan-6-2022.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

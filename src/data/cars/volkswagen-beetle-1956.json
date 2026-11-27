@@ -1,0 +1,87 @@
+{
+  "id": "30",
+  "slug": "volkswagen-beetle-1956",
+  "title": "Volkswagen Beetle 1956",
+  "make": "Volkswagen",
+  "model": "Beetle",
+  "year": 1956,
+  "country": "Germany",
+  "gallery": "Shop",
+  "station": 11,
+  "gallery_seq": 3,
+  "descr": "Modified Flat four 2.6 Liter Type 4, 207 Hp, 190+ lb/ft torque",
+  "thumbnail": "/thumbs/volkswagen-beetle-1956.webp",
+  "facts": [
+    "HEADLINE — The car that other companies shunned.",
+    "FACTS — Ferdinand Porsche won a 1934 design competition to create a “People’s Car” for Hitler’s Third Reich. Porsche’s project #60, Hitler named it the KdF-Wagen, for Kraft durch Freude Wagen (“Strength Through Joy Car”). Limited production began in 1938, but halted with the start of WWII after a few hundred had been produced.",
+    "STORIES — …After WWII, Wolfsburg was in the jurisdiction of British occupying forces. The damaged VW factory and this project was offered up to other carmakers, with no takers. The head of the occupying forces, Major Ivan Hirst, was a “car-guy” who was intent on starting up production of the Beetle to get people working again. The factory was repaired, locals hired, and production of the Beetle slowly ramped up, starting in late 1945. The car that no one wanted ended up with a 65-year production run and nearly 22 million built.",
+    "DESIGN & AESTHETICS — The original parameters called for a car to carry four passengers at 100 Km/h. An air-cooled motor for reliability, with a steel body over a pressed steel pan and Y-shaped backbone.",
+    "NON-OBVIOUS INSIGHT — At first glance this appears to be an innocuous Beetle in stock VW Prairie Beige. However, it’s original 36 hp motor has been replaced with a modified 2.6 flat-four Type 4 motor delivering over 200 hp and 190 lbs of foot-torque. It’s lightened with aluminum body panels, and Porsche suspension parts from a 718 Spyder and 911, and Carrera GT brakes help keep it glued to the road — or track. Top speed is at least 120 mph, with a 0-60 time of five seconds. The “hot rodding” was performed by the California shop of Troutman and Barnes, who had done such notable American racing builds as the first Chaparrals and the Scarabs."
+  ],
+  "dash_photos": [
+    "cars/volkswagen-beetle-1956/dash/20160209-173444789-ios.jpg",
+    "cars/volkswagen-beetle-1956/dash/collier-final-power.png",
+    "cars/volkswagen-beetle-1956/dash/dashboard-controls-page-115.png",
+    "cars/volkswagen-beetle-1956/dash/img-0589.jpg",
+    "cars/volkswagen-beetle-1956/dash/img-2508.jpeg",
+    "cars/volkswagen-beetle-1956/dash/revs-open-hoods-bullet-points-revs2-page-41.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/volkswagen-beetle-1956/photos/1937vw30prototypewithferdinandporsche.jpg",
+    "cars/volkswagen-beetle-1956/photos/193xvwprototytpe.png",
+    "cars/volkswagen-beetle-1956/photos/body-view-page-1.jpeg",
+    "cars/volkswagen-beetle-1956/photos/body-view-page-2.jpeg",
+    "cars/volkswagen-beetle-1956/photos/kdf-wagens.jpg",
+    "cars/volkswagen-beetle-1956/photos/kubelwagen-type-82.jpg",
+    "cars/volkswagen-beetle-1956/photos/military-set-up.jpg",
+    "cars/volkswagen-beetle-1956/photos/berlin-1938-a-hitler-monte-dans-l-un-des-trois-modeles-coccinelle-derriere-lui-f-porsche.jpg",
+    "cars/volkswagen-beetle-1956/photos/kdf-wagen.jpg",
+    "cars/volkswagen-beetle-1956/photos/kdf-wagenoriginal-german-peoples-car-puzzle.jpg"
+  ],
+  "articles": [
+    {
+      "title": "2020.01.24 ADOPT-a-CAR 1956 VW Beetle - Ralph Stoesser",
+      "category": "AdoptaCar",
+      "path": "cars/volkswagen-beetle-1956/articles/adoptacar/2020-01-24-adopt-a-car-1956-vw-beetle-ralph-stoesser.pdf"
+    },
+    {
+      "title": "Collier_Build_Log",
+      "category": "History",
+      "path": "cars/volkswagen-beetle-1956/articles/history/collier-build-log.pdf"
+    },
+    {
+      "title": "The 1956 Volkswagen Beetle - Revs Website 2019.05.22",
+      "category": "History",
+      "path": "cars/volkswagen-beetle-1956/articles/history/the-1956-volkswagen-beetle-revs-website-2019-05-22.pdf"
+    },
+    {
+      "title": "VW Modifications_SG July 2020",
+      "category": "History",
+      "path": "cars/volkswagen-beetle-1956/articles/history/vw-modifications-sg-july-2020.pdf"
+    },
+    {
+      "title": "VW Text Panel Summer 2020",
+      "category": "History",
+      "path": "cars/volkswagen-beetle-1956/articles/history/vw-text-panel-summer-2020.pdf"
+    },
+    {
+      "title": "VW-OCTANE Apr 2011",
+      "category": "History",
+      "path": "cars/volkswagen-beetle-1956/articles/history/vw-octane-apr-2011.pdf"
+    },
+    {
+      "title": "Wolfsburg Hot Rod The Automobile 8-2020",
+      "category": "History",
+      "path": "cars/volkswagen-beetle-1956/articles/history/wolfsburg-hot-rod-the-automobile-8-2020.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_47",
+      "category": "Training Materials",
+      "path": "cars/volkswagen-beetle-1956/articles/training-materials/training-manual-may-2014-page-47.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1956-volkswagen-beetle/",
+    "visitor_app": ""
+  }
+}

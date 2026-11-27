@@ -1,0 +1,71 @@
+{
+  "id": "5",
+  "slug": "porsche-911-1964",
+  "title": "Porsche 911 1964",
+  "make": "Porsche",
+  "model": "911",
+  "year": 1964,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 12,
+  "descr": "Serial No. 300-128 Flat Six Cylinder, Air Cooled, Single Overhead Cam, 1991cc, 130HP @ 6100RPM's",
+  "thumbnail": "/thumbs/porsche-911-1964.webp",
+  "facts": [
+    "HEADLINE — The iconic replacement to the 356 model.",
+    "FACTS — This car was the 128th made of the new model, and 1 of 2 sent to the US in late 1964 for demonstration/promotion at the Brundage Motors (later Brumos) dealership in Jacksonville.",
+    "STORIES — After a year and 30,000 demo miles at Brundage, Atlanta VW dealer Jack Ryan bought the car off their showroom floor. Despite a used motor and no performance parts yet available for a new model, the street car was entered in the 1966 24 Hours of Daytona. The factory Porsche team feared the new and unproven model would fail and embarrass the company — until it placed 16th overall and won its class, the first win anywhere for a 911.",
+    "DESIGN & AESTHETICS — This was Butzi Porsche’s only other design project lead. It carried over  design cues from the 356C with significant new features, including McPherson strut suspension, rack-and-pinion steering and a flat 6-cylinder engine.",
+    "NON-OBVIOUS INSIGHT — This was Porsche design project 901, but became “911” after Peugeot touted their trademark for production street cars of three-number names with a zero in the middle. Unfortunately, “901” marketing materials had already been prepared and released, test drives published, and 84 cars built before Peugeot’s lawyers called.[Note the exhibit text error on car’s weight: Should be 2,300+ lbs, not 1,590.]"
+  ],
+  "dash_photos": [
+    "cars/porsche-911-1964/dash/dashboard-controls-page-93.png",
+    "cars/porsche-911-1964/dash/porsche-911-engine-900x600.jpg"
+  ],
+  "gallery_photos": [
+    "cars/porsche-911-1964/photos/1966-daytona-1.jpg",
+    "cars/porsche-911-1964/photos/1966-sebring-2.jpg",
+    "cars/porsche-911-1964/photos/1966-sebring.jpg",
+    "cars/porsche-911-1964/photos/2011-023rose-b9-7-0-0002.jpg",
+    "cars/porsche-911-1964/photos/2011-023rose-b9-7-0-0005.jpg",
+    "cars/porsche-911-1964/photos/porsche300128daytona1966pic1.jpg",
+    "cars/porsche-911-1964/photos/porsche300128daytona1966pic2.jpg",
+    "cars/porsche-911-1964/photos/porsche-901-65.jpg"
+  ],
+  "articles": [
+    {
+      "title": "1964 Porsche 911 - Tom Stoll - vetted & final",
+      "category": "AdoptaCar",
+      "path": "cars/porsche-911-1964/articles/adoptacar/1964-porsche-911-tom-stoll-vetted-final.pdf"
+    },
+    {
+      "title": "1964 Porsche 911 Factual Template - Tom Stoll - Jan 11, 2023",
+      "category": "AdoptaCar",
+      "path": "cars/porsche-911-1964/articles/adoptacar/1964-porsche-911-factual-template-tom-stoll-jan-11-2023.pdf"
+    },
+    {
+      "title": "IMGP6116",
+      "category": "History",
+      "path": "cars/porsche-911-1964/articles/history/imgp6116.jpg"
+    },
+    {
+      "title": "Long Road to 911",
+      "category": "History",
+      "path": "cars/porsche-911-1964/articles/history/long-road-to-911.pdf"
+    },
+    {
+      "title": "Porsche 911 - The One_Panorama 1-2015",
+      "category": "History",
+      "path": "cars/porsche-911-1964/articles/history/porsche-911-the-one-panorama-1-2015.pdf"
+    },
+    {
+      "title": "Road & track Road Test 3-1965",
+      "category": "History",
+      "path": "cars/porsche-911-1964/articles/history/road-track-road-test-3-1965.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/porsche-911/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103257"
+  }
+}

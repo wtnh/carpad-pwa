@@ -1,0 +1,37 @@
+{
+  "id": "115",
+  "slug": "humber-58-ordinary-1885",
+  "title": "Humber 58_ Ordinary 1885",
+  "make": "Humber",
+  "model": "58 Inch Ordinary",
+  "year": 1885,
+  "country": "Great Britain",
+  "gallery": "Automobility",
+  "station": 3,
+  "gallery_seq": 0,
+  "descr": "Two wheel, Front wheel peddle direct drive",
+  "thumbnail": "/thumbs/humber-58-ordinary-1885.webp",
+  "facts": [
+    "With direct drive the large driving wheel meant faster speed.",
+    "Wire-spoke tension wheel from Eugene Meyer.",
+    "Rubber wheels improved grip & ride.",
+    "First machine known as “bicycle”.",
+    "Term “ordinary” to distinguish from “safety” bicycles, with their chain-drives, pneumatic tires & lower height.",
+    "Nicknamed “penny-farthing” from great size difference between those 2 British coins when seen side by side."
+  ],
+  "dash_photos": [],
+  "gallery_photos": [
+    "cars/humber-58-ordinary-1885/photos/history-of-bicycle-9-728.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Training Manual (May 2014)_Page_32",
+      "category": "History",
+      "path": "cars/humber-58-ordinary-1885/articles/history/training-manual-may-2014-page-32.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103227"
+  }
+}

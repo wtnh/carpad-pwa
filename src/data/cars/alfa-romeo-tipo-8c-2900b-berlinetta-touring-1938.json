@@ -1,0 +1,72 @@
+{
+  "id": "62",
+  "slug": "alfa-romeo-tipo-8c-2900b-berlinetta-touring-1938",
+  "title": "Alfa Romeo Tipo 8C 2900B Berlinetta Touring 1938",
+  "make": "Alfa Romeo",
+  "model": "8C 2900B Berlinetta Superleggera",
+  "year": 1938,
+  "country": "Italy",
+  "gallery": "Vitesse",
+  "station": 7,
+  "gallery_seq": 27,
+  "descr": "Serial No. 412036: Eight-cylinder in-line engine, double overhead camshafts, two valves per cylinder, supercharged, 2905 cc, 180 bhp at 5200 rpm.",
+  "thumbnail": "/thumbs/alfa-romeo-tipo-8c-2900b-berlinetta-touring-1938.webp",
+  "facts": [
+    "HEADLINE — The most elegant, high-performance car before WWII.",
+    "FACTS — Supercharged twin-cam 8-cylinder engine was derived from the Alfa Romeo 2900 Grand Prix car.",
+    "STORIES — This car won the grueling Mille Miglia … in 1947! A similar car won the 1948 Watkins Glen Grand Prix.",
+    "DESIGN/AESTHETICS — Stylish Art Deco-inspired body by Touring of Milan, making use of their Superlegerra (Italian for “super light”) early space frame technology underneath.",
+    "INSIGHT — A sister car was featured in MOMO’s 1951 exhibit on excellence in auto design, along with BSC’s James Young Bentley."
+  ],
+  "dash_photos": [
+    "cars/alfa-romeo-tipo-8c-2900b-berlinetta-touring-1938/dash/20141202-200226571-ios.jpg",
+    "cars/alfa-romeo-tipo-8c-2900b-berlinetta-touring-1938/dash/20141202-200246886-ios.jpg",
+    "cars/alfa-romeo-tipo-8c-2900b-berlinetta-touring-1938/dash/alfa-romeo-2900b-starting-instructions-page-1.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/alfa-romeo-tipo-8c-2900b-berlinetta-touring-1938/photos/20141202-200259287-ios.jpg",
+    "cars/alfa-romeo-tipo-8c-2900b-berlinetta-touring-1938/photos/20160823-161612653-ios.jpg",
+    "cars/alfa-romeo-tipo-8c-2900b-berlinetta-touring-1938/photos/20160823-161620090-ios.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Alfa Romeo 8C 2900B 1938",
+      "category": "AdoptaCar",
+      "path": "cars/alfa-romeo-tipo-8c-2900b-berlinetta-touring-1938/articles/adoptacar/alfa-romeo-8c-2900b-1938.pdf"
+    },
+    {
+      "title": "Alfa Romeo 8C 2900B 1938  (2001)",
+      "category": "History",
+      "path": "cars/alfa-romeo-tipo-8c-2900b-berlinetta-touring-1938/articles/history/alfa-romeo-8c-2900b-1938-2001.pdf"
+    },
+    {
+      "title": "Alfa Romeo Tipoo 8C 2900B - Collier Auto Media",
+      "category": "History",
+      "path": "cars/alfa-romeo-tipo-8c-2900b-berlinetta-touring-1938/articles/history/alfa-romeo-tipoo-8c-2900b-collier-auto-media.pdf"
+    },
+    {
+      "title": "Alfa Two-Nines Jonathan  Thompson  R &T 10-1968",
+      "category": "History",
+      "path": "cars/alfa-romeo-tipo-8c-2900b-berlinetta-touring-1938/articles/history/alfa-two-nines-jonathan-thompson-r-t-10-1968.pdf"
+    },
+    {
+      "title": "Mille Miglia 1947",
+      "category": "History",
+      "path": "cars/alfa-romeo-tipo-8c-2900b-berlinetta-touring-1938/articles/history/mille-miglia-1947.pdf"
+    },
+    {
+      "title": "Alfa 8C2900 TC Nov 2000",
+      "category": "TappetClatter",
+      "path": "cars/alfa-romeo-tipo-8c-2900b-berlinetta-touring-1938/articles/tappetclatter/alfa-8c2900-tc-nov-2000.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_75",
+      "category": "Training Material",
+      "path": "cars/alfa-romeo-tipo-8c-2900b-berlinetta-touring-1938/articles/training-material/training-manual-may-2014-page-75.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1938-alfa-romeo-tipo-8c/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103332"
+  }
+}

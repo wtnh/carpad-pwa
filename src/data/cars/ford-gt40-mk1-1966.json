@@ -1,0 +1,55 @@
+{
+  "id": "99",
+  "slug": "ford-gt40-mk1-1966",
+  "title": "Ford GT40 MK1 1966",
+  "make": "Ford",
+  "model": "GT40 MK I",
+  "year": 1966,
+  "country": "Great Britain/United States",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 50,
+  "descr": "Serial No. 1049: Eight-cylinder 90° vee pushrod engine, four twin-choke Weber carburetors, wet sump lubrication, 4736 cc (289 cubic inches), 390 hp at 7000 rpm.",
+  "thumbnail": "/thumbs/ford-gt40-mk1-1966.webp",
+  "facts": [
+    "HEADLINE — Literally a vehicle of revenge.",
+    "FACTS — This car started out as Gulf Oil VP Grady Davis’ personal “street legal” car, then was race-prepared to run in 1967 24 Hours of Daytona, where it finished 6th.",
+    "STORIES — Henry Ford II’s failed buyout of Ferrari led him to seek to get even with Enzo where it would hurt him most — at Le Mans. After initial England-based Ford GT efforts in ‘64 were dismal, the program was turned over to Carroll Shelby in early ‘65.",
+    "DESIGN/AESTHETICS — Early GT40s were based on the Lola GT Mk6. The modified small block 289 cu. in., derived from the Ford Fairlane, produced 390 hp and was similar to the V8 engine that won the Indy 500.",
+    "INSIGHT — Running lights atop cockpit were for signaling to pits."
+  ],
+  "dash_photos": [
+    "cars/ford-gt40-mk1-1966/dash/20160209-174943303-ios.jpg",
+    "cars/ford-gt40-mk1-1966/dash/dashboard-controls-page-48.png"
+  ],
+  "gallery_photos": [
+    "cars/ford-gt40-mk1-1966/photos/1967-daytona-2.jpg",
+    "cars/ford-gt40-mk1-1966/photos/1967-daytona-3.jpg",
+    "cars/ford-gt40-mk1-1966/photos/1967-daytona-showing-spare.jpg",
+    "cars/ford-gt40-mk1-1966/photos/20160402-134355347-ios.jpg",
+    "cars/ford-gt40-mk1-1966/photos/ford-gt-40-sebring-fl-1967-001.jpg",
+    "cars/ford-gt40-mk1-1966/photos/gt4066lmnsdg3b.jpg",
+    "cars/ford-gt40-mk1-1966/photos/classicdriver3.jpg"
+  ],
+  "articles": [
+    {
+      "title": "FORD GT 40 both2",
+      "category": "AdoptaCar",
+      "path": "cars/ford-gt40-mk1-1966/articles/adoptacar/ford-gt-40-both2.pdf"
+    },
+    {
+      "title": "ford GT40 1049 race history",
+      "category": "History",
+      "path": "cars/ford-gt40-mk1-1966/articles/history/ford-gt40-1049-race-history.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_105",
+      "category": "Training Materials",
+      "path": "cars/ford-gt40-mk1-1966/articles/training-materials/training-manual-may-2014-page-105.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1966-ford-gt40/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103353"
+  }
+}

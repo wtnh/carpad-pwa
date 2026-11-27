@@ -1,0 +1,69 @@
+{
+  "id": "69",
+  "slug": "cisitalia-sc-1950",
+  "title": "Cisitalia SC 1950",
+  "make": "Cisitalia",
+  "model": "202 SC Coupe",
+  "year": 1950,
+  "country": "Italy",
+  "gallery": "Vitesse",
+  "station": 7,
+  "gallery_seq": 30,
+  "descr": "Serial No. 131 SC: Four-cylinder in-line pushrod engine, 1090 cc, 60 hp at 5500 rpm.",
+  "thumbnail": "/thumbs/cisitalia-sc-1950.webp",
+  "facts": [
+    "HEADLINE — Modern sports car design comes to the Post-War world.",
+    "FACTS — Piero Dusio’s Consorzio Industriale Sportivo Italia (CISItalia) made a fortune outfitting the Italian army during WWII. Post-War he decided to make racers, commissioning Ferry Porsche (via Carlo Abarth) to help design an F1 car, and decided to also build a sports coupe. 100 of these 202SCs were built before the company was dragged down by the F1 project. It moved to Argentina to build industrial equipment.",
+    "STORIES — Dr. Porsche and Anton Piech were sprung from French imprisonment through a funneled deduction from Ferry’s F1 car project.",
+    "DESIGN/AESTHETICS — Dusio friend Battista “Pinin” Farina created what became the template for GT cars of the 50s with a flowing single-envelope design. The body shows excellence in hiding joints between panels.",
+    "INSIGHT — A sister car was featured in MOMO’s 1951 exhibit on excellence in auto design, along with BSC’s James Young Bentley."
+  ],
+  "dash_photos": [
+    "cars/cisitalia-sc-1950/dash/20150721-135543758-ios.jpg",
+    "cars/cisitalia-sc-1950/dash/dashboard-controls-page-24.png"
+  ],
+  "gallery_photos": [
+    "cars/cisitalia-sc-1950/photos/cisitalia-mille-miglia-1948.jpg",
+    "cars/cisitalia-sc-1950/photos/cisitalia-team-mille-miglia-1948.jpg",
+    "cars/cisitalia-sc-1950/photos/cisitalia001.jpg",
+    "cars/cisitalia-sc-1950/photos/image2.jpg",
+    "cars/cisitalia-sc-1950/photos/image4.jpg",
+    "cars/cisitalia-sc-1950/photos/cisitaliamass232.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Cisitalia 202",
+      "category": "History",
+      "path": "cars/cisitalia-sc-1950/articles/history/cisitalia-202.pdf"
+    },
+    {
+      "title": "Pininfarina-design 202",
+      "category": "History",
+      "path": "cars/cisitalia-sc-1950/articles/history/pininfarina-design-202.pdf"
+    },
+    {
+      "title": "moma_catalogue_1951 feat. Cisitalia",
+      "category": "History",
+      "path": "cars/cisitalia-sc-1950/articles/history/moma-catalogue-1951-feat-cisitalia.pdf"
+    },
+    {
+      "title": "Cisitalia TC January 2005",
+      "category": "TappetClatter",
+      "path": "cars/cisitalia-sc-1950/articles/tappetclatter/cisitalia-tc-january-2005.pdf"
+    },
+    {
+      "title": "Cisitalia TC Mar 2011",
+      "category": "TappetClatter",
+      "path": "cars/cisitalia-sc-1950/articles/tappetclatter/cisitalia-tc-mar-2011.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_84",
+      "category": "Training Material",
+      "path": "cars/cisitalia-sc-1950/articles/training-material/training-manual-may-2014-page-84.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1950-cisitalia/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103336"
+  }
+}

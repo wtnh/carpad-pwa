@@ -1,0 +1,75 @@
+{
+  "id": "144",
+  "slug": "waymo-firefly-2015",
+  "title": "Waymo Firefly 2015",
+  "make": "Waymo",
+  "model": "Firefly",
+  "year": 2015,
+  "country": "USA",
+  "gallery": "Automobility",
+  "station": 11,
+  "gallery_seq": 14,
+  "descr": "Serial No. 1G9FA1A1XEL495548: SAE International Level 4 self-driving prototype EV (Electric Vehicle). Lithium ion battery-powered front and rear electric motors.",
+  "thumbnail": "/thumbs/waymo-firefly-2015.webp",
+  "facts": [
+    "Fully-autonomous self-driving passenger vehicle, able to see, identify, predict and plan on its own.",
+    "No steering wheel, pedals or dashboard controls. Controlled by complex sensor array: LiDAR, distance speed-ranging radar and hi-res imaging cameras.",
+    "Uses “machine learning”, where each mile testing or driving adds to layers of data of all possible driving scenarios, and how to react to them.",
+    "“Level 4” autonomous vehicle: Able to completely self-drive in a speed-controlled (25 mph max.), approved area under ideal weather conditions. (Level 5 is anywhere, anytime, any speed.)",
+    "Uses “machine learning”, where each new mile of testing or use adds to layers of data of all possible driving scenarios and reactions to them.",
+    "One of these pods gave the first autonomous vehicle ride to a passenger on public roads, in 2015 in Austin.",
+    "This is the most modern car in the Collection, and the only EV on display.",
+    "Waymo = A New WAY Forward In MObility."
+  ],
+  "dash_photos": [
+    "cars/waymo-firefly-2015/dash/2.jpg"
+  ],
+  "gallery_photos": [
+    "cars/waymo-firefly-2015/photos/1.jpg",
+    "cars/waymo-firefly-2015/photos/2.jpg",
+    "cars/waymo-firefly-2015/photos/3.jpg",
+    "cars/waymo-firefly-2015/photos/4.jpg",
+    "cars/waymo-firefly-2015/photos/firefly-interior.jpg"
+  ],
+  "articles": [
+    {
+      "title": "FAQs for WAYMO exhibit",
+      "category": "History",
+      "path": "cars/waymo-firefly-2015/articles/history/faqs-for-waymo-exhibit.pdf"
+    },
+    {
+      "title": "Firefly 2017 Waymo",
+      "category": "History",
+      "path": "cars/waymo-firefly-2015/articles/history/firefly-2017-waymo.pdf"
+    },
+    {
+      "title": "Key Milestones Of Waymo",
+      "category": "History",
+      "path": "cars/waymo-firefly-2015/articles/history/key-milestones-of-waymo.pdf"
+    },
+    {
+      "title": "Revs Website Announcement",
+      "category": "History",
+      "path": "cars/waymo-firefly-2015/articles/history/revs-website-announcement.pdf"
+    },
+    {
+      "title": "Waymo Firefly Overview & Timeline",
+      "category": "History",
+      "path": "cars/waymo-firefly-2015/articles/history/waymo-firefly-overview-timeline.pdf"
+    },
+    {
+      "title": "Waymo Firefly Press Release",
+      "category": "History",
+      "path": "cars/waymo-firefly-2015/articles/history/waymo-firefly-press-release.pdf"
+    },
+    {
+      "title": "Read me First-Waymo Firefly Bullet Points + ",
+      "category": "Training Materials",
+      "path": "cars/waymo-firefly-2015/articles/training-materials/read-me-first-waymo-firefly-bullet-points.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103241"
+  }
+}

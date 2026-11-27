@@ -1,0 +1,70 @@
+{
+  "id": "52",
+  "slug": "mercedes-benz-ssk-1929",
+  "title": "Mercedes Benz SSK 1929",
+  "make": "Mercedes Benz",
+  "model": "SSK Sport Model",
+  "year": 1929,
+  "country": "Germany",
+  "gallery": "Vitesse",
+  "station": 6,
+  "gallery_seq": 15,
+  "descr": "Serial No. 36242: Six-cylinder in-line engine, single overhead camshaft, Roots-type supercharger, 7059 cc, 140 hp at 3200 rpm (200 hp with blower engaged).",
+  "thumbnail": "/thumbs/mercedes-benz-ssk-1929.webp",
+  "facts": [
+    "HEADLINE — One of the most powerful sports cars of its time, at home on the road or the race track.",
+    "FACTS — The clutched supercharger blowing into the 7 liter engine’s pressurized carburetors gave in excess of 200 hp when engaged.",
+    "STORIES — This car was owned by Dorothy Paget, eccentric heiress to the Whitney family (of cotton gin and racehorse fame), who said she wanted the “fastest car in England”. She was the second-richest person in England, and helped “Bentley Boy” Tim Birkin bankroll the development of the rival 4.5 liter Blower Bentley.",
+    "DESIGN/AESTHETICS — SSK stands for Super Sport Kurtz, German for “Super Sport Short”. This design particularly excelled on twisty circuits and hill climbs.",
+    "INSIGHT — The last design project by Dr. Ferdinand Porsche before he left Mercedes-Benz to start his own engineering company."
+  ],
+  "dash_photos": [
+    "cars/mercedes-benz-ssk-1929/dash/20150625-165847790-ios.jpg",
+    "cars/mercedes-benz-ssk-1929/dash/dashboard-controls-page-66.jpg",
+    "cars/mercedes-benz-ssk-1929/dash/dashboard-controls-page-67.jpg",
+    "cars/mercedes-benz-ssk-1929/dash/ssk-page-1.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/mercedes-benz-ssk-1929/photos/dscn9039.jpg",
+    "cars/mercedes-benz-ssk-1929/photos/img-0291.jpg",
+    "cars/mercedes-benz-ssk-1929/photos/mercedes-ssk-chassis-1.jpg",
+    "cars/mercedes-benz-ssk-1929/photos/mercedes-ssk-chassis-1a.jpg",
+    "cars/mercedes-benz-ssk-1929/photos/mercedes-sskl.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Dorothy Paget (Research by Paul Stevens)",
+      "category": "History",
+      "path": "cars/mercedes-benz-ssk-1929/articles/history/dorothy-paget-research-by-paul-stevens.pdf"
+    },
+    {
+      "title": "Mecedes SSK",
+      "category": "History",
+      "path": "cars/mercedes-benz-ssk-1929/articles/history/mecedes-ssk.pdf"
+    },
+    {
+      "title": "Mercedes-Benz SSK - Revs Website Article by Johnny Miles",
+      "category": "History",
+      "path": "cars/mercedes-benz-ssk-1929/articles/history/mercedes-benz-ssk-revs-website-article-by-johnny-miles.pdf"
+    },
+    {
+      "title": "1. T A P P E T Jan2016.pdf_extract",
+      "category": "TappetClatter",
+      "path": "cars/mercedes-benz-ssk-1929/articles/tappetclatter/1-t-a-p-p-e-t-jan2016-pdf-extract.pdf"
+    },
+    {
+      "title": "MERCEDES SSK 1929 TC ARTICLE Aug 97",
+      "category": "TappetClatter",
+      "path": "cars/mercedes-benz-ssk-1929/articles/tappetclatter/mercedes-ssk-1929-tc-article-aug-97.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_66",
+      "category": "Training Material",
+      "path": "cars/mercedes-benz-ssk-1929/articles/training-material/training-manual-may-2014-page-66.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1929-mercedes-benz-ssk/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103322"
+  }
+}

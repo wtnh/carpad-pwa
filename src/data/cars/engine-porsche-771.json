@@ -1,0 +1,43 @@
+{
+  "id": "125",
+  "slug": "engine-porsche-771",
+  "title": "Engine Porsche 771",
+  "make": "Porsche",
+  "model": "Type 771 Engine",
+  "year": 1962,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 18,
+  "descr": "Flat 8 cyl, Twin Overhead Cam, 2,000 and 2,200 cc versions",
+  "thumbnail": "/thumbs/engine-porsche-771.webp",
+  "facts": [
+    "Developed in Conjunction with the smaller(1.5 L) 753 engine of the F1 Porsche 801.",
+    "First used in 2.0 L versions of the RS-61. Produced as 2 and 2.2 liter versions.",
+    "Building the engine could take 220 hr of a skilled engine builder",
+    "Much use of magnesium and titanium and light aluminum alloys."
+  ],
+  "dash_photos": [
+    "cars/engine-porsche-771/dash/engines-pages-page-4.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/engine-porsche-771/photos/f-1-porsche-801.jpg",
+    "cars/engine-porsche-771/photos/sebring1968winner-copyright-sebringraceway.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Porsche Type 771 engine - Factual Template - Tom Stoll - May 16 2025",
+      "category": "AdoptaCar",
+      "path": "cars/engine-porsche-771/articles/adoptacar/porsche-type-771-engine-factual-template-tom-stoll-may-16-2025.pdf"
+    },
+    {
+      "title": "Porsche Type 771 engine - narrative - Tom Stoll - August 15 2025",
+      "category": "AdoptaCar",
+      "path": "cars/engine-porsche-771/articles/adoptacar/porsche-type-771-engine-narrative-tom-stoll-august-15-2025.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

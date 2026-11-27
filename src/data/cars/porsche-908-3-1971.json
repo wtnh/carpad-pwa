@@ -1,0 +1,66 @@
+{
+  "id": "21",
+  "slug": "porsche-908-3-1971",
+  "title": "Porsche 908-3 1971",
+  "make": "Porsche",
+  "model": "908/03",
+  "year": 1971,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 21,
+  "descr": "Serial No. 908/03 013: Flat-eight air-cooled engine, mounted midship, twin overhead camshafts, fuel-injected, 2997 cc, 360 hp at 8400 rpm",
+  "thumbnail": "/thumbs/porsche-908-3-1971.webp",
+  "facts": [
+    "HEADLINE — Successful far beyond its years, and intent.",
+    "FACTS — A true mid-engine design, inspired by Porsche’s 909 hillclimb racer. The 908/03 car was designed for intricate circuits like Targa Florio and Nürburgring.",
+    "STORIES — Despite the 908/03 being designed for tight courses, this car ran Le Mans four times, placing 5th overall in 1974. It was successfully campaigned into the 1980s.",
+    "DESIGN & AESTHETICS — The motor is almost in the center of the stubby car, for a low polar moment of rotation and optimum handling on twisty courses. Only 75 lbs. of car’s weight was its aluminum frame and plastic body. Extensive use was made of titanium. What weight there is has a 45:55 distribution, thanks to placing the 5-speed transmission ahead of the differential and pushing the motor towards the front.",
+    "NON-OBVIOUS INSIGHT — The driver sits so far forward that the pedals are ahead of the wheels."
+  ],
+  "dash_photos": [
+    "cars/porsche-908-3-1971/dash/908-3-engine-bay.jpg",
+    "cars/porsche-908-3-1971/dash/908-3-foot-box.jpg",
+    "cars/porsche-908-3-1971/dash/dashboard-controls-page-90.png",
+    "cars/porsche-908-3-1971/dash/engines-pages-908.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/porsche-908-3-1971/photos/908-4.jpg",
+    "cars/porsche-908-3-1971/photos/nurburgring-1971-oliver-rodriques-page-1.jpg",
+    "cars/porsche-908-3-1971/photos/nurburgring-1971-rodriguez-siffert.jpg",
+    "cars/porsche-908-3-1971/photos/nurburgring-1971-page-1.jpeg",
+    "cars/porsche-908-3-1971/photos/porsche-908-3-001.jpg",
+    "cars/porsche-908-3-1971/photos/porsche-908-3-002.jpg"
+  ],
+  "articles": [
+    {
+      "title": "PORSCHE 908-3",
+      "category": "AdoptaCar",
+      "path": "cars/porsche-908-3-1971/articles/adoptacar/porsche-908-3.pdf"
+    },
+    {
+      "title": "908 3  additional articles   001",
+      "category": "History",
+      "path": "cars/porsche-908-3-1971/articles/history/908-3-additional-articles-001.pdf"
+    },
+    {
+      "title": "PORSCHE 908 3-013 TC Apr 2008 by Bill Oursler",
+      "category": "History",
+      "path": "cars/porsche-908-3-1971/articles/history/porsche-908-3-013-tc-apr-2008-by-bill-oursler.pdf"
+    },
+    {
+      "title": "Porsche 908 3 TC Apr 2008",
+      "category": "TappetClatter",
+      "path": "cars/porsche-908-3-1971/articles/tappetclatter/porsche-908-3-tc-apr-2008.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_162",
+      "category": "Training Materials",
+      "path": "cars/porsche-908-3-1971/articles/training-materials/training-manual-may-2014-page-162.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1971-porsche-9083/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103267"
+  }
+}

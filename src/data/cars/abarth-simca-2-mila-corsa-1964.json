@@ -1,0 +1,62 @@
+{
+  "id": "94",
+  "slug": "abarth-simca-2-mila-corsa-1964",
+  "title": "Abarth Simca 2 Mila Corsa 1964",
+  "make": "Abarth Simca",
+  "model": "2 Mila Corsa",
+  "year": 1964,
+  "country": "Italy/France",
+  "gallery": "Lobby",
+  "station": 1,
+  "gallery_seq": 3,
+  "descr": "Serial No. 1360067: Four-cylinder in-line engine, double overhead camshafts, 1946 cc (119 cubic inches), 204 hp at 7200 rpm.",
+  "thumbnail": "/thumbs/abarth-simca-2-mila-corsa-1964.webp",
+  "facts": [
+    "HEADLINE — An Italian “cook” improves on a French recipe.",
+    "FACTS — French manufacturer SIMCA pulled in Italian tuner Abarth to create a nimble and powerful rear-engine sports racer to enhance their performance image. The resulting Abarth Simca 1300 won 90 races in 1963 alone. Bored out to 1946 cc in ‘64, the car went on to become the European hill climb champion, besting Cobras, Porsche 904s and Ferrari GTOs.",
+    "STORIES — Carlo Abarth’s company specialized not in creating new performance cars, but in enhancing the performance of existing cars. His improvement models for SIMCA, Alfa Romeo, Porsche and others ranged between 100 to 250 over two decades, with the exact number fuzzy only because of the blurred line of how far a modification went before it became something different entirely.",
+    "DESIGN & AESTHETICS — At a time when race cars were shifting to mid-engine platforms, Abarth held to their faith in a rear-engine design. Notable features here include 4-wheel disc brakes, a transverse leaf spring front suspension, dry sump oiling, twin plugs, twin distributors and two of the largest Weber carbs. The 2000 cc 2 Mila Corsa had a top speed of 162 mph, but had the Achilles Heel of a gearboxes unable to handle Abarth’s power upgrades.",
+    "NON-OBVIOUS INSIGHT — SIMCA (Societe Industrielle Machanique at de Carroserie Automobile:“Industrial Company of Mechanical and Coachwork Manufacturing”) started in France in the 30s by Italian Enrique (Henri) Pigozzi to sell Fiats in France to beat import custom duties. By the mid-1960s, SIMCA was second only to Renault as France’s  biggest car company, when it became a Chrysler subsidiary. But, by late 70s, a crippled Chrysler sold the company off to Peugeot."
+  ],
+  "dash_photos": [
+    "cars/abarth-simca-2-mila-corsa-1964/dash/20151215-211009286-ios.jpg",
+    "cars/abarth-simca-2-mila-corsa-1964/dash/hoods-off-training-6-15-revised-page-4.jpeg",
+    "cars/abarth-simca-2-mila-corsa-1964/dash/revs-open-hoods-bullet-points-page-33.jpeg",
+    "cars/abarth-simca-2-mila-corsa-1964/dash/abarth-simca-dash.jpg"
+  ],
+  "gallery_photos": [
+    "cars/abarth-simca-2-mila-corsa-1964/photos/hans-herman-with-abarth-2000-1.jpg",
+    "cars/abarth-simca-2-mila-corsa-1964/photos/on-road-mont-ventoux-hc.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Abarth SIMCA 2 Mila Corsa 1964 Morris Cooper 2015 Adopt-a-Car Report",
+      "category": "AdoptaCar",
+      "path": "cars/abarth-simca-2-mila-corsa-1964/articles/adoptacar/abarth-simca-2-mila-corsa-1964-morris-cooper-2015-adopt-a-car-report.pdf"
+    },
+    {
+      "title": "SIMCA Proof",
+      "category": "History",
+      "path": "cars/abarth-simca-2-mila-corsa-1964/articles/history/simca-proof.pdf"
+    },
+    {
+      "title": "abarth simca",
+      "category": "History",
+      "path": "cars/abarth-simca-2-mila-corsa-1964/articles/history/abarth-simca.pdf"
+    },
+    {
+      "title": "Abarth SIMCA 2000 GT Corsa TC Nov 2015",
+      "category": "TappetClatter",
+      "path": "cars/abarth-simca-2-mila-corsa-1964/articles/tappetclatter/abarth-simca-2000-gt-corsa-tc-nov-2015.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_109",
+      "category": "Training Materials",
+      "path": "cars/abarth-simca-2-mila-corsa-1964/articles/training-materials/training-manual-may-2014-page-109.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1964-abarth-simca/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103271"
+  }
+}

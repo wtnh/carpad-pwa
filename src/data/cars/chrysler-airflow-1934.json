@@ -1,0 +1,74 @@
+{
+  "id": "60",
+  "slug": "chrysler-airflow-1934",
+  "title": "Chrysler Airflow 1934",
+  "make": "Chrysler",
+  "model": "Airflow Airflow Imperial CV-8 Coupe",
+  "year": 1934,
+  "country": "United States",
+  "gallery": "Automobility",
+  "station": 3,
+  "gallery_seq": 10,
+  "descr": "Serial No. 1915189: Eight-cylinder L-head in-line front mounted engine, 323.5 cubic inches (5301 cc), 128 hp at 3400 rpm",
+  "thumbnail": "/thumbs/chrysler-airflow-1934.webp",
+  "facts": [
+    "Effort by young Chrysler company to come up with an innovation in aerodynamics and construction.",
+    "Flowing front end styling came from wind tunnel testing showing the cars of the day more aerodynamic running backwards.",
+    "Steel frame and cage construction and use of large panels of stressed steel led to car being 4-times more rigid than any other.",
+    "Moving engine forward allowed back seat to move ahead of real axle, giving more room in passenger compartment and better balancing out the weight of car.",
+    "Although an engineering marvel, its unconventional design, production delays and early quality issues turned off the public.",
+    "Chrysler hoped to sell 35,000 a year but sold only a third of that in ‘34. Continued slumping sales led to the plug being pulled in ‘37.",
+    "Just 212 of these CV Coupes were built; only a few survive.",
+    "Orville Wright one of several engineers involved in testing aerodynamic shapes for the Airflow"
+  ],
+  "dash_photos": [
+    "cars/chrysler-airflow-1934/dash/airflow-dash.jpg",
+    "cars/chrysler-airflow-1934/dash/chrysler-airflow-1934-page-1.jpeg",
+    "cars/chrysler-airflow-1934/dash/chrysler-airflow-labelledp.jpeg",
+    "cars/chrysler-airflow-1934/dash/chrysler-airflow-engine-1250x1180.jpg"
+  ],
+  "gallery_photos": [
+    "cars/chrysler-airflow-1934/photos/chrysler-airflow-interior-1250x995.jpg"
+  ],
+  "articles": [
+    {
+      "title": "1934 Chrysler Airflow",
+      "category": "AdoptaCar",
+      "path": "cars/chrysler-airflow-1934/articles/adoptacar/1934-chrysler-airflow.pdf"
+    },
+    {
+      "title": "Chrysler Airflow AAC report - Frank Brown - September 2019",
+      "category": "AdoptaCar",
+      "path": "cars/chrysler-airflow-1934/articles/adoptacar/chrysler-airflow-aac-report-frank-brown-september-2019.pdf"
+    },
+    {
+      "title": "Airflow Bunting Hagerty 2021",
+      "category": "History",
+      "path": "cars/chrysler-airflow-1934/articles/history/airflow-bunting-hagerty-2021.pdf"
+    },
+    {
+      "title": "Chrysler Airflow  - Website Article 2019.02.04 - A Revolution Now at Revs",
+      "category": "History",
+      "path": "cars/chrysler-airflow-1934/articles/history/chrysler-airflow-website-article-2019-02-04-a-revolution-now-at-revs.pdf"
+    },
+    {
+      "title": "Chrysler Airflow goes into Production",
+      "category": "History",
+      "path": "cars/chrysler-airflow-1934/articles/history/chrysler-airflow-goes-into-production.pdf"
+    },
+    {
+      "title": "LaSalle and Airflow Handout",
+      "category": "History",
+      "path": "cars/chrysler-airflow-1934/articles/history/lasalle-and-airflow-handout.pdf"
+    },
+    {
+      "title": "1934 Airflow TC Dec2018",
+      "category": "TappetClatter",
+      "path": "cars/chrysler-airflow-1934/articles/tappetclatter/1934-airflow-tc-dec2018.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1934-chrysler-airflow-cv-8/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103237"
+  }
+}

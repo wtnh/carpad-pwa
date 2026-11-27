@@ -1,0 +1,65 @@
+{
+  "id": "50",
+  "slug": "hispano-suiza-h6c-by-kellner-1928",
+  "title": "Hispano-Suiza H6C by Kellner 1928",
+  "make": "Hispano-Suiza",
+  "model": "H6C Skiff by Kellner",
+  "year": 1928,
+  "country": "France",
+  "gallery": "Vitesse",
+  "station": 6,
+  "gallery_seq": 13,
+  "descr": "Serial No. 11739: Six-cylinder in-line overhead camshaft engine, 7982 cc, 194 bhp at 3000 rpm.",
+  "thumbnail": "/thumbs/hispano-suiza-h6c-by-kellner-1928.webp",
+  "facts": [
+    "HEADLINE — A grand touring car conveying prestige and exclusivity.",
+    "FACTS — (1) Meticulous engineering was evident in the H6C’s aircraft-based motor, with a jewel-like seven-main bearing crankshaft machined from a 770 pound billet. (2) A key feature is the use of mechanical servo-assisted brakes, first developed by Marc Birkgit for the H6 in 1919.",
+    "STORIES — H-S adopted their mascot from the French “Cigongnes” (“stork”) squadron in WWI, following the death of their top ace who’d had a stork painted on the side of his biplane.",
+    "DESIGN/AESTHETICS — All “Hisso” bodies were custom-built coachwork. This French Keller boat-tail theme is enhanced by rear fender wings that seem to be calved by the rear bodywork, suggestive of a speedboat.",
+    "INSIGHT — During WWI, H-S aircraft engines powered half the Allied air corps. With WWII, the company converted entirely to aero motors. With nationalization after the war, H-S was acquired by a French aviation company that continues to this day."
+  ],
+  "dash_photos": [
+    "cars/hispano-suiza-h6c-by-kellner-1928/dash/dashboard-controls-page-52.png"
+  ],
+  "gallery_photos": [
+    "cars/hispano-suiza-h6c-by-kellner-1928/photos/10423917-355738197930918-4295242260254135455-n.jpg",
+    "cars/hispano-suiza-h6c-by-kellner-1928/photos/10858-jj-ide-file-065-page-1-front-nvt.jpg",
+    "cars/hispano-suiza-h6c-by-kellner-1928/photos/10974666-402895079881896-3840190048501036095-o.jpg",
+    "cars/hispano-suiza-h6c-by-kellner-1928/photos/10999918-417918418379562-5656347565029604625-o.jpg",
+    "cars/hispano-suiza-h6c-by-kellner-1928/photos/13708289-581522125352523-6924976066921068097-o.jpg",
+    "cars/hispano-suiza-h6c-by-kellner-1928/photos/14615597-619352058236196-7109820004983819627-o.jpg",
+    "cars/hispano-suiza-h6c-by-kellner-1928/photos/binder-bodied.jpg",
+    "cars/hispano-suiza-h6c-by-kellner-1928/photos/hispano-h6c.jpg"
+  ],
+  "articles": [
+    {
+      "title": "AAC_Hispano Suiza H6C by Kellner 1928_Billowes_2011",
+      "category": "AdoptaCar",
+      "path": "cars/hispano-suiza-h6c-by-kellner-1928/articles/adoptacar/aac-hispano-suiza-h6c-by-kellner-1928-billowes-2011.pdf"
+    },
+    {
+      "title": "Hispano-Suiza Stork Mascot",
+      "category": "History",
+      "path": "cars/hispano-suiza-h6c-by-kellner-1928/articles/history/hispano-suiza-stork-mascot.pdf"
+    },
+    {
+      "title": "HISPANO H6C TC Feb 2011",
+      "category": "TappetClatter",
+      "path": "cars/hispano-suiza-h6c-by-kellner-1928/articles/tappetclatter/hispano-h6c-tc-feb-2011.pdf"
+    },
+    {
+      "title": "Hispano-Suiza H6C TC Feb  2011",
+      "category": "TappetClatter",
+      "path": "cars/hispano-suiza-h6c-by-kellner-1928/articles/tappetclatter/hispano-suiza-h6c-tc-feb-2011.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_63",
+      "category": "Training Material",
+      "path": "cars/hispano-suiza-h6c-by-kellner-1928/articles/training-material/training-manual-may-2014-page-63.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1928-hispano-suiza-h6c/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103319"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "137",
+  "slug": "engine-duesenberg-sprint-car",
+  "title": "Engine Duesenberg Sprint Car",
+  "make": "Duesenberg",
+  "model": "Sprint car 4 Engine",
+  "year": null,
+  "country": "USA",
+  "gallery": "Revs",
+  "station": 11,
+  "gallery_seq": 9,
+  "descr": "in-line 4 Cyl, Twin OHC, 87 cu.in.",
+  "thumbnail": "/thumbs/engine-duesenberg-sprint-car.webp",
+  "facts": [
+    "Based on half of the Deusenberg 8 cylinder racing engine."
+  ],
+  "dash_photos": [
+    "cars/engine-duesenberg-sprint-car/dash/engines-pages-page-18.jpeg"
+  ],
+  "gallery_photos": [],
+  "articles": [],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

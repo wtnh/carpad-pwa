@@ -1,0 +1,75 @@
+{
+  "id": "83",
+  "slug": "scarab-sports-racer-1958",
+  "title": "Scarab Sports-Racer 1958",
+  "make": "Scarab",
+  "model": "Sports-Racer",
+  "year": 1958,
+  "country": "United States",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 51,
+  "descr": "Serial No. 003: Eight-cylinder 90 degree vee engine, pushrod operated overhead valves, Hilborn fuel injection, 339 cubic inches, 365 hp at 6000 rpm.",
+  "thumbnail": "/thumbs/scarab-sports-racer-1958.webp",
+  "facts": [
+    "HEADLINE — An American racing effort fueled by a trust fund.",
+    "FACTS — Frustrated with getting manufacturers’ cast-off cars, Lance Reventlow decided to build his own racers to ensure he had the best. This is one of four cars built for World Sports Car racing, but WSC displacement rules changed which restricted the cars to the US. These Scarab sports racers dominated SCCA B-modified in late ‘50s-early ‘60s.",
+    "STORIES — (1) Lance was the only son of Woolworth heiress Barbara Hutton. Her 4th husband (of 7), 1948 Targa Florio winner Igor Troubetzkoy, sparked Lance’s racing interest, and a $25M trust fund fueled it. (2) His staff included Phil Remmington, who would later mastermind Carol Shelby’s cars — and working in the same LA factory (Shelby bought it from Reventlow).",
+    "DESIGN/AESTHETICS — (1) 18-yr old Chuck Pelly designed the aluminum body for $200; he later led BMW’s California design studio. (2) Under the hood is a V8 Chevy motor based on a bored-out Corvette engine with a longer stroke crankshaft.",
+    "INSIGHT — Three F1 Scarabs were also built, but were hobbled by engine design and placement issues. Lance and his Scarab were the first American car/driver in F1 since ’24, and the Scarab was the last front-engine car in F1 (‘60 Belgian GP)."
+  ],
+  "dash_photos": [
+    "cars/scarab-sports-racer-1958/dash/dashboard-controls-page-106.png",
+    "cars/scarab-sports-racer-1958/dash/scarab-engine-900x600-1.jpg"
+  ],
+  "gallery_photos": [
+    "cars/scarab-sports-racer-1958/photos/60wggp-50scarabev2.jpg",
+    "cars/scarab-sports-racer-1958/photos/elkhartlake-june1960-cars-on-grid.jpg",
+    "cars/scarab-sports-racer-1958/photos/florida-1958-scarab-mk-1.jpg",
+    "cars/scarab-sports-racer-1958/photos/img-0325.jpg",
+    "cars/scarab-sports-racer-1958/photos/img-0326.jpg",
+    "cars/scarab-sports-racer-1958/photos/img-0327.jpg",
+    "cars/scarab-sports-racer-1958/photos/img-3507.jpg",
+    "cars/scarab-sports-racer-1958/photos/photo-1-1.jpg",
+    "cars/scarab-sports-racer-1958/photos/image001.jpg",
+    "cars/scarab-sports-racer-1958/photos/photo-3-1.jpg",
+    "cars/scarab-sports-racer-1958/photos/photo-4-1.jpg",
+    "cars/scarab-sports-racer-1958/photos/scarab-meadowdale-sep-5-1959.jpg"
+  ],
+  "articles": [
+    {
+      "title": "1958 Scarab Race History",
+      "category": "History",
+      "path": "cars/scarab-sports-racer-1958/articles/history/1958-scarab-race-history.pdf"
+    },
+    {
+      "title": "Meister Brauser - Chip Halverson",
+      "category": "History",
+      "path": "cars/scarab-sports-racer-1958/articles/history/meister-brauser-chip-halverson.pdf"
+    },
+    {
+      "title": "Scarab Website Article By Joe Siano",
+      "category": "History",
+      "path": "cars/scarab-sports-racer-1958/articles/history/scarab-website-article-by-joe-siano.pdf"
+    },
+    {
+      "title": "2023 March Mythbusters Reventlow Scarab Wharton",
+      "category": "TappetClatter",
+      "path": "cars/scarab-sports-racer-1958/articles/tappetclatter/2023-march-mythbusters-reventlow-scarab-wharton.pdf"
+    },
+    {
+      "title": "Scarab TC May 2005",
+      "category": "TappetClatter",
+      "path": "cars/scarab-sports-racer-1958/articles/tappetclatter/scarab-tc-may-2005.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_106",
+      "category": "Training Materials",
+      "path": "cars/scarab-sports-racer-1958/articles/training-materials/training-manual-may-2014-page-106.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1958-scarab-sports-racer/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103352"
+  }
+}

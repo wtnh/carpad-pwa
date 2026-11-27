@@ -1,0 +1,66 @@
+{
+  "id": "34",
+  "slug": "ford-model-t-touring-1909",
+  "title": "Ford Model T Touring 1909",
+  "make": "Ford",
+  "model": "Model T Touring",
+  "year": 1909,
+  "country": "United States",
+  "gallery": "Automobility",
+  "station": 3,
+  "gallery_seq": 5,
+  "descr": "Serial No. 9043 L-head four-cylinder in-line engine, 176.7 cubic inches, 22 hp at 1600 rpm.",
+  "thumbnail": "/thumbs/ford-model-t-touring-1909.webp",
+  "facts": [
+    "The car that brought auto travel to the masses, with over 15 million built 1908-1927.",
+    "By the '20s half the cars in the world were Model Ts.",
+    "Four-cylinder monoblock engine made use of detachable cylinder head.",
+    "Hand-built 1909-13 with initial price of $850. After assembly line method adopted in 1914, cost eventually dropped to $285.",
+    "Assembly line also led to black-only body color: Black paint faster dry time, and efficiency and savings in having only one color. Last few years of production saw color choices once spray lacquer paint available.",
+    "Produced with interchangeable parts — led to “shade tree” home mechanic.",
+    "Ford touted left-hand drive as feature for passenger (often a lady) to step out onto curbside."
+  ],
+  "dash_photos": [
+    "cars/ford-model-t-touring-1909/dash/20160524-163656087-ios.jpg",
+    "cars/ford-model-t-touring-1909/dash/dashboard-controls-page-51.png",
+    "cars/ford-model-t-touring-1909/dash/ford-model-t-touring-1909-page-1.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/ford-model-t-touring-1909/photos/302161.jpg",
+    "cars/ford-model-t-touring-1909/photos/302191-450x779.jpg",
+    "cars/ford-model-t-touring-1909/photos/302211-450x625.jpg",
+    "cars/ford-model-t-touring-1909/photos/456372.jpg",
+    "cars/ford-model-t-touring-1909/photos/ford-model-t-touring-front-3-4-900x600.jpg"
+  ],
+  "articles": [
+    {
+      "title": "AAC_Ford Model T Touring 1909_Conrad_2019",
+      "category": "AdoptaCar",
+      "path": "cars/ford-model-t-touring-1909/articles/adoptacar/aac-ford-model-t-touring-1909-conrad-2019.pdf"
+    },
+    {
+      "title": "2023 April Mythbusters Ford Model T Wharton",
+      "category": "TappetClatter",
+      "path": "cars/ford-model-t-touring-1909/articles/tappetclatter/2023-april-mythbusters-ford-model-t-wharton.pdf"
+    },
+    {
+      "title": "2023 September Ford Model T Taillights Jensen",
+      "category": "TappetClatter",
+      "path": "cars/ford-model-t-touring-1909/articles/tappetclatter/2023-september-ford-model-t-taillights-jensen.pdf"
+    },
+    {
+      "title": "Model T",
+      "category": "TappetClatter",
+      "path": "cars/ford-model-t-touring-1909/articles/tappetclatter/model-t.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_37",
+      "category": "Training Material",
+      "path": "cars/ford-model-t-touring-1909/articles/training-material/training-manual-may-2014-page-37.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1909-ford-model-t-touring/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103231"
+  }
+}

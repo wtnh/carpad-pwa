@@ -1,0 +1,63 @@
+{
+  "id": "89",
+  "slug": "b-r-m-p-578-1962",
+  "title": "B.R.M. P-578 1962",
+  "make": "B.R.M.",
+  "model": "P-578",
+  "year": 1962,
+  "country": "Great Britain",
+  "gallery": "Revs",
+  "station": 10,
+  "gallery_seq": 17,
+  "descr": "Serial No. 578-1: Eight-cylinder vee-type engine, double overhead camshafts, two valves per cylinder, 1498 cc, 193 bhp at 10,250 rpm.",
+  "thumbnail": "/thumbs/b-r-m-p-578-1962.webp",
+  "facts": [
+    "HEADLINE — A successful, and long-in-the-tooth racer.",
+    "FACTS — In 1962, this car delivered the Formula One Driver’s Championship to Graham Hill, and the Constructor’s crown to British Racing Motors.",
+    "STORIES — Chassis P-578-1 ended up being called “Old Faithful”. It appeared late in the 1961 season, was the lead factory team car in ‘62, and then was campaigned by Scuderia Centro Sud for the 1963 F1 season and BP France in 1964. All told, this car has racked up an unheard-of total of over 20,000 racing miles.",
+    "DESIGN & AESTHETICS — Drivers laid in the car at a 45-degree angle. Designed by Tony Rudd, the car’s flattened cigar shape cheated the air but could trap the driver between fuel tanks in a crash. The skin over the space frame chassis was Electron, a magnesium alloy. Steering ratios, wheels, nose and even exhaust pipes were altered for different circuits. The advent of electronic ignition (note the heat sink on the side of the car) allowed the engine to rev to over 10,000 rpm.",
+    "NON-OBVIOUS INSIGHT — This car was run at the Goodwood Festival of Speed in 2022, driven by Damon Hill, son of Graham and himself a former Formula One World Champion, to celebrate the 60th anniversary of his father’s first F1 Championship."
+  ],
+  "dash_photos": [
+    "cars/b-r-m-p-578-1962/dash/brm-p578-engine-900x600-1.jpg",
+    "cars/b-r-m-p-578-1962/dash/dashboard-controls-page-17.png"
+  ],
+  "gallery_photos": [
+    "cars/b-r-m-p-578-1962/photos/1961-1962.jpg",
+    "cars/b-r-m-p-578-1962/photos/graham-hill-unk.jpg",
+    "cars/b-r-m-p-578-1962/photos/graham-hill-1963-monaco-gp.jpg",
+    "cars/b-r-m-p-578-1962/photos/p578-period-image.jpg",
+    "cars/b-r-m-p-578-1962/photos/p578-with-g-hill.jpg"
+  ],
+  "articles": [
+    {
+      "title": "BRM P578 GP",
+      "category": "AdoptaCar",
+      "path": "cars/b-r-m-p-578-1962/articles/adoptacar/brm-p578-gp.pdf"
+    },
+    {
+      "title": "BRM - 1962 Race History",
+      "category": "History",
+      "path": "cars/b-r-m-p-578-1962/articles/history/brm-1962-race-history.pdf"
+    },
+    {
+      "title": "BRM 5781 - Doug Nye",
+      "category": "History",
+      "path": "cars/b-r-m-p-578-1962/articles/history/brm-5781-doug-nye.pdf"
+    },
+    {
+      "title": "BRM P578 'OLD FAITHFUL",
+      "category": "History",
+      "path": "cars/b-r-m-p-578-1962/articles/history/brm-p578-old-faithful.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_133",
+      "category": "Training Materials",
+      "path": "cars/b-r-m-p-578-1962/articles/training-materials/training-manual-may-2014-page-133.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1962-b-r-m-p-578/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103292"
+  }
+}

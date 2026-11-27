@@ -1,0 +1,60 @@
+{
+  "id": "72",
+  "slug": "cunningham-c-4r-1952",
+  "title": "Cunningham C-4R 1952",
+  "make": "Cunningham",
+  "model": "C-4R",
+  "year": 1952,
+  "country": "United States",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 36,
+  "descr": "Serial No. 5216R: Chrysler eight-cylinder, hemi-head vee engine, four Weber 400DCM downdraft carburetors, 331.1 cubic inches, 300 hp at 5200 rpm.",
+  "thumbnail": "/thumbs/cunningham-c-4r-1952.webp",
+  "facts": [
+    "HEADLINE — The most successful Cunningham",
+    "FACTS — A significantly better car than the C-2, the CR4s ran Le Mans in 1952, ‘53 and ‘54, with finishes of 4th in ‘52, 7th in ‘53, and 3rd and 5th in ‘54. This car also won the 12 Hours of Sebring in 1953, and had later success in West Coast SCCA racing.",
+    "STORIES — Briggs had an epic drive in the 1952 Le Mans, where he drove this car for 20 of the 24 hours to 4th place, despite a bad clutch and fading brakes.",
+    "DESIGN/AESTHETICS — For 1952, G. Briggs Weaver (former chief engineer with Du Pont Motors and Indian Motorcycles) was brought in to design a smaller, simpler, lighter, more aerodynamic version of the C-2, but with Chrysler’s new “Firepower” Hemi.",
+    "INSIGHT — (1) Of the 18 cars in the Collection that have run Le Mans, this car had the best record, finishing in the top ten all three years it ran. (2) In the 1990s, Cunningham Historic Motor Cars, owned by Larry Black & Briggs S. Cunningham III, produced four C4R continuation cars authorized by the Cunningham family."
+  ],
+  "dash_photos": [
+    "cars/cunningham-c-4r-1952/dash/20151117-145239319-ios.jpg",
+    "cars/cunningham-c-4r-1952/dash/dashboard-controls-page-31.png",
+    "cars/cunningham-c-4r-1952/dash/hoods-off-training-6-15-revised-page-10.jpeg",
+    "cars/cunningham-c-4r-1952/dash/revs-open-hoods-bullet-points-page-21.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/cunningham-c-4r-1952/photos/1054rt.jpg",
+    "cars/cunningham-c-4r-1952/photos/2008-100boch-1963-b9-15-0-0033-54-lemans.jpg",
+    "cars/cunningham-c-4r-1952/photos/20151117-145344455-ios.jpg",
+    "cars/cunningham-c-4r-1952/photos/54-cunningham-1-vor-st-ri-1-35.jpg",
+    "cars/cunningham-c-4r-1952/photos/cunnmingham-c-4r-180.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Cunningham C-4R",
+      "category": "History",
+      "path": "cars/cunningham-c-4r-1952/articles/history/cunningham-c-4r.pdf"
+    },
+    {
+      "title": "cunningham C-4R Race History",
+      "category": "History",
+      "path": "cars/cunningham-c-4r-1952/articles/history/cunningham-c-4r-race-history.pdf"
+    },
+    {
+      "title": "jaguar- 1962 E type",
+      "category": "History",
+      "path": "cars/cunningham-c-4r-1952/articles/history/jaguar-1962-e-type.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_90",
+      "category": "Training Material",
+      "path": "cars/cunningham-c-4r-1952/articles/training-material/training-manual-may-2014-page-90.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1952-cunningham-c-4r/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103341"
+  }
+}

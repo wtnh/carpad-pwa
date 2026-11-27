@@ -1,0 +1,58 @@
+{
+  "id": "91",
+  "slug": "jaguar-e-type-1962",
+  "title": "Jaguar E-Type 1962",
+  "make": "Jaguar",
+  "model": "E-Type",
+  "year": 1962,
+  "country": "Great Britain",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 42,
+  "descr": "Serial No. 860630: Six-cylinder in-line engine, double overhead camshafts, two valves per cylinder, Lucas fuel injection, 3781 cc (230.6 cubic inches), 300 hp at 6000 rpm.",
+  "thumbnail": "/thumbs/jaguar-e-type-1962.webp",
+  "facts": [
+    "HEADLINE — “The most beautiful car in the world” - Enzo Ferrari.",
+    "FACTS — The E-Type was Jaguar’s first new sports car after the 1956 factory fire put an end to the D-Type program. It was an instant auto show sensation, with looks, price (£2,000 to start) and performance (150 mph).",
+    "STORIES — This was Briggs’ last drive at Le Mans, in 1962 (w/ Roy Salvadori) with a 4th overall and 1st in class. After the team’s last run in E-Types at Le Mans in 1963, Cunningham Racing’s best result was a pair of 3rd places, with Briggs having a personal best of two 4th place finishes.",
+    "DESIGN/AESTHETICS — This model carried on the D-Type’s design elements: Monocoque chassis, front subframe, disc brakes, rack & pinion steering, and dependable XK motor.",
+    "INSIGHT — While a few lightweight competition E-Types were built, Jaguar never raced a factory car."
+  ],
+  "dash_photos": [
+    "cars/jaguar-e-type-1962/dash/20151001-131137335-ios.jpg",
+    "cars/jaguar-e-type-1962/dash/dashboard-controls-page-57.png"
+  ],
+  "gallery_photos": [
+    "cars/jaguar-e-type-1962/photos/1962-le-mans-10-bsc-on-s-s-phillips-pic-hr.jpg",
+    "cars/jaguar-e-type-1962/photos/1962-le-mans-bsc-10-dicing-phillips-pic-hr.jpg",
+    "cars/jaguar-e-type-1962/photos/1963-daytona-bsc-momo-may-picture-hr-1.jpg",
+    "cars/jaguar-e-type-1962/photos/le-mans-1962-860630-1.jpg",
+    "cars/jaguar-e-type-1962/photos/le-mans-1963-850664.jpg"
+  ],
+  "articles": [
+    {
+      "title": "AAC_Jaguar E-Type 1962_Swinwood_2016_Presentation",
+      "category": "AdoptaCar",
+      "path": "cars/jaguar-e-type-1962/articles/adoptacar/aac-jaguar-e-type-1962-swinwood-2016-presentation.pdf"
+    },
+    {
+      "title": "Jaguar Production Certificate # 30870",
+      "category": "History",
+      "path": "cars/jaguar-e-type-1962/articles/history/jaguar-production-certificate-30870.jpg"
+    },
+    {
+      "title": "jaguar- 1962 E type Race History",
+      "category": "History",
+      "path": "cars/jaguar-e-type-1962/articles/history/jaguar-1962-e-type-race-history.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_96",
+      "category": "Training Materials",
+      "path": "cars/jaguar-e-type-1962/articles/training-materials/training-manual-may-2014-page-96.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1962-jaguar-e-type/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103347"
+  }
+}

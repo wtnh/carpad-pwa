@@ -1,0 +1,81 @@
+{
+  "id": "103",
+  "slug": "porsche-917k-1971",
+  "title": "Porsche 917K 1971",
+  "make": "Porsche",
+  "model": "917K",
+  "year": 1971,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 19,
+  "descr": "Serial No. 917-019: Flat-twelve air-cooled engine",
+  "thumbnail": "/thumbs/porsche-917k-1971.webp",
+  "facts": [
+    "HEADLINE — The most legendary model of Porsche racer.",
+    "FACTS — The 917 was the car that finally won Le Mans for the ambitious carmaker, in 1970 and ’71. (Ironically, both wins were by Porsche “customer” cars and not the factory team!) This is the sister car to the one that won the 1971 Le Mans. It never had a win, but is one of the most significant 917s because of its virtually original — and operational — condition.",
+    "STORIES — Of the 44 cars built, this was a more-stable short-tail version, with a top speed on the Mulsanne Straight of 220+ mph. A long-tail version hit 246 mph, with the record standing until 2010.",
+    "DESIGN & AESTHETICS — (1) The 917’s Type 912 motor is designed like two flat-6 engines end-to-end, with heads based on the 908 flat-8. Power runs to a centrally mounted horizontal drive shaft, with a 90-degree bend under and out from the motor to the four-speed transaxle. While it is a flat-12, it is NOT a “boxer” motor! (2) Extensive use was made of titanium, magnesium and exotic alloys; still, the motor weighs over 530 lbs., has 7 oil pumps and holds 29 quarts of oil!",
+    "NON-OBVIOUS INSIGHT — Note the last vestiges of old-time production sporting car rules: a (space-saver) spare tire flanked by “luggage space” in two trays."
+  ],
+  "dash_photos": [
+    "cars/porsche-917k-1971/dash/dashboard-controls-page-96.png",
+    "cars/porsche-917k-1971/dash/hoods-off-training-6-15-revised-page-26.jpeg",
+    "cars/porsche-917k-1971/dash/porsche-917-k-engine-bay-900x600.jpg",
+    "cars/porsche-917k-1971/dash/revs-open-hoods-bullet-points-page-8.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/porsche-917k-1971/photos/1971-spa-porsche-917-05.jpg",
+    "cars/porsche-917k-1971/photos/1971-spa-porsche-917-06.jpg",
+    "cars/porsche-917k-1971/photos/1971-sebring2-cahier.jpg",
+    "cars/porsche-917k-1971/photos/917-martini-porsche-24-1.jpg",
+    "cars/porsche-917k-1971/photos/917-martini-porsche-24.jpg",
+    "cars/porsche-917k-1971/photos/martini-917-7.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Porsche 917 Martini 1971",
+      "category": "AdoptaCar",
+      "path": "cars/porsche-917k-1971/articles/adoptacar/porsche-917-martini-1971.pdf"
+    },
+    {
+      "title": "1971 Porsche 917K The Speed Demon from Stuttgart  Gross",
+      "category": "History",
+      "path": "cars/porsche-917k-1971/articles/history/1971-porsche-917k-the-speed-demon-from-stuttgart-gross.pdf"
+    },
+    {
+      "title": "1971 Spa 1000Kms Porsche 917  Gillotti",
+      "category": "History",
+      "path": "cars/porsche-917k-1971/articles/history/1971-spa-1000kms-porsche-917-gillotti.pdf"
+    },
+    {
+      "title": "PDF300A_20061204_143120",
+      "category": "History",
+      "path": "cars/porsche-917k-1971/articles/history/pdf300a-20061204-143120.pdf"
+    },
+    {
+      "title": "Porsche 917_20 Pink Pig  Gillotti",
+      "category": "History",
+      "path": "cars/porsche-917k-1971/articles/history/porsche-917-20-pink-pig-gillotti.pdf"
+    },
+    {
+      "title": "SKM_C25820071711590",
+      "category": "History",
+      "path": "cars/porsche-917k-1971/articles/history/skm-c25820071711590.pdf"
+    },
+    {
+      "title": "porsche 917K martini  1971 Race History",
+      "category": "History",
+      "path": "cars/porsche-917k-1971/articles/history/porsche-917k-martini-1971-race-history.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_158",
+      "category": "Training Materials",
+      "path": "cars/porsche-917k-1971/articles/training-materials/training-manual-may-2014-page-158.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1971-porsche-917/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103265"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "53",
+  "slug": "duesenberg-model-j-1930",
+  "title": "Duesenberg Model J 1930",
+  "make": "Dusenberg",
+  "model": "Model J Dual Cowl Phaeton",
+  "year": 1930,
+  "country": "United States",
+  "gallery": "Automobility",
+  "station": 3,
+  "gallery_seq": 7,
+  "descr": "Serial No. 2349: Eight-cylinder in-line engine, twin overhead camshafts, four valves per cylinder, 420 cubic inches, 265 hp at 4200 rpm.",
+  "thumbnail": "/thumbs/duesenberg-model-j-1930.webp",
+  "facts": [
+    "Cord acquired Duesenberg in 1926 to create the pinnacle of US custom automobiles; finished cars cost as much as $25,000 (over $450K in 2023 dollars).",
+    "With powerful engine design rarely seen outside of racing, this was the world’s most powerful production car, with a top speed of 116 mph, despite weighing over 5000 lbs.",
+    "Schebler duplex carburetor feeds to split aluminum manifold.",
+    "Engine features a mileage-activated chassis self-lubrication controller.",
+    "Custom body by LeBaron of Detroit features Dual Cowl Phaeton style, “Le Baron Sweep” and “bowtie” front bumper styling hallmarks.",
+    "Racing Duesenbergs won the French Grand Prix and the Indianapolis 500 in the ‘20s."
+  ],
+  "dash_photos": [
+    "cars/duesenberg-model-j-1930/dash/dashboard-controls-page-43.png",
+    "cars/duesenberg-model-j-1930/dash/hoods-off-training-6-15-revised-page-31.jpeg",
+    "cars/duesenberg-model-j-1930/dash/revs-open-hoods-bullet-points-page-12.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/duesenberg-model-j-1930/photos/charles-ludington-mid-20-s.jpg",
+    "cars/duesenberg-model-j-1930/photos/ludington-home.jpg",
+    "cars/duesenberg-model-j-1930/photos/ownership-information-2.jpg",
+    "cars/duesenberg-model-j-1930/photos/ownership-information.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Duesenberg J - 1930",
+      "category": "AdoptaCar",
+      "path": "cars/duesenberg-model-j-1930/articles/adoptacar/duesenberg-j-1930.pdf"
+    },
+    {
+      "title": "Bijur Lubrication & fitting Chart",
+      "category": "History",
+      "path": "cars/duesenberg-model-j-1930/articles/history/bijur-lubrication-fitting-chart.pdf"
+    },
+    {
+      "title": "Cunningham Text panel 9-1971",
+      "category": "History",
+      "path": "cars/duesenberg-model-j-1930/articles/history/cunningham-text-panel-9-1971.pdf"
+    },
+    {
+      "title": "Cunningham Turn over sheet 1986-87",
+      "category": "History",
+      "path": "cars/duesenberg-model-j-1930/articles/history/cunningham-turn-over-sheet-1986-87.pdf"
+    },
+    {
+      "title": "Ownership Information-2",
+      "category": "History",
+      "path": "cars/duesenberg-model-j-1930/articles/history/ownership-information-2.jpg"
+    },
+    {
+      "title": "Ownership Information",
+      "category": "History",
+      "path": "cars/duesenberg-model-j-1930/articles/history/ownership-information.jpg"
+    },
+    {
+      "title": "Story Behind the Legend SIA 12-2001",
+      "category": "History",
+      "path": "cars/duesenberg-model-j-1930/articles/history/story-behind-the-legend-sia-12-2001.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_39",
+      "category": "Training Material",
+      "path": "cars/duesenberg-model-j-1930/articles/training-material/training-manual-may-2014-page-39.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1930-duesenberg-model-j/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103234"
+  }
+}

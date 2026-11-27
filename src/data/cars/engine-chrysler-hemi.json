@@ -1,0 +1,35 @@
+{
+  "id": "130",
+  "slug": "engine-chrysler-hemi",
+  "title": "Engine Chrysler Hemi",
+  "make": "Chrysler",
+  "model": "Firepower 'Hemi' 331 Engine",
+  "year": 1950,
+  "country": "USA",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 34,
+  "descr": "V-8 Cyl, pushrod OHV, 331 cu.in. ",
+  "thumbnail": "/thumbs/engine-chrysler-hemi.webp",
+  "facts": [
+    "Introduced in 1951, the Firepower engine was a pushrod engine with Hemispherical combustion chambers",
+    "The chamber design allowed significant horsepower and torque gains compared to other designs.",
+    "With a weight of over 700 Lbs it was much heavier than the competition but more powerful as well.",
+    "Used by Chrysler, Dodge and Desoto thru 1959 it came in several sizes: 241, 270, 276, 291, 315, 325, 331,341,354, 392 Cubic Inches.",
+    "Dominated Stock Car (Chrysler 300, Carl Kiekhaefer), Top Fuel Drag Racing (Don Garlits and most others).",
+    "In 7 liter hydroplane racing, George and Fred Byers ran a supercharged 392ci that developed over 1,000 HP."
+  ],
+  "dash_photos": [
+    "cars/engine-chrysler-hemi/dash/engines-pages-page-10.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/engine-chrysler-hemi/photos/dodge-red-ram-hemi-1954.jpg",
+    "cars/engine-chrysler-hemi/photos/garlits.jpg",
+    "cars/engine-chrysler-hemi/photos/kiekhaffer-aero-marine.jpg"
+  ],
+  "articles": [],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "149",
+  "slug": "tatra-t77-1934",
+  "title": "Tatra T77 1934",
+  "make": "Tatra",
+  "model": "T77",
+  "year": 1934,
+  "country": "Czechoslovakia",
+  "gallery": "Shop",
+  "station": 11,
+  "gallery_seq": 11,
+  "descr": "Serial No. 23014: Rear-mounted, air-cooled 90-degree V-8, single overheard “walking beam” valve-train, 2969 cc, 60 hp",
+  "thumbnail": "/thumbs/tatra-t77-1934.webp",
+  "facts": [
+    "HEADLINE — A rare and highly influential Czechoslovakian luxury car.",
+    "FACTS — The T77 was hand-built in limited numbers, and  incorporated considerable forward-thinking engineering and high performance (top speed was 87 mph).",
+    "STORIES — With so much weight in the rear, the car was very “tail happy” and rather unstable. During WWII, Czech resistance fighters during the German occupation nicknamed these “Nazi Killers”, as staff officers would commandeer Tatras, only to lose control of them when driving.",
+    "DESIGN & AESTHETICS — The T77 was engineered by Hans Ledwinka, with help from Zeppelin designer Paul Jaray. Much of the engine, suspension and body was made of lightweight magnesium. Rear placement of the motor reduced frontal area and allowed for a flat cabin floor. The air-cooled motor was ventilated by inlets behind the rear side windows and belt-driven “squirrel fans” at the motor; louvres in the rear deck let hot air out. The flowing body had a low drag coefficient of 0.245, and was refined with scale models in wind tunnel testing.",
+    "NON-OBVIOUS INSIGHT — (1) The T77 inspired subsequent car design, most notably the Volkswagen Type One, the “Beetle”.  In fact, after three decades, Tatra won a design infringement lawsuit against VW. (2) Tatra stuck with rear-engine layouts for years; their last production car, the 700 in 1999, had an air-cooled V8 in the tail."
+  ],
+  "dash_photos": [],
+  "gallery_photos": [],
+  "articles": [
+    {
+      "title": "Tatra T77",
+      "category": "History",
+      "path": "cars/tatra-t77-1934/articles/history/tatra-t77.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

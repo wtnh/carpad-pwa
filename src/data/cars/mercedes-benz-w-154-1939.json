@@ -1,0 +1,76 @@
+{
+  "id": "65",
+  "slug": "mercedes-benz-w-154-1939",
+  "title": "Mercedes Benz W-154 1939",
+  "make": "Mercedes Benz",
+  "model": "W154",
+  "year": 1939,
+  "country": "Germany",
+  "gallery": "Revs",
+  "station": 10,
+  "gallery_seq": 12,
+  "descr": "Serial No. Serial No. 15: Twelve cylinders in vee formation, double overhead camshafts, two Roots-type superchargers 2962cc, 483 hp at 7800 rpm",
+  "thumbnail": "/thumbs/mercedes-benz-w-154-1939.webp",
+  "facts": [
+    "HEADLINE — The apex of pre-WWII German racing technology.",
+    "FACTS — This was the last built of 15 W154 Silver Arrows, and it participated in the last race before WWII, on Sept. 3, 1939, in the Belgrade Grand Prix where it finished 2nd after leading from the start. In Grand Prix form, they were capable of over 180 mph; a streamline-bodied car did 246 mph in a speed run on the Autobahn.",
+    "STORIES — Post-war, it spent time in Romania, where it was run in hillclimbs, then Switzerland, then Japan, before Mr. Collier acquired it in 2006. Nine of the cars survive, this is one of two in running condition.",
+    "DESIGN & AESTHETICS — The engine and driveshaft were offset, allowing the driver to sit alongside the shaft, and lowering the car’s profile. The 1939 versions of the car had a flatter body and the improved W163 motor. Cylinders were combined in groups of three, in welded-on steel plate cooling jackets with non-removable heads.",
+    "NON-OBVIOUS INSIGHT — The two-tank fuel load of 62 gallons (at 2.8 mpg) was an exotic mixture of methyl alcohol, acetone, sulfuric ether and nitro benzine. Exhaust fumes could cause nausea, headaches and eye and respiratory problems. The drivers were covered with a tarp during refueling to protect their skin. The car now runs on 85% methanol and 15% nitro methane. The fuel is specially concocted for Revs and costs roughly $50 per gallon. It takes 30 minutes to start, in a 12-step process including a plug change. NOTE: The Revs website’s “before/after” photo shows a W154 at the Indy 500 (in 1947) — it was chassis #9, and not this car."
+  ],
+  "dash_photos": [
+    "cars/mercedes-benz-w-154-1939/dash/20150820-163534883-ios.jpg",
+    "cars/mercedes-benz-w-154-1939/dash/dashboard-controls-page-69.png",
+    "cars/mercedes-benz-w-154-1939/dash/hoods-off-training-6-15-revised-page-18.jpeg",
+    "cars/mercedes-benz-w-154-1939/dash/revs-open-hoods-bullet-points-page-30.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/mercedes-benz-w-154-1939/photos/20140708-152825210-ios.jpg",
+    "cars/mercedes-benz-w-154-1939/photos/20150820-144938000-ios.jpg",
+    "cars/mercedes-benz-w-154-1939/photos/20150820-145546068-ios.jpg",
+    "cars/mercedes-benz-w-154-1939/photos/3343.jpg",
+    "cars/mercedes-benz-w-154-1939/photos/belgrade-03-09-1939-grand-prix-1.jpg",
+    "cars/mercedes-benz-w-154-1939/photos/gran-pri-manfred-von-brauchitsch1.jpg"
+  ],
+  "articles": [
+    {
+      "title": "AAC_Mercedes Benz W-154 1939_Sayers_2017_Data",
+      "category": "AdoptaCar",
+      "path": "cars/mercedes-benz-w-154-1939/articles/adoptacar/aac-mercedes-benz-w-154-1939-sayers-2017-data.pdf"
+    },
+    {
+      "title": "Germany's National Race Color-Hemmings Article",
+      "category": "History",
+      "path": "cars/mercedes-benz-w-154-1939/articles/history/germany-s-national-race-color-hemmings-article.pdf"
+    },
+    {
+      "title": "Porsche vs Uhlenhaut Part 1  Schroder",
+      "category": "History",
+      "path": "cars/mercedes-benz-w-154-1939/articles/history/porsche-vs-uhlenhaut-part-1-schroder.pdf"
+    },
+    {
+      "title": "Porsche vs Uhlenhaut part 2  Schroder",
+      "category": "History",
+      "path": "cars/mercedes-benz-w-154-1939/articles/history/porsche-vs-uhlenhaut-part-2-schroder.pdf"
+    },
+    {
+      "title": "MERCEDES W154 TC Sep 2009",
+      "category": "TappetClatter",
+      "path": "cars/mercedes-benz-w-154-1939/articles/tappetclatter/mercedes-w154-tc-sep-2009.pdf"
+    },
+    {
+      "title": "Mercedes W154 TC Jan 2004",
+      "category": "TappetClatter",
+      "path": "cars/mercedes-benz-w-154-1939/articles/tappetclatter/mercedes-w154-tc-jan-2004.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_128",
+      "category": "Training Material",
+      "path": "cars/mercedes-benz-w-154-1939/articles/training-material/training-manual-may-2014-page-128.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/mercedes-benz/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103287"
+  }
+}

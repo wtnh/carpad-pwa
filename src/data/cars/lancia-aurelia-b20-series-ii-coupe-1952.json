@@ -1,0 +1,71 @@
+{
+  "id": "75",
+  "slug": "lancia-aurelia-b20-series-ii-coupe-1952",
+  "title": "Lancia Aurelia B20 Series II Coupe 1952",
+  "make": "Lancia",
+  "model": "Aurelia B20 Series II Coupe",
+  "year": 1952,
+  "country": "Italy",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 43,
+  "descr": "Serial No. B202149: Six cylinder, 60 degree vee engine, two overhead valves per cylinder. 1991 cc, 80 hp at 4700 rpm.",
+  "thumbnail": "/thumbs/lancia-aurelia-b20-series-ii-coupe-1952.webp",
+  "facts": [
+    "HEADLINE — A race-capable sports car you could drive to the opera.",
+    "FACTS — This was a luxury sports car with lots of flair, such as cashmere seats. But it was also a capable performer, with a 1951 Le Mans class win and a Mille Miglia 2nd overall.",
+    "STORIES — Lancia is now run by Vincenzo’s widow Adele and son Gianni. The B20 is their first Post-War production car and first effort at mass production, with nearly 3,900 B20s made through 1957. The B20 continued Lancia’s hallmark for innovation and build quality, with production by Pinin Farina, and increased luxury and power.",
+    "DESIGN/AESTHETICS — B20 innovations included unibody chassis, all-independent suspension, rear transaxle and the first production V6 motor.",
+    "INSIGHT — Lancia was the first to fully embrace the new Michelin radial tires, which it ran on a B20 at the 1951 Le Mans. Lancia is pronounced Lan’cha. ‘Lan see ya’ is incorrect (Italian)."
+  ],
+  "dash_photos": [
+    "cars/lancia-aurelia-b20-series-ii-coupe-1952/dash/20150623-140551027-ios.jpg",
+    "cars/lancia-aurelia-b20-series-ii-coupe-1952/dash/20150623-140639237-ios.jpg",
+    "cars/lancia-aurelia-b20-series-ii-coupe-1952/dash/lancia-b20-instruction.jpg",
+    "cars/lancia-aurelia-b20-series-ii-coupe-1952/dash/lancia-b20-instruction.png",
+    "cars/lancia-aurelia-b20-series-ii-coupe-1952/dash/lancia.jpg",
+    "cars/lancia-aurelia-b20-series-ii-coupe-1952/dash/revs-open-hoods-bullet-points-page-35.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/lancia-aurelia-b20-series-ii-coupe-1952/photos/1952-factory-rally-car-liege-rome-race.png",
+    "cars/lancia-aurelia-b20-series-ii-coupe-1952/photos/1952-le-mans-pitts.jpg",
+    "cars/lancia-aurelia-b20-series-ii-coupe-1952/photos/1955-b20-g-t-zagato.jpg",
+    "cars/lancia-aurelia-b20-series-ii-coupe-1952/photos/b20-1951-lemans.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Lancia B20",
+      "category": "AdoptaCar",
+      "path": "cars/lancia-aurelia-b20-series-ii-coupe-1952/articles/adoptacar/lancia-b20.pdf"
+    },
+    {
+      "title": "Aurelia lineup Stebbins",
+      "category": "History",
+      "path": "cars/lancia-aurelia-b20-series-ii-coupe-1952/articles/history/aurelia-lineup-stebbins.jpg"
+    },
+    {
+      "title": "Lancia - Radner Hunt 9-11-2016",
+      "category": "History",
+      "path": "cars/lancia-aurelia-b20-series-ii-coupe-1952/articles/history/lancia-radner-hunt-9-11-2016.pdf"
+    },
+    {
+      "title": "Lancia Aurelia B20 TC Dec 2008 ",
+      "category": "TappetClatter",
+      "path": "cars/lancia-aurelia-b20-series-ii-coupe-1952/articles/tappetclatter/lancia-aurelia-b20-tc-dec-2008.pdf"
+    },
+    {
+      "title": "Lancia Aurelia B20 TC Oct 2014",
+      "category": "TappetClatter",
+      "path": "cars/lancia-aurelia-b20-series-ii-coupe-1952/articles/tappetclatter/lancia-aurelia-b20-tc-oct-2014.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_98",
+      "category": "Training Material",
+      "path": "cars/lancia-aurelia-b20-series-ii-coupe-1952/articles/training-material/training-manual-may-2014-page-98.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1952-lancia-aurelia/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103351"
+  }
+}

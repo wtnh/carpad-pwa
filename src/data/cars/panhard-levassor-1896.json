@@ -1,0 +1,68 @@
+{
+  "id": "3",
+  "slug": "panhard-levassor-1896",
+  "title": "Panhard & Levassor 1896",
+  "make": "Panhard & Levassor",
+  "model": "Wagonette",
+  "year": 1896,
+  "country": "France",
+  "gallery": "Automobility",
+  "station": 3,
+  "gallery_seq": 1,
+  "descr": "Serial No. 593 Two-cylinder 1189cc",
+  "thumbnail": "/thumbs/panhard-levassor-1896.webp",
+  "facts": [
+    "Early car’s “Panhard System” set the convention to follow of front engine/rear drive layout.",
+    "Gottlieb Daimler-designed engine, built under license by Panhard et Levassor in France.",
+    "Vaporous alcohol fuel is ignited at a pair of Bunsen burners, with “hot tube” ignition running heat down to the narrow-Vee twin cylinders; start-up takes over 15 minutes.",
+    "3.5 HP with no throttle and three (exposed) gears for a top speed of 10 mph.",
+    "1895 Paris-Bordeaux-Paris winner, 745 miles in 49 hours. Over half a century later it won the 1956 London-Brighton Run, 60 miles carrying 6 people.",
+    "This oldest car in the Miles Collier Collection is in virtually original condition and is still exercised."
+  ],
+  "dash_photos": [
+    "cars/panhard-levassor-1896/dash/20160517-174547776-ios.jpg",
+    "cars/panhard-levassor-1896/dash/20160517-193253515-ios.jpg",
+    "cars/panhard-levassor-1896/dash/20160517-193304708-ios.jpg",
+    "cars/panhard-levassor-1896/dash/dashboard-controls-page-80.png",
+    "cars/panhard-levassor-1896/dash/hoods-off-training-6-15-revised-page-27.jpeg",
+    "cars/panhard-levassor-1896/dash/panhard-lavoisier-burner-900x600.jpg",
+    "cars/panhard-levassor-1896/dash/panhard-lavoisier-engine-900x600.jpg",
+    "cars/panhard-levassor-1896/dash/panhard-lavoisier-transmission-900x600.jpg",
+    "cars/panhard-levassor-1896/dash/revs-open-hoods-bullet-points-page-9.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/panhard-levassor-1896/photos/panhard-lavoisier-oa-front-900x600.jpg",
+    "cars/panhard-levassor-1896/photos/panhard-lavoisier-badges-900x600.jpg",
+    "cars/panhard-levassor-1896/photos/panhard-lavoisier-engine-cover-doors-open-900x600.jpg",
+    "cars/panhard-levassor-1896/photos/panhard-lavoisier-front-3-4-900x600.jpg",
+    "cars/panhard-levassor-1896/photos/panhard-lavoisier-profile-900x600.jpg",
+    "cars/panhard-levassor-1896/photos/panhard-lavoisier-rear-3-4-high-900x600.jpg",
+    "cars/panhard-levassor-1896/photos/panhard-lavoisier-rear-3-4-low-900x600.jpg"
+  ],
+  "articles": [
+    {
+      "title": "P & L Edouard Sarazin involvement",
+      "category": "History",
+      "path": "cars/panhard-levassor-1896/articles/history/p-l-edouard-sarazin-involvement.pdf"
+    },
+    {
+      "title": "P & L History Introduction",
+      "category": "History",
+      "path": "cars/panhard-levassor-1896/articles/history/p-l-history-introduction.pdf"
+    },
+    {
+      "title": "P & L Louise Sarazin Involvement",
+      "category": "History",
+      "path": "cars/panhard-levassor-1896/articles/history/p-l-louise-sarazin-involvement.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_34",
+      "category": "Training Material",
+      "path": "cars/panhard-levassor-1896/articles/training-material/training-manual-may-2014-page-34.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1896-panhard-levassor/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103228"
+  }
+}

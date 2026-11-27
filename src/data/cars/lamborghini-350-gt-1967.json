@@ -1,0 +1,54 @@
+{
+  "id": "89",
+  "slug": "lamborghini-350-gt-1967",
+  "title": "Lamborghini 350 GT 1967",
+  "make": "Lamborghini",
+  "model": "",
+  "year": null,
+  "country": "",
+  "gallery": "",
+  "station": 11,
+  "gallery_seq": 999,
+  "descr": "",
+  "thumbnail": "/thumbs/lamborghini-350-gt-1967.webp",
+  "facts": [
+    "{",
+    "Lamborghini 350 1967",
+    "Serial 0547 60 degree V12 3.5 Liter 6 dual throat Weber carburetors 280 HP",
+    "Ferruccio Lamborghini a successful industrialist - tractors & HVAC equipment.",
+    "Ferruccio finds the Ferrari 250GT he treated himself to has clutch no better than those in his tractors.",
+    "Enzo doesn’t like being questioned/challenged by a tractor builder & rebuffs Ferruccio.",
+    "Ferruccio starts up “House of the Raging Bull” (his astrological sign) to build ultimate GT car (& show up Enzo).",
+    "Four months later Scaglione-designed 350 GTV prototype (w/o engine) appears at ‘63 Turin Motor Show.",
+    "Eventually 350 GT becomes first Lamborghini car to be mass-produced & is instant success.",
+    "Carrozzeria Touring produces 120 units w/ “Superleggera” construction.",
+    "Featured DOHC V-12 w/ 5 spd. independent suspension 4-wheel disc brakes & limited slip diff. (select models).",
+    "}"
+  ],
+  "dash_photos": [
+    "cars/lamborghini-350-gt-1967/dash/20160502-160521886-ios.jpg",
+    "cars/lamborghini-350-gt-1967/dash/dashboard-controls-page-58.png",
+    "cars/lamborghini-350-gt-1967/dash/lamborghini-350-gt-1967-page-1.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/lamborghini-350-gt-1967/photos/95541.jpg",
+    "cars/lamborghini-350-gt-1967/photos/supeleggera.jpg",
+    "cars/lamborghini-350-gt-1967/photos/dsc-9267.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Lambo 350 Petrolicious 2-2021",
+      "category": "History",
+      "path": "cars/lamborghini-350-gt-1967/articles/history/lambo-350-petrolicious-2-2021.pdf"
+    },
+    {
+      "title": "Lambo V-12",
+      "category": "History",
+      "path": "cars/lamborghini-350-gt-1967/articles/history/lambo-v-12.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

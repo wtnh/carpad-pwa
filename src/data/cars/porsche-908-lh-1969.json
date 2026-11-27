@@ -1,0 +1,64 @@
+{
+  "id": "20",
+  "slug": "porsche-908-lh-1969",
+  "title": "Porsche 908 LH 1969",
+  "make": "Porsche",
+  "model": "908 LH",
+  "year": 1969,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 18,
+  "descr": "Serial No. 908 025: Flat-eight air-cooled engine, mounted midship, twin overhead camshafts, fuel-injected, 2997 cc, 350 hp at 8400 rpm.",
+  "thumbnail": "/thumbs/porsche-908-lh-1969.webp",
+  "facts": [
+    "HEADLINE — A successful but unstable “placeholder”.",
+    "FACTS — Derived from the 907 to compete in the 3-liter WSC class in 1968, and carried on in ’69 while the 917 suffered development problems. This car won the 1969 1000km at Spa and placed 2nd at Monza. A sister car finished 2nd at Le Mans that year, losing to a GT40 by only 400 feet.",
+    "STORIES — The long, tapered body had low drag for high-speed courses such as Spa Francorchamps, Monza, Le Mans, but was highly unstable past 170 mph. Ailerons, actuated by suspension loading, were added to try to calm the car’s tendency to “fly” at high speed.",
+    "DESIGN & AESTHETICS — The new 8-cyl. engine had a less complex design than the 907’s, to last in long races.",
+    "NON-OBVIOUS INSIGHT — LH stood for Langheck (German for “long-tail”)"
+  ],
+  "dash_photos": [
+    "cars/porsche-908-lh-1969/dash/dashboard-controls-page-91.png",
+    "cars/porsche-908-lh-1969/dash/porsche-908lh-1967-engine-page-1.jpeg",
+    "cars/porsche-908-lh-1969/dash/porsche-908lh-engine-900x600.jpg"
+  ],
+  "gallery_photos": [
+    "cars/porsche-908-lh-1969/photos/1969-lemans-tail-up.jpg",
+    "cars/porsche-908-lh-1969/photos/20151113-140408617-ios.jpg",
+    "cars/porsche-908-lh-1969/photos/908-lh-research007.jpg",
+    "cars/porsche-908-lh-1969/photos/application-of-nose-color-helmut-bott.jpg",
+    "cars/porsche-908-lh-1969/photos/gpl-69-908lh-siffert-redman-spa-1st.jpg",
+    "cars/porsche-908-lh-1969/photos/lat-1969-le-mans-tests-ref-l69-272-6a.jpg",
+    "cars/porsche-908-lh-1969/photos/on-transporter-2.jpg",
+    "cars/porsche-908-lh-1969/photos/porsche-917-lh-898.jpg",
+    "cars/porsche-908-lh-1969/photos/porsche-917-lh-899.jpg",
+    "cars/porsche-908-lh-1969/photos/siffert-redman-spa-69010.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Porsche 908 LH 1969",
+      "category": "History",
+      "path": "cars/porsche-908-lh-1969/articles/history/porsche-908-lh-1969.pdf"
+    },
+    {
+      "title": "porsche 908 LH 1969 Race History",
+      "category": "History",
+      "path": "cars/porsche-908-lh-1969/articles/history/porsche-908-lh-1969-race-history.pdf"
+    },
+    {
+      "title": "TAPPET Apr 2020 Porsche 908LH 1969",
+      "category": "TappetClatter",
+      "path": "cars/porsche-908-lh-1969/articles/tappetclatter/tappet-apr-2020-porsche-908lh-1969.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_160",
+      "category": "Training Materials",
+      "path": "cars/porsche-908-lh-1969/articles/training-materials/training-manual-may-2014-page-160.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1969-porsche-908-lh/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103264"
+  }
+}

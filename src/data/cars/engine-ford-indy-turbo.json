@@ -1,0 +1,34 @@
+{
+  "id": "139",
+  "slug": "engine-ford-indy-turbo",
+  "title": "Engine Ford Indy Turbo",
+  "make": "Ford",
+  "model": "Indy-Turbo Engine",
+  "year": 1968,
+  "country": "USA",
+  "gallery": "Revs",
+  "station": 10,
+  "gallery_seq": 19,
+  "descr": "V-8 Cyl, Twin Overhead Cam, 159 cu.in.",
+  "thumbnail": "/thumbs/engine-ford-indy-turbo.webp",
+  "facts": [
+    "Reduced from 255 to 159 cu. in. by rules changes allowing Turbo charging in 1968.",
+    "Progress of the Offy turbos spurred Ford to build turbocharged motor of their own, for 1968.",
+    "In 1970 Ford Indy racing engine program taken over by AJ Foyt became the Foyt “Coyote” engine.",
+    "Turbo Fords won Indy 1969, 70 and 71 and a Coyote won in 1977."
+  ],
+  "dash_photos": [
+    "cars/engine-ford-indy-turbo/dash/engines-pages-page-20.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/engine-ford-indy-turbo/photos/1969marioandrettiqual-4988.jpg",
+    "cars/engine-ford-indy-turbo/photos/unser-1970-indy.jpg",
+    "cars/engine-ford-indy-turbo/photos/unser-1971-indy.jpg",
+    "cars/engine-ford-indy-turbo/photos/foyt-77-indy.jpg"
+  ],
+  "articles": [],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

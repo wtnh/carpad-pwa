@@ -1,0 +1,64 @@
+{
+  "id": "9",
+  "slug": "porsche-rs-60-spyder-1960",
+  "title": "Porsche RS-60 Spyder 1960",
+  "make": "Porsche",
+  "model": "RS-60 Spyder",
+  "year": 1960,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 5,
+  "descr": "Serial No. 718-041 Flat-four air-cooled engine, mounted midship, twin overhead camshafts, 1697 cc, 170 hp at 7800 rpm",
+  "thumbnail": "/thumbs/porsche-rs-60-spyder-1960.webp",
+  "facts": [
+    "HEADLINE — The Porsche that fully got Enzo Ferrari’s attention.",
+    "FACTS — Rules changes led to enough of a modification to the 718 to warrant a name change from the RSK to the RS-60, with 19 made.",
+    "STORIES — Jo Bonnier and Hans Hermann took this car to the overall win at the 1960 Targa Florio, one of Porsche’s first big wins. RS-60s won seven other 1960 World Sportscar Championship races, including Sebring, but lost the 1960 manufacturer’s championship to Ferrari in a tie-break.",
+    "DESIGN & AESTHETICS — The FIA’s “road-worthiness” rule changes forced a high windscreen, folding top and rear “luggage” space be added to the car — but the new rules also allowed for an increase in engine displacement over the previous 718 RSK’s 1,498cc. Other changes included a wider space frame chassis and trailing arms added to the wishbone rear suspension.",
+    "NON-OBVIOUS INSIGHT — While Hans Hermann co-drove this car to win gold at the 1960 Targa Florio, he also scored a bronze by co-driving the third place RS-60."
+  ],
+  "dash_photos": [
+    "cars/porsche-rs-60-spyder-1960/dash/dashboard-controls-page-101.png",
+    "cars/porsche-rs-60-spyder-1960/dash/porsche-rs-60-1960-engine-page-1.jpeg",
+    "cars/porsche-rs-60-spyder-1960/dash/porsche-rs-60-engine-900x600.jpg"
+  ],
+  "gallery_photos": [
+    "cars/porsche-rs-60-spyder-1960/photos/checkered-flag-tf-1960.jpg",
+    "cars/porsche-rs-60-spyder-1960/photos/nring-5.jpg",
+    "cars/porsche-rs-60-spyder-1960/photos/nring-6.jpg",
+    "cars/porsche-rs-60-spyder-1960/photos/porsche-rs60-targa-florio-sicily-1960-718-047-1.jpg",
+    "cars/porsche-rs-60-spyder-1960/photos/scan-1a.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Porsche RS 60 1960 - factual template - Tom Stoll - Sept 2 2026",
+      "category": "AdoptaCar",
+      "path": "cars/porsche-rs-60-spyder-1960/articles/adoptacar/porsche-rs-60-1960-factual-template-tom-stoll-sept-2-2026.pdf"
+    },
+    {
+      "title": "Porsche RS 60 1960 - narrative - Tom Stoll - Sept 21 2026",
+      "category": "AdoptaCar",
+      "path": "cars/porsche-rs-60-spyder-1960/articles/adoptacar/porsche-rs-60-1960-narrative-tom-stoll-sept-21-2026.pdf"
+    },
+    {
+      "title": "Porsche RS60 1960",
+      "category": "AdoptaCar",
+      "path": "cars/porsche-rs-60-spyder-1960/articles/adoptacar/porsche-rs60-1960.pdf"
+    },
+    {
+      "title": "Porsche RS60 Spyder 1960 ",
+      "category": "History",
+      "path": "cars/porsche-rs-60-spyder-1960/articles/history/porsche-rs60-spyder-1960.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_148",
+      "category": "Training Materials",
+      "path": "cars/porsche-rs-60-spyder-1960/articles/training-materials/training-manual-may-2014-page-148.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1960-porsche-rs-60/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103252"
+  }
+}

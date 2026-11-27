@@ -1,0 +1,27 @@
+{
+  "id": "134",
+  "slug": "engine-abarth-tc-r",
+  "title": "Engine Abarth TC-R",
+  "make": "Abarth",
+  "model": "1000 TC-R Engine",
+  "year": 1970,
+  "country": "Italy",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 47,
+  "descr": "In-line 4 Cyl, Pushrod OHV, 982cc",
+  "thumbnail": "/thumbs/engine-abarth-tc-r.webp",
+  "facts": [
+    "Powered the Fiat Abarth TC-R 1000 to 125 mph top speed.",
+    "Engine combined Fiat engine block with Abarth “Radiale” pushrod Hemi-head and Weber carbs."
+  ],
+  "dash_photos": [
+    "cars/engine-abarth-tc-r/dash/engines-pages-page-14.jpeg"
+  ],
+  "gallery_photos": [],
+  "articles": [],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

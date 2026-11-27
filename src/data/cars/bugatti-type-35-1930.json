@@ -1,0 +1,90 @@
+{
+  "id": "29",
+  "slug": "bugatti-type-35-1930",
+  "title": "Bugatti Type 35 1930",
+  "make": "Bugatti",
+  "model": "Type 35B",
+  "year": 1930,
+  "country": "France",
+  "gallery": "Revs",
+  "station": 9,
+  "gallery_seq": 8,
+  "descr": "Serial No. 4959 Eight‐cylinder in‐line engine, single overhead camshaft, three valves per cylinder (two inlet, one outlet), Roots type supercharger 2261 cc (138 cubic inches), 140 hp at 5000 rpm.",
+  "thumbnail": "/thumbs/bugatti-type-35-1930.webp",
+  "facts": [
+    "HEADLINE — One of the most dominant race cars ever.",
+    "FACTS — Type 35s are credited with over 2,000 race wins. This car was one of four factory entries for Targa Florio in 1930. As pictured in the exhibit photo, it placed 2nd with Louis Chiron (“Lou-WEE SHA-Rhawn”) at the wheel. Chiron would later have a Bugatti supercar named in his honor.",
+    "STORIES — While this car did race in the Pau region of France pre-WWII, it ended up in the UK, where it was discovered stripped and in pieces in a garage. Part of a family dispute over an estate, it had been forgotten until the early 2000s.",
+    "DESIGN & AESTHETICS — The SOHC motor has three valves per cylinder — two intake, one exhaust.",
+    "NON-OBVIOUS INSIGHT — This car represents conservation and preservation personified, where the originality of this car — with “no false patination” — is prized."
+  ],
+  "dash_photos": [
+    "cars/bugatti-type-35-1930/dash/dashboard-controls-page-18.png",
+    "cars/bugatti-type-35-1930/dash/hoods-off-training-6-15-revised-page-17.jpeg",
+    "cars/bugatti-type-35-1930/dash/revs-open-hoods-bullet-points-page-29.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/bugatti-type-35-1930/photos/guy-bouriat-1930-monaco-gp.jpg",
+    "cars/bugatti-type-35-1930/photos/louis-chiron-1930-monaco-gp-18.jpg",
+    "cars/bugatti-type-35-1930/photos/rapiditas-chiron-1930-targa-florio573-1.jpg",
+    "cars/bugatti-type-35-1930/photos/rapiditas-chiron-1930-targa-florio574-1.jpg",
+    "cars/bugatti-type-35-1930/photos/rapiditas-chiron-1930-targa-florio575.jpg",
+    "cars/bugatti-type-35-1930/photos/rapiditas-chiron-1930-targa-florio577-1.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Bugatti Type 35",
+      "category": "History",
+      "path": "cars/bugatti-type-35-1930/articles/history/bugatti-type-35.pdf"
+    },
+    {
+      "title": "Report on Bugatti-SEWELL-01",
+      "category": "History",
+      "path": "cars/bugatti-type-35-1930/articles/history/report-on-bugatti-sewell-01.jpg"
+    },
+    {
+      "title": "Report on Bugatti-SEWELL-02",
+      "category": "History",
+      "path": "cars/bugatti-type-35-1930/articles/history/report-on-bugatti-sewell-02.jpg"
+    },
+    {
+      "title": "Report on Bugatti-SEWELL-03",
+      "category": "History",
+      "path": "cars/bugatti-type-35-1930/articles/history/report-on-bugatti-sewell-03.jpg"
+    },
+    {
+      "title": "Report on Bugatti-SEWELL-04",
+      "category": "History",
+      "path": "cars/bugatti-type-35-1930/articles/history/report-on-bugatti-sewell-04.jpg"
+    },
+    {
+      "title": "Report on Bugatti-SEWELL-05",
+      "category": "History",
+      "path": "cars/bugatti-type-35-1930/articles/history/report-on-bugatti-sewell-05.jpg"
+    },
+    {
+      "title": "1930 Bugatti Type 35 TC Feb2019",
+      "category": "TappetClatter",
+      "path": "cars/bugatti-type-35-1930/articles/tappetclatter/1930-bugatti-type-35-tc-feb2019.pdf"
+    },
+    {
+      "title": "2023 April Bugatti 35 Camber Jensen",
+      "category": "TappetClatter",
+      "path": "cars/bugatti-type-35-1930/articles/tappetclatter/2023-april-bugatti-35-camber-jensen.pdf"
+    },
+    {
+      "title": "2023 May Mythbusters Bugatti 35 Wharton",
+      "category": "TappetClatter",
+      "path": "cars/bugatti-type-35-1930/articles/tappetclatter/2023-may-mythbusters-bugatti-35-wharton.pdf"
+    },
+    {
+      "title": "Bugatti Type 55 TC Jan 2008",
+      "category": "TappetClatter",
+      "path": "cars/bugatti-type-35-1930/articles/tappetclatter/bugatti-type-55-tc-jan-2008.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1930-bugatti-type-35/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103283"
+  }
+}

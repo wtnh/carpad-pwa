@@ -1,0 +1,71 @@
+{
+  "id": "18",
+  "slug": "porsche-911r-1967",
+  "title": "Porsche 911R 1967",
+  "make": "Porsche",
+  "model": "911R",
+  "year": 1967,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 13,
+  "descr": "Serial No. 11899005R Flat-six air-cooled engine, rear mounted, single overhead camshaft, 1991 cc, 210 hp at 8000 rpm.",
+  "thumbnail": "/thumbs/porsche-911r-1967.webp",
+  "facts": [
+    "HEADLINE — They tried a “fast one” with this fast one.",
+    "FACTS — The racing success of the early 911 spurred an attempt to produce a thinly-veiled prototype version and still call it a production 911.  The sanctioning body didn’t buy it. The 23 911Rs already built had to race in non-production classes or as rally cars. And, as a lightweight with 50 more horsepower, the 911R excelled in rally events. This car won the Tour de France and Tour de Corse rallies in 1969 with Gerard Larrousse piloting.",
+    "STORIES — (1) The 911R was green-lighted only because it appealed to the lightness mantra of the new head of design, Ferdinand (“Burli”) Piëch, who was an aeronautical engineer by training. (2) On seeing his former car at Revs for the first time, Larrousse was said to have been upset to see his name misspelled on the door; he was told that the car was merely returned to the state seen in the 1969 photo above the car, featuring the missing “R”.",
+    "DESIGN & AESTHETICS — Up to 300 pounds less weight was achieved: Fiberglass body panels, thinner windshield, plastic windows, plastic door handles, straps to raise windows and fewer dash instruments. The rear fenders were slightly flared to fit wider rear tires, and this became a 911 styling convention.",
+    "NON-OBVIOUS INSIGHT — This car was used in the filming of Steve McQueen’s film Le Mans."
+  ],
+  "dash_photos": [
+    "cars/porsche-911r-1967/dash/1969-tdfas-a-conrath.jpg",
+    "cars/porsche-911r-1967/dash/dashboard-controls-page-94.png",
+    "cars/porsche-911r-1967/dash/hoods-off-training-6-15-revised-page-25.jpeg",
+    "cars/porsche-911r-1967/dash/porsche-911r-1967-engine-900x600.jpg",
+    "cars/porsche-911r-1967/dash/revs-open-hoods-bullet-points-page-5.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/porsche-911r-1967/photos/181.jpg",
+    "cars/porsche-911r-1967/photos/1969-tdc69-4-sejnost.jpg",
+    "cars/porsche-911r-1967/photos/1969-tdf8-fsoir-champinot.jpg",
+    "cars/porsche-911r-1967/photos/1969-tdfas-a-conrath-1.jpg",
+    "cars/porsche-911r-1967/photos/1969-tdfas-a-conrath.jpg",
+    "cars/porsche-911r-1967/photos/1969-tdfs-porscheag.jpg",
+    "cars/porsche-911r-1967/photos/1969-tdfx-a-conrath.jpg",
+    "cars/porsche-911r-1967/photos/911r.jpg",
+    "cars/porsche-911r-1967/photos/911ra.jpg",
+    "cars/porsche-911r-1967/photos/911rc.jpg"
+  ],
+  "articles": [
+    {
+      "title": "PORSCHE 911R",
+      "category": "AdoptaCar",
+      "path": "cars/porsche-911r-1967/articles/adoptacar/porsche-911r.pdf"
+    },
+    {
+      "title": "Porsche 911R by Richard Newton",
+      "category": "AdoptaCar",
+      "path": "cars/porsche-911r-1967/articles/adoptacar/porsche-911r-by-richard-newton.pdf"
+    },
+    {
+      "title": "Porsche 911R 1967",
+      "category": "History",
+      "path": "cars/porsche-911r-1967/articles/history/porsche-911r-1967.pdf"
+    },
+    {
+      "title": "porsche 911R 1967 Race History",
+      "category": "History",
+      "path": "cars/porsche-911r-1967/articles/history/porsche-911r-1967-race-history.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_154",
+      "category": "Training Materials",
+      "path": "cars/porsche-911r-1967/articles/training-materials/training-manual-may-2014-page-154.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1967-porsche-911r/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103224"
+  }
+}

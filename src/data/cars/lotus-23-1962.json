@@ -1,0 +1,50 @@
+{
+  "id": "2",
+  "slug": "lotus-23-1962",
+  "title": "Lotus 23 1962",
+  "make": "Lotus",
+  "model": "23",
+  "year": 1962,
+  "country": "Great Britain",
+  "gallery": "Shop",
+  "station": 11,
+  "gallery_seq": 5,
+  "descr": "Serial No. 23-S-28 Four-cylinder in-line engine, dual overhead camshafts",
+  "thumbnail": "/thumbs/lotus-23-1962.webp",
+  "facts": [
+    "HEADLINE — A parts bin giant killer.",
+    "FACTS — The second-lightest car at Revs (1,100 lbs), this sports racer sprang from parts out of two of Lotus’ Formula Junior single-seaters, and continued Colin Chapman’s mantra of “adding more lightness”. Around 130 were built, driven to much success, especially in the hands of such greats as Jim Clark.",
+    "STORIES — This car was raced extensively in SCCA regional and national racing, and rebuilt after a heavy accident when it was melded with another wrecked 23. After trading hands several times it ended up with Gerry Strickfaden, who restored and upgraded it in 2013 to current vintage racing standards. Strickfaden then donated it to Revs, which fields it in historic events to demonstrate Chapman’s genius.",
+    "DESIGN & AESTHETICS — The Lotus 23 adopted the suspension and disc brakes of its Formula Junior siblings, set on a space frame and fiberglass body. At just over 1000 lb in weight and with great balance, the original 1100 cc pushrod motor provided 100 hp. A 1594 cc DOHC with dual Weber carbs now provides 170 hp.",
+    "NON-OBVIOUS INSIGHT — Some drivers have remarked that the car seems smaller when viewed from the outside than it does from the cockpit, where it’s said to be surprisingly roomy."
+  ],
+  "dash_photos": [
+    "cars/lotus-23-1962/dash/dashboard-controls-page-61.png",
+    "cars/lotus-23-1962/dash/lotus-23-engine-900x600.jpg"
+  ],
+  "gallery_photos": [
+    "cars/lotus-23-1962/photos/23-lotus-23-lp-mosport-1962-jimmy-clark.jpg",
+    "cars/lotus-23-1962/photos/24-lotus-23-lp-mosport-1962-jimmy-clark.jpg",
+    "cars/lotus-23-1962/photos/p4170013.jpg",
+    "cars/lotus-23-1962/photos/p4170014.jpg",
+    "cars/lotus-23-1962/photos/p4170015.jpg",
+    "cars/lotus-23-1962/photos/p4170016.jpg",
+    "cars/lotus-23-1962/photos/p4170017.jpg"
+  ],
+  "articles": [
+    {
+      "title": "LOTUS 23 1962 ",
+      "category": "History",
+      "path": "cars/lotus-23-1962/articles/history/lotus-23-1962.pdf"
+    },
+    {
+      "title": "Lotus 23 - Sports Car Graphic may 1962",
+      "category": "History",
+      "path": "cars/lotus-23-1962/articles/history/lotus-23-sports-car-graphic-may-1962.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1962-lotus-23b-ford/",
+    "visitor_app": ""
+  }
+}

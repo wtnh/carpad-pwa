@@ -1,0 +1,78 @@
+{
+  "id": "43",
+  "slug": "pierce-arrow-48-b-3-1915",
+  "title": "Pierce-Arrow 48 B-3 1915",
+  "make": "Pierce-Arrow",
+  "model": "48 B-3 Runabout",
+  "year": 1915,
+  "country": "United States",
+  "gallery": "Automobility",
+  "station": 3,
+  "gallery_seq": 6,
+  "descr": "Serial No. 13251: Six-cylinder in-line engine, T-head, dual valves, 477 cubic inches, 48 rated hp.",
+  "thumbnail": "/thumbs/pierce-arrow-48-b-3-1915.webp",
+  "facts": [
+    "A status symbol with understated elegance",
+    "Pierce-Arrow was one of America’s “Three Ps” prestige manufacturers (with Packard & Peerless), and was the car of choice for American Presidents from Taft to Hoover.",
+    "Engine’s electric self-starter was invented and patented in 1911 by Charles Kettering, founder of Delco, who’d first replaced hand cranks on cash registers. First American auto use was on the 1912 Cadillac.",
+    "Engine compartment featured a built-in air compressor.",
+    "Extensive use of aluminum body panels.",
+    "Headlamps gracefully set into aluminum fenders was a P-A styling hallmark that ran all the way to the company’s demise in 1938.",
+    "Before producing automobiles at the turn of the 20th Century, George N. Pierce Company of Buffalo manufactured bicycles and birdcages."
+  ],
+  "dash_photos": [
+    "cars/pierce-arrow-48-b-3-1915/dash/20150623-170008129-ios.jpg",
+    "cars/pierce-arrow-48-b-3-1915/dash/20150623-170031626-ios.jpg",
+    "cars/pierce-arrow-48-b-3-1915/dash/dashboard-controls-page-82.png"
+  ],
+  "gallery_photos": [
+    "cars/pierce-arrow-48-b-3-1915/photos/img-0054.jpg",
+    "cars/pierce-arrow-48-b-3-1915/photos/pierce-arrow-1.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Pierce Arrow - Colin Billowes",
+      "category": "AdoptaCar",
+      "path": "cars/pierce-arrow-48-b-3-1915/articles/adoptacar/pierce-arrow-colin-billowes.pdf"
+    },
+    {
+      "title": "1914 PA Model Features",
+      "category": "History",
+      "path": "cars/pierce-arrow-48-b-3-1915/articles/history/1914-pa-model-features.pdf"
+    },
+    {
+      "title": "Presidential Automobile Firsts Elks Mag 72009",
+      "category": "History",
+      "path": "cars/pierce-arrow-48-b-3-1915/articles/history/presidential-automobile-firsts-elks-mag-72009.pdf"
+    },
+    {
+      "title": "Presidential Automobile Firsts Elks Mag 7=2009",
+      "category": "History",
+      "path": "cars/pierce-arrow-48-b-3-1915/articles/history/presidential-automobile-firsts-elks-mag-7-2009.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_41",
+      "category": "History",
+      "path": "cars/pierce-arrow-48-b-3-1915/articles/history/training-manual-may-2014-page-41.jpeg"
+    },
+    {
+      "title": "Pierce-Arrow Part 2 proof - corrected",
+      "category": "TappetClatter",
+      "path": "cars/pierce-arrow-48-b-3-1915/articles/tappetclatter/pierce-arrow-part-2-proof-corrected.pdf"
+    },
+    {
+      "title": "Pierce-Arrow company proof",
+      "category": "TappetClatter",
+      "path": "cars/pierce-arrow-48-b-3-1915/articles/tappetclatter/pierce-arrow-company-proof.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_41",
+      "category": "Training Material",
+      "path": "cars/pierce-arrow-48-b-3-1915/articles/training-material/training-manual-may-2014-page-41.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1915-pierce-arrow-48-b-3/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103233"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "10",
+  "slug": "porsche-rs-61l-spyder-1961",
+  "title": "Porsche RS-61L Spyder 1961",
+  "make": "Porsche",
+  "model": "RS-61L Spyder",
+  "year": 1961,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 6,
+  "descr": "Serial No. 718 048: Flat-eight air-cooled engine, mounted midship, twin overhead camshafts, 1982 cc, 210 hp at 8200 rpm.",
+  "thumbnail": "/thumbs/porsche-rs-61l-spyder-1961.webp",
+  "facts": [
+    "HEADLINE — A test bed for the development of Porsche’s 8-cylinder F1 engine.",
+    "FACTS — The 1961 718 was designated the RS-61. This was 1 of 2 (of 17 total RS-61s) that had a longer wheelbase for the flat 8 engine.",
+    "STORIES — Bob Holbert won the SCCA championship in this car in 1961 and ‘62. He received this car as the replacement for a wrecked regular-length RS chassis, as the factory had nothing else available.",
+    "DESIGN & AESTHETICS — Holbert mounted a spare Fuhrmann 4-cam in this longer chassis to complete the 1961 SCCA season. An original 8-cylinder factory motor has been reinstalled.",
+    "NON-OBVIOUS INSIGHT — This was the very last of the Porsche aluminum-bodied racers."
+  ],
+  "dash_photos": [
+    "cars/porsche-rs-61l-spyder-1961/dash/20150718-140214901-ios.jpg",
+    "cars/porsche-rs-61l-spyder-1961/dash/dashboard-controls-page-102.png",
+    "cars/porsche-rs-61l-spyder-1961/dash/porsche-rs61-l-1961-page-1.jpeg",
+    "cars/porsche-rs-61l-spyder-1961/dash/porsche-rs61-l-engine-and-trans-body-off-10-900x600.jpg"
+  ],
+  "gallery_photos": [
+    "cars/porsche-rs-61l-spyder-1961/photos/1961-targa-florio-bonnier-gruney.jpg",
+    "cars/porsche-rs-61l-spyder-1961/photos/1962-march-sebring-engine-view.jpg",
+    "cars/porsche-rs-61l-spyder-1961/photos/1963-nurburgring-1000km.jpg",
+    "cars/porsche-rs-61l-spyder-1961/photos/1969-birio-polizz-sterling-moss-driving.jpg",
+    "cars/porsche-rs-61l-spyder-1961/photos/20150718-170400553-ios.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Porsche RS 61 L - Factual Template - Tom Stoll  - Dec 6 2025",
+      "category": "AdoptaCar",
+      "path": "cars/porsche-rs-61l-spyder-1961/articles/adoptacar/porsche-rs-61-l-factual-template-tom-stoll-dec-6-2025.pdf"
+    },
+    {
+      "title": "Porsche RS 61 L - narrative - Tom Stoll - Nov 7 2025",
+      "category": "AdoptaCar",
+      "path": "cars/porsche-rs-61l-spyder-1961/articles/adoptacar/porsche-rs-61-l-narrative-tom-stoll-nov-7-2025.pdf"
+    },
+    {
+      "title": "Porsche RS 61L Panorama 1-2016 (1)",
+      "category": "History",
+      "path": "cars/porsche-rs-61l-spyder-1961/articles/history/porsche-rs-61l-panorama-1-2016-1.pdf"
+    },
+    {
+      "title": "Porsche RS 61L Panorama 1-2016",
+      "category": "History",
+      "path": "cars/porsche-rs-61l-spyder-1961/articles/history/porsche-rs-61l-panorama-1-2016.pdf"
+    },
+    {
+      "title": "Porsche RS61L",
+      "category": "TappetClatter",
+      "path": "cars/porsche-rs-61l-spyder-1961/articles/tappetclatter/porsche-rs61l.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_149",
+      "category": "Training Materials",
+      "path": "cars/porsche-rs-61l-spyder-1961/articles/training-materials/training-manual-may-2014-page-149.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1961-porsche-rs-61l/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103254"
+  }
+}

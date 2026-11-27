@@ -1,0 +1,65 @@
+{
+  "id": "45",
+  "slug": "cunningham-v4-1920",
+  "title": "Cunningham V4 1920",
+  "make": "Cunningham",
+  "model": "V3 Boattail Speedster",
+  "year": 1920,
+  "country": "United States",
+  "gallery": "Vitesse",
+  "station": 5,
+  "gallery_seq": 4,
+  "descr": "Serial No. V2911: Eight-cylinder, 90 degree vee engine, L-head 441.7 cubic inches, 95 hp at 2400 rpm. HP to WT Ratio: 40.78",
+  "thumbnail": "/thumbs/cunningham-v4-1920.webp",
+  "facts": [
+    "HEADLINE — A powerful and beautiful American speedster from a builder of limos and hearses.",
+    "FACTS — Cunningham (no relation to Briggs) was rare among elite constructors, in fabricating bodies in addition to chassis, falling back on their tradition of building fine horse carriages in the 19th century.",
+    "STORIES — As a way of one-upping speed records that Packard made with an aircraft-powered car, Cunningham hired the same driver, Ralph DePalma, to drive a stripped-down stock Speedster chassis on a 98-mph 10-mile sprint on a Long Island board track. Less than a dozen Speedster chassis cars were built to honor the speed records that were set. This car may have been used to set those records (though documentation is inconclusive).",
+    "DESIGN/AESTHETICS — Seven of these “DePalma Speedsters” were roadsters, with an early boat-tail design and the largest production V8.",
+    "INSIGHT — The stripped-down Cunningham (maybe this one) that broke the Packard records copied the look of that Packard. And that Packard also inspired Briggs Cunningham’s rebodying of his Packard Speedster prototype."
+  ],
+  "dash_photos": [
+    "cars/cunningham-v4-1920/dash/20160618-140222910-ios.jpg",
+    "cars/cunningham-v4-1920/dash/cunningham-v4-hoods-up.jpg",
+    "cars/cunningham-v4-1920/dash/dashboard-controls-page-37.png",
+    "cars/cunningham-v4-1920/dash/dashboard-controls-page-38.png",
+    "cars/cunningham-v4-1920/dash/img-0740.jpg",
+    "cars/cunningham-v4-1920/dash/revs-open-hoods-bullet-points-page-16.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/cunningham-v4-1920/photos/cameron-peck-dpl-1920-cunningham-record-car-008.jpg",
+    "cars/cunningham-v4-1920/photos/cameron-peck-dpl-1920-cunningham-record-car-010.jpg",
+    "cars/cunningham-v4-1920/photos/cunningham-v-4-sheeps-head-bay.jpg",
+    "cars/cunningham-v4-1920/photos/cunningham-speedster-2.jpg",
+    "cars/cunningham-v4-1920/photos/cunningham-speedster-2.jpg",
+    "cars/cunningham-v4-1920/photos/record-certificate-de-palma-dec-30-1919-003.jpg",
+    "cars/cunningham-v4-1920/photos/sheepshead-bay-stadium.jpg",
+    "cars/cunningham-v4-1920/photos/untitled.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Cunningham V4 (Paul Kierstein)",
+      "category": "History",
+      "path": "cars/cunningham-v4-1920/articles/history/cunningham-v4-paul-kierstein.pdf"
+    },
+    {
+      "title": "Cunningham V4 -History write up",
+      "category": "History",
+      "path": "cars/cunningham-v4-1920/articles/history/cunningham-v4-history-write-up.pdf"
+    },
+    {
+      "title": "CUNNINGHAM V4 1920",
+      "category": "TappetClatter",
+      "path": "cars/cunningham-v4-1920/articles/tappetclatter/cunningham-v4-1920.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_55",
+      "category": "Training Material",
+      "path": "cars/cunningham-v4-1920/articles/training-material/training-manual-may-2014-page-55.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1920-cunningham-v3/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103310"
+  }
+}

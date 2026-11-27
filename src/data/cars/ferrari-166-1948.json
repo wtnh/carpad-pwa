@@ -1,0 +1,88 @@
+{
+  "id": "66",
+  "slug": "ferrari-166-1948",
+  "title": "Ferrari 166 1948",
+  "make": "Ferrari",
+  "model": "166 Spider Corsa",
+  "year": 1948,
+  "country": "Italy",
+  "gallery": "Vitesse",
+  "station": 7,
+  "gallery_seq": 29,
+  "descr": "Serial No. 016-I: Twelve-cylinder, 60 degree vee engine, single overhead camshaft, 1992 cc, 130 hp at 7000 rpm (140 hp with higher compression and alcohol fuel).",
+  "thumbnail": "/thumbs/ferrari-166-1948.webp",
+  "facts": [
+    "HEADLINE — The first racing Ferrari in America.",
+    "FACTS — Gioacchino Colombo designed this V12, inspired by 12-cyl. Packards and Cadillacs. A high-reving, lightweight silicon-aluminum short block with narrow bores to allow for capacity growth in future Ferrari engines through the years.",
+    "STORIES — This was the 8th of 9 built, driven as semi-works car by Luigi Chinetti in 1948. (Chinetti had won ‘48 Le Mans in a 166 MM.) BSC bought this from Chinetti when delivery of a Jaguar XK120 was delayed.",
+    "DESIGN/AESTHETICS — Had an “Inter” designation for its ability to run in F2 (without fenders and lights) or sports category (with).",
+    "INSIGHT — BSC finished second (to C. Miles Collier) in this car at 1949 Watkins Glen Grand Prix. Sam Collier was running first in the 1950 race when he crashed this and was killed."
+  ],
+  "dash_photos": [
+    "cars/ferrari-166-1948/dash/20150512-134029781-ios.jpg",
+    "cars/ferrari-166-1948/dash/20150512-134047814-ios.jpg",
+    "cars/ferrari-166-1948/dash/dashboard-controls-page-45.png",
+    "cars/ferrari-166-1948/dash/ferrari-166-engine-page-1.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/ferrari-166-1948/photos/166-cun-53-bridgeh.jpg",
+    "cars/ferrari-166-1948/photos/20150512-134145050-ios.jpg",
+    "cars/ferrari-166-1948/photos/briggs-cunningham-ferrari-166.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Ferrari 166 Corsa Spyder 1948",
+      "category": "History",
+      "path": "cars/ferrari-166-1948/articles/history/ferrari-166-corsa-spyder-1948.pdf"
+    },
+    {
+      "title": "Ferrari 166 Spyder Corsa Seielastad Write up Cavallino 9-2015",
+      "category": "History",
+      "path": "cars/ferrari-166-1948/articles/history/ferrari-166-spyder-corsa-seielastad-write-up-cavallino-9-2015.pdf"
+    },
+    {
+      "title": "Ferrari 166",
+      "category": "History",
+      "path": "cars/ferrari-166-1948/articles/history/ferrari-166.pdf"
+    },
+    {
+      "title": "Lake Mirror - Rick Shafer - proof",
+      "category": "History",
+      "path": "cars/ferrari-166-1948/articles/history/lake-mirror-rick-shafer-proof.pdf"
+    },
+    {
+      "title": "Revs Cunningham Glen and Me",
+      "category": "History",
+      "path": "cars/ferrari-166-1948/articles/history/revs-cunningham-glen-and-me.pdf"
+    },
+    {
+      "title": "Road &Track 6-1950 Heart Trophy with 166",
+      "category": "History",
+      "path": "cars/ferrari-166-1948/articles/history/road-track-6-1950-heart-trophy-with-166.pdf"
+    },
+    {
+      "title": "FERRARI 166 TC Oct 09",
+      "category": "TappetClatter",
+      "path": "cars/ferrari-166-1948/articles/tappetclatter/ferrari-166-tc-oct-09.pdf"
+    },
+    {
+      "title": "T A P P E T  Oct 2009.pdf_extract",
+      "category": "TappetClatter",
+      "path": "cars/ferrari-166-1948/articles/tappetclatter/t-a-p-p-e-t-oct-2009-pdf-extract.pdf"
+    },
+    {
+      "title": "TAPPET Jan2017.pdf_extract_1",
+      "category": "TappetClatter",
+      "path": "cars/ferrari-166-1948/articles/tappetclatter/tappet-jan2017-pdf-extract-1.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_83",
+      "category": "Training Material",
+      "path": "cars/ferrari-166-1948/articles/training-material/training-manual-may-2014-page-83.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1948-ferrari-166/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103334"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "1",
+  "slug": "porsche-907-1968",
+  "title": "Porsche 907 1968",
+  "make": "Porsche",
+  "model": "907",
+  "year": 1968,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 16,
+  "descr": "Serial No. 907-024 Flat-eight air-cooled engine, mounted midship, twin overhead camshafts, fuel injected, 2196cc, 278hp at 8700 rpm",
+  "thumbnail": "/thumbs/porsche-907-1968.webp",
+  "facts": [
+    "HEADLINE — A significant evolutionary step.",
+    "FACTS — (1) The 907 featured better aerodynamics and balance over the 910/6, and an 8-cyl. Type 771 engine. (2) This car won the 12 Hours of Sebring in 1968 by more than ten laps over its sister car.",
+    "STORIES — This car was the last addition to the Porsche gallery, filling a hole in the progression of late-60s racers. It had been raced by a rich young Bolivian in 1969-70 before being tucked away for four decades. Restoration included 1,000 hours of body work to remove 400 pounds of added fiberglass.",
+    "DESIGN & AESTHETICS — Major changes from the 910/6: Better aerodynamics (coefficient of drag of 0.27); driver position moved to right side for better balance and visibility on clockwise road courses; and obsessive weight reduction (e.g. reduced number of coils in springs from 910/6).",
+    "NON-OBVIOUS INSIGHT — (1) This was the first Porsche to exceed 300 kph (186 mph). (2) The car features a “cooling box” in the nose where ice was put for cold-air hosing to the driver, but the ice was a weight penalty so it was never used in a race."
+  ],
+  "dash_photos": [
+    "cars/porsche-907-1968/dash/dashboard-controls-porsche907.jpeg",
+    "cars/porsche-907-1968/dash/dashboard-controls-porsche907a.jpeg",
+    "cars/porsche-907-1968/dash/porsche-907-engine-bay-900x600.jpg",
+    "cars/porsche-907-1968/dash/engines-pages-page-4.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/porsche-907-1968/photos/546b30ba35464-1968-daytona-victory-1-lg.jpg",
+    "cars/porsche-907-1968/photos/68-porsche-907-dv-09-ai-01-800.jpg",
+    "cars/porsche-907-1968/photos/porsche-907-cockpit-900x600.jpg",
+    "cars/porsche-907-1968/photos/porsche-907l.jpg",
+    "cars/porsche-907-1968/photos/bd6ef0c2ada1786faab2398d3df8966e-corporate-awards-jo-omeara.jpg",
+    "cars/porsche-907-1968/photos/open-uri20121022-20993-16eib1z.jpg",
+    "cars/porsche-907-1968/photos/sebring1968winner-copyright-sebringraceway.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Porsche 907 1968 (1)",
+      "category": "History",
+      "path": "cars/porsche-907-1968/articles/history/porsche-907-1968-1.pdf"
+    },
+    {
+      "title": "Porsche 907 Daytona 68- Ludvigsen  Excellence 2-2018",
+      "category": "History",
+      "path": "cars/porsche-907-1968/articles/history/porsche-907-daytona-68-ludvigsen-excellence-2-2018.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1968-porsche-907/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103262"
+  }
+}

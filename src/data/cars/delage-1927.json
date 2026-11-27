@@ -1,0 +1,57 @@
+{
+  "id": "48",
+  "slug": "delage-1927",
+  "title": "Delage 1927",
+  "make": "Delage",
+  "model": "Type 15 S 8 Grand Prix",
+  "year": 1927,
+  "country": "France",
+  "gallery": "Revs",
+  "station": 9,
+  "gallery_seq": 7,
+  "descr": "Serial No. 21642: Eight-cylinder in-line engine, twin overhead camshafts, two valves per cylinder. Roots-type supercharger, 1486 cc, 170 bhp at 8000 rpm.",
+  "thumbnail": "/thumbs/delage-1927.webp",
+  "facts": [
+    "HEADLINE — Correcting design mistakes made this car unbeatable.",
+    "FACTS — Robert Benoist (“Row-bear Ben-ooh-WAH”) won 5 of 7 races in 1927 and Delage placed 1,2,3 in both French and British GPs that year. Two years later, this car competed in the first Monaco Grand Prix. The first of five cars made, this is the only survivor that still runs.",
+    "STORIES — After the 1926 version of the car practically baked the drivers, the exhaust was moved to the other side and away from the driver and the supercharger relocated to the front of engine.",
+    "DESIGN & AESTHETICS — An offset engine and drive shaft allowed a low, sleek design, and the car enjoyed excellent braking due to use of Hispano-Suiza licensed mechanical servo brake design. Motor features all roller bearings for low friction, and 20 timing gears. Despite the car’s exotic design, a hand-pressurized fuel pump was still used.",
+    "NON-OBVIOUS INSIGHT — (1) The front brakes use a jointed shaft actuated by a cable looping around a pulley. This reduces force on the front axle, and allows more modulation. (2) “Wings” behind front wheels are to deflect road debris without the drag of fenders."
+  ],
+  "dash_photos": [
+    "cars/delage-1927/dash/20160618-140709003-ios.jpg",
+    "cars/delage-1927/dash/dashboard-controls-page-39.png",
+    "cars/delage-1927/dash/delage-1927-engine-page-1.jpeg",
+    "cars/delage-1927/dash/hoods-off-training-6-15-revised-page-16.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/delage-1927/photos/1929-1-chiron-cabart-p42.jpg",
+    "cars/delage-1927/photos/1929-2-chiron-1929indychiron.jpg",
+    "cars/delage-1927/photos/1929-b-chiron-cabart032.jpg",
+    "cars/delage-1927/photos/chiron-at-indy-no-front-brakes-page-1.jpeg",
+    "cars/delage-1927/photos/delage-engine-drawing-by-max-millar.jpg",
+    "cars/delage-1927/photos/raoul-de-rovin-monaco-1929.jpg",
+    "cars/delage-1927/photos/spanish-gp-7-31-1927-possible.jpg"
+  ],
+  "articles": [
+    {
+      "title": "DELAGE - Paul Kierstein",
+      "category": "AdoptaCar",
+      "path": "cars/delage-1927/articles/adoptacar/delage-paul-kierstein.pdf"
+    },
+    {
+      "title": "Delage  - 1927 Racing History",
+      "category": "History",
+      "path": "cars/delage-1927/articles/history/delage-1927-racing-history.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_123",
+      "category": "Training Material",
+      "path": "cars/delage-1927/articles/training-material/training-manual-may-2014-page-123.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1927-delage/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103282"
+  }
+}

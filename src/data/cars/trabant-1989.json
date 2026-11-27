@@ -1,0 +1,67 @@
+{
+  "id": "106",
+  "slug": "trabant-1989",
+  "title": "Trabant 1989",
+  "make": "Trabant",
+  "model": "P601L",
+  "year": 1989,
+  "country": "East Germany",
+  "gallery": "Automobility",
+  "station": 11,
+  "gallery_seq": 11,
+  "descr": "Serial No. 4260867: Twin-cylinder, two-stroke, 594 cc, 26 bhp, HP to WT Ratio: 52.00",
+  "thumbnail": "/thumbs/trabant-1989.webp",
+  "facts": [
+    "“Iron Curtain Beetle” - East Germany’s answer to the People’s Car.",
+    "The only car available in a country where there was no competition.",
+    "Two cylinder, 2 cycle engine - fuel of oil & gas belched toxic fumes.",
+    "Body built of “Duraplast”, a kind of plastic-coated fiberboard.",
+    "Gravity feed fuel supply, tank over engine!",
+    "Despite car’s shortcomings, over 3.1 million produced over 26 years.",
+    "The third-youngest car in the Collection — yet it looks like it came from the 50s."
+  ],
+  "dash_photos": [
+    "cars/trabant-1989/dash/20141119-020009201-ios.jpg",
+    "cars/trabant-1989/dash/20141119-020144905-ios.jpg",
+    "cars/trabant-1989/dash/dashboard-controls-page-111.png",
+    "cars/trabant-1989/dash/hoods-off-training-6-15-revised-page-33.jpeg",
+    "cars/trabant-1989/dash/revs-open-hoods-bullet-points-page-15a.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/trabant-1989/photos/1962-trabant-p50.jpg",
+    "cars/trabant-1989/photos/trabant.jpg",
+    "cars/trabant-1989/photos/trabi2.jpg",
+    "cars/trabant-1989/photos/trabi1.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Trabant 1989 AAC by Lee McCaskey",
+      "category": "AdoptaCar",
+      "path": "cars/trabant-1989/articles/adoptacar/trabant-1989-aac-by-lee-mccaskey.pdf"
+    },
+    {
+      "title": "Trabant  1989 - Website Article by John Lamm",
+      "category": "History",
+      "path": "cars/trabant-1989/articles/history/trabant-1989-website-article-by-john-lamm.pdf"
+    },
+    {
+      "title": "Trabant - Brian Lanoway ",
+      "category": "History",
+      "path": "cars/trabant-1989/articles/history/trabant-brian-lanoway.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_44",
+      "category": "History",
+      "path": "cars/trabant-1989/articles/history/training-manual-may-2014-page-44.jpeg"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_44",
+      "category": "Training Materials",
+      "path": "cars/trabant-1989/articles/training-materials/training-manual-may-2014-page-44.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1989-trabant/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103238"
+  }
+}

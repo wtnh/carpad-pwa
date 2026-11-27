@@ -1,0 +1,68 @@
+{
+  "id": "70",
+  "slug": "cunningham-c-1prototype-1951",
+  "title": "Cunningham C-1Prototype 1951",
+  "make": "Cunningham",
+  "model": "C-1 Prototype",
+  "year": 1951,
+  "country": "United States",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 33,
+  "descr": "Serial No. 5101: Cadillac eight-cylinder, 90 degree vee engine, overhead valves, 331 cubic inches, 220 hp.",
+  "thumbnail": "/thumbs/cunningham-c-1prototype-1951.webp",
+  "facts": [
+    "HEADLINE — The start of Briggs Cunningham’s effort to build his own race cars.",
+    "FACTS — Something of a “hot rod” with an assortment of suspension and other parts pulled from various cars - a modified 331 cu-in. Cadillac V8, and an aluminum body on a massive tube steel frame, Ford-based coil spring front suspension, Oldsmobile rear springs, de Dion rear axle, Cadillac brakes, Borrani wire wheels, windshield from an unknown donor.",
+    "STORIES — This prototype led to the construction of a trio of Chrysler Hemi-powered C-2s, which failed in 1951 Le Mans. This travelled to Le Mans in ‘51 as a backup/support car.",
+    "DESIGN/AESTHETICS — Designed by Bob Blake, it’s body is reminiscent of the Ferrari Barchetta and AC Bristol, and hints at two-seat V8 powered American sports cars to come, such as the early Corvette and Cobra.",
+    "INSIGHT — Built at the former Frick-Tappet machine shop in West Palm Beach, which became BSC’s base of operations."
+  ],
+  "dash_photos": [
+    "cars/cunningham-c-1prototype-1951/dash/dashboard-controls-page-30.png",
+    "cars/cunningham-c-1prototype-1951/dash/hoods-off-training-6-15-revised-page-9.jpeg",
+    "cars/cunningham-c-1prototype-1951/dash/revs-open-hoods-bullet-points-page-20.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/cunningham-c-1prototype-1951/photos/c2r-1951.jpg",
+    "cars/cunningham-c-1prototype-1951/photos/pic-oct-1951-3.jpg",
+    "cars/cunningham-c-1prototype-1951/photos/pic-oct-1951-5.jpg",
+    "cars/cunningham-c-1prototype-1951/photos/cunninghamc1.jpg"
+  ],
+  "articles": [
+    {
+      "title": "CUNNINGHAM C-1 1950",
+      "category": "AdoptaCar",
+      "path": "cars/cunningham-c-1prototype-1951/articles/adoptacar/cunningham-c-1-1950.pdf"
+    },
+    {
+      "title": "Cunningham C-2 Motor Trend 1-1952 Reprint",
+      "category": "History",
+      "path": "cars/cunningham-c-1prototype-1951/articles/history/cunningham-c-2-motor-trend-1-1952-reprint.pdf"
+    },
+    {
+      "title": "Finished cars 5-31-1952",
+      "category": "History",
+      "path": "cars/cunningham-c-1prototype-1951/articles/history/finished-cars-5-31-1952.pdf"
+    },
+    {
+      "title": "1951 Cadillac Engine Rebuild TC Apr2016",
+      "category": "TappetClatter",
+      "path": "cars/cunningham-c-1prototype-1951/articles/tappetclatter/1951-cadillac-engine-rebuild-tc-apr2016.pdf"
+    },
+    {
+      "title": "Cunningham C-1",
+      "category": "TappetClatter",
+      "path": "cars/cunningham-c-1prototype-1951/articles/tappetclatter/cunningham-c-1.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_87",
+      "category": "Training Material",
+      "path": "cars/cunningham-c-1prototype-1951/articles/training-material/training-manual-may-2014-page-87.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1951-cunningham-c-1/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103338"
+  }
+}

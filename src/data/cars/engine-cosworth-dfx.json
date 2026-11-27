@@ -1,0 +1,47 @@
+{
+  "id": "142",
+  "slug": "engine-cosworth-dfx",
+  "title": "Engine Cosworth DFX",
+  "make": "Cosworth",
+  "model": "DFX Engine",
+  "year": 1980,
+  "country": "UK",
+  "gallery": "Revs",
+  "station": 10,
+  "gallery_seq": 21,
+  "descr": "V-8 Cyl, Twin Overhead Cam, 161 cu.in.",
+  "thumbnail": "/thumbs/engine-cosworth-dfx.webp",
+  "facts": [
+    "Based on Formula 1 Ford-Cosworth (DFV) 3 liter V8 engine originally developed for Lotus by British firm Cosworth.",
+    "With multiple teams able to access “Cosworth”-labeled motor, F1’s normally aspirated version won 155 races 1968-81.",
+    "Introduced to U.S. in 1975, the turbo Cosworth DFX powered Indy winners for 10 years straight, 1978-87.",
+    "'Yellow Submarine' Chaparral won Indy in 1980 with this very motor.",
+    "Produced close to 900 hp at over 9,000 rpm."
+  ],
+  "dash_photos": [
+    "cars/engine-cosworth-dfx/dash/engines-pages-page-23.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/engine-cosworth-dfx/photos/1983-indianapolis-indycar-tom-sneva-car-indianapolis-motor-speedway-photography-660x425.jpg",
+    "cars/engine-cosworth-dfx/photos/1987-win-al-unser-running-1986-march-cosworth-penske-backup-car.jpg",
+    "cars/engine-cosworth-dfx/photos/bobby-unser-1981.jpg",
+    "cars/engine-cosworth-dfx/photos/gordonjohncockindywinner82.jpg",
+    "cars/engine-cosworth-dfx/photos/indy-1986-rahal.jpg",
+    "cars/engine-cosworth-dfx/photos/johnny-rutherford-1980-indy-500-and-cart-champ.jpg",
+    "cars/engine-cosworth-dfx/photos/rick-meas-1979.jpg",
+    "cars/engine-cosworth-dfx/photos/d-in-indy-1985-105962.jpg",
+    "cars/engine-cosworth-dfx/photos/imsc49991978-unser.jpg",
+    "cars/engine-cosworth-dfx/photos/mears-1984.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Cosworth DFX Proof",
+      "category": "History",
+      "path": "cars/engine-cosworth-dfx/articles/history/cosworth-dfx-proof.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

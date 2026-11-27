@@ -1,0 +1,50 @@
+{
+  "id": "79",
+  "slug": "jaguar-d-type-1955",
+  "title": "Jaguar D-Type 1955",
+  "make": "Jaguar",
+  "model": "D-Type",
+  "year": 1955,
+  "country": "Great Britain",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 39,
+  "descr": "Serial No. XKD507: Six-cylinder in-line engine, double overhead camshafts, two valves per cylinder, three dual-throat Weber carburetors, 3442 cc (210 cubic inches), 270 hp at 6000 rpm.",
+  "thumbnail": "/thumbs/jaguar-d-type-1955.webp",
+  "facts": [
+    "HEADLINE — The car to beat at Le Mans in 1955.",
+    "FACTS — Briggs hedged his bets at Le Mans in ’55 by running this customer car along with the C-6R he co-drove.",
+    "STORIES — (1) A factory D-Type won the tragedy-marred ‘55 Le Mans, when 84 were killed in an early-race Mercedes crash.  Cunningham team driver Phil Walters in this D-Type retired from the race — and racing — after having followed the crash. (2) Cunningham focused on racing in America the next three years, as well as becoming the NE US Jaguar distributor.  This D-Type became the ’56 and ’57 SCCA class champ.",
+    "DESIGN/AESTHETICS — The D-Type was built specifically with Le Mans in mind, with extensive use of aeronautical engineering such as an aluminum monocoque chassis and streamlining. Legendary XK6 motor was smooth running and dependable, and was used by Jaguar in various configurations in racing and road cars from 1948 to ‘92. Use of disc brakes further enhanced the package for Le Mans in 1955.",
+    "INSIGHT — This is one of a few cars in the Miles Collier Collections not exercised, as this is last original condition D-Type (of 75 built). In 2018, Jaguar announced a run of 25 continuation cars."
+  ],
+  "dash_photos": [
+    "cars/jaguar-d-type-1955/dash/dashboard-controls-page-56.png",
+    "cars/jaguar-d-type-1955/dash/jaguar-d-type-engine-left-side-220x220-1.jpg",
+    "cars/jaguar-d-type-1955/dash/jaguar-d-type-engine-right-side-900x600-1.jpg"
+  ],
+  "gallery_photos": [
+    "cars/jaguar-d-type-1955/photos/1954-d-jaguar-at-factory.jpg",
+    "cars/jaguar-d-type-1955/photos/1955-lemans-jaguar-dtype-2.jpg",
+    "cars/jaguar-d-type-1955/photos/cunningham-momo-time-unk.jpg",
+    "cars/jaguar-d-type-1955/photos/jaguar-d-type633.jpg",
+    "cars/jaguar-d-type-1955/photos/jaguar-d-type.jpg",
+    "cars/jaguar-d-type-1955/photos/img301.jpg"
+  ],
+  "articles": [
+    {
+      "title": "jaguar D-type 1955 Race History",
+      "category": "History",
+      "path": "cars/jaguar-d-type-1955/articles/history/jaguar-d-type-1955-race-history.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_93",
+      "category": "Training Materials",
+      "path": "cars/jaguar-d-type-1955/articles/training-materials/training-manual-may-2014-page-93.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1955-jaguar-d-type/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103344"
+  }
+}

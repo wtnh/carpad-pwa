@@ -1,0 +1,51 @@
+{
+  "id": "37",
+  "slug": "delaunay-belleville-1908",
+  "title": "Delaunay-Belleville 1908",
+  "make": "Delaunay-Belleville",
+  "model": "Roi des Belges Tourer",
+  "year": 1908,
+  "country": "France",
+  "gallery": "Automobility",
+  "station": 3,
+  "gallery_seq": 3,
+  "descr": "Serial No. 1406V: Six-cylinder in-line engine, L-head, 5900cc, 28 hp, HP to WT Ratio: 136.75",
+  "thumbnail": "/thumbs/delaunay-belleville-1908.webp",
+  "facts": [
+    "Example of early “prestige” motorcar, favored by Heads of State (e.g. Czar Nicholas, King Alphonso XIII).",
+    "Built by French marine boiler company, with body by Mulliners Ltd. UK",
+    "Adopted the fully pressurized oil system that Bellville patented in 1897.",
+    "Could approach 60 mph and maintain it indefinitely.",
+    "Some cars documented to have gone 200,000 miles between motor overhauls."
+  ],
+  "dash_photos": [
+    "cars/delaunay-belleville-1908/dash/7-24-2012-022.jpg",
+    "cars/delaunay-belleville-1908/dash/dashboard-controls-page-41.png",
+    "cars/delaunay-belleville-1908/dash/hoods-off-training-6-15-revised-page-29.jpeg",
+    "cars/delaunay-belleville-1908/dash/revs-open-hoods-bullet-points-page-11.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/delaunay-belleville-1908/photos/20150602-133956068-ios.jpg",
+    "cars/delaunay-belleville-1908/photos/delaunay-belleville-russian-royal.jpg",
+    "cars/delaunay-belleville-1908/photos/delaunay-belleville.jpg",
+    "cars/delaunay-belleville-1908/photos/paris-auto-show-1904.jpg",
+    "cars/delaunay-belleville-1908/photos/paris-to-peking-1906.jpg",
+    "cars/delaunay-belleville-1908/photos/street-scene-1910-r.jpg"
+  ],
+  "articles": [
+    {
+      "title": "DBW  1908 Delaunay final",
+      "category": "History",
+      "path": "cars/delaunay-belleville-1908/articles/history/dbw-1908-delaunay-final.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_36",
+      "category": "Training Material",
+      "path": "cars/delaunay-belleville-1908/articles/training-material/training-manual-may-2014-page-36.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1908-delaunay-belleville/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103230"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "58",
+  "slug": "alfa-romeo-tipo-8c-2300-corto-touring-1934",
+  "title": "Alfa Romeo Tipo 8C 2300 Corto Touring 1934",
+  "make": "Alfa Romeo",
+  "model": "Tipo 8C 2300 Corto Touring Spider",
+  "year": 1934,
+  "country": "Italy",
+  "gallery": "Vitesse",
+  "station": 7,
+  "gallery_seq": 22,
+  "descr": "Serial No. 2311241: Eight-cylinder in-line engine, double overhead camshafts, two valves per cylinder, Roots-type supercharger, 2336 cc, 142 hp at 5000 rpm.",
+  "thumbnail": "/thumbs/alfa-romeo-tipo-8c-2300-corto-touring-1934.webp",
+  "facts": [
+    "HEADLINE — THE car to beat in the early 1930s.",
+    "FACTS — 8C 2300s won four straight Le Mans (1931-34) and also dominated the Mille Miglia and Targa Florio.",
+    "STORIES — (1) Luigi Chinnetti in an 8C 2300 won the 1934 Le Mans after a fuel tank leak was plugged throughout the race with chewing gum. (2) This car spent its early days in Florida. It was ordered by Henry Flagler’s son Harry, then owned by a Miami disc jockey, then early SCCA racer Bob Gegen, then Briggs. At one point it said to have been used as a gun carriage to hunt alligators in the Everglades!",
+    "DESIGN/AESTHETICS — (1) Designed by the brilliant Vittorio Jano, the 8C was Alfa Romeo’s go-to engine for Grand Prix, endurance and sports car racing. This body was by the Touring studio, on a  shorter “Corto” wheelbase chassis. (2) The pedal arrangement was different from typical cars — Left=clutch, Center=accelerator, Right=brake.",
+    "INSIGHT — (1) Two spare tires carried are due to differing front and rear sizes. (2) Two The motor’s dual four-cylinder blocks had a common crankcase and integral heads — so no head gasket to fail (but laborious valve work!)."
+  ],
+  "dash_photos": [
+    "cars/alfa-romeo-tipo-8c-2300-corto-touring-1934/dash/20150623-140110166-ios.jpg",
+    "cars/alfa-romeo-tipo-8c-2300-corto-touring-1934/dash/20160618-135119911-ios.jpg",
+    "cars/alfa-romeo-tipo-8c-2300-corto-touring-1934/dash/alfa-page-1.jpeg",
+    "cars/alfa-romeo-tipo-8c-2300-corto-touring-1934/dash/dashboard-controls-page-2.jpg",
+    "cars/alfa-romeo-tipo-8c-2300-corto-touring-1934/dash/dashboard-controls-page-3.jpg"
+  ],
+  "gallery_photos": [
+    "cars/alfa-romeo-tipo-8c-2300-corto-touring-1934/photos/a-2-f11-p04.jpg",
+    "cars/alfa-romeo-tipo-8c-2300-corto-touring-1934/photos/a-2-f13-p06.jpg",
+    "cars/alfa-romeo-tipo-8c-2300-corto-touring-1934/photos/a-3-f01-p04.jpg"
+  ],
+  "articles": [
+    {
+      "title": "1934 Alfa Romeo 8C 2300  John Lamm + Binder Info",
+      "category": "History",
+      "path": "cars/alfa-romeo-tipo-8c-2300-corto-touring-1934/articles/history/1934-alfa-romeo-8c-2300-john-lamm-binder-info.pdf"
+    },
+    {
+      "title": "2024 April Trivia 1934 Alfa Ryan",
+      "category": "TappetClatter",
+      "path": "cars/alfa-romeo-tipo-8c-2300-corto-touring-1934/articles/tappetclatter/2024-april-trivia-1934-alfa-ryan.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_79",
+      "category": "Training Material",
+      "path": "cars/alfa-romeo-tipo-8c-2300-corto-touring-1934/articles/training-material/training-manual-may-2014-page-79.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1934-alfa-romeo-tipo-8c/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103328"
+  }
+}

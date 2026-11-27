@@ -1,0 +1,82 @@
+{
+  "id": "80",
+  "slug": "lancia-d50-1955",
+  "title": "Lancia D50 1955",
+  "make": "Lancia",
+  "model": "D50 (Recreation)",
+  "year": 1955,
+  "country": "Italy",
+  "gallery": "Revs",
+  "station": 10,
+  "gallery_seq": 11,
+  "descr": "Serial No. Original Transaxle No. D50-0013 Original Engine No. D50A/3: Eight –cylinder, 90⁰ vee engine, double overhead camshafts 2479 cc, 250 hp at 8200 rpm.",
+  "thumbnail": "/thumbs/lancia-d50-1955.webp",
+  "facts": [
+    "HEADLINE — The most advanced Grand Prix racer of its day, but it broke the bank.",
+    "FACTS — In the 1954-55 Formula One seasons when Mercedes-Benz was all-dominant, they considered this car to be their only credible competition.",
+    "STORIES — Gianni Lancia wanted to follow his father’s footsteps of innovation and quality, with this signature Formula One racer. He “looted” Ferrari by pulling in Vittorio Jano, who had designed Alfa Romeo racers to greatness in the ‘20s and ‘30s. Jano succeeded in building a spectacular car, but teething issues and development costs bankrupted Lancia and led to the cars being transferred … to Ferrari, where they were raced to the World Championship with Juan Fangio in 1956.",
+    "DESIGN & AESTHETICS — The highly innovative design included using the engine block as a stressed part of the frame (15 years before the Lotus 49), pannier fuel tanks, a rear transaxle and De-Dion rear suspension, and offset driveshaft for lowered stance.",
+    "NON-OBVIOUS INSIGHT — In ’57 Enzo ordered the Lancias dismantled, as was Ferrari custom for outmoded models. Parts later were secured by the son of a Lancia exec. to begin building highly accurate recreations/continuations such as this."
+  ],
+  "dash_photos": [
+    "cars/lancia-d50-1955/dash/dashboard-controls-page-59.png",
+    "cars/lancia-d50-1955/dash/lancia-d50-engine1-900x600-1.jpg",
+    "cars/lancia-d50-1955/dash/revs-open-hoods-bullet-points-page-34.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/lancia-d50-1955/photos/160.jpg",
+    "cars/lancia-d50-1955/photos/166.jpg",
+    "cars/lancia-d50-1955/photos/2006-001phil-1955-b1-33-1-0029-full.jpg",
+    "cars/lancia-d50-1955/photos/2006-001phil-1955-b1-33-1-0034-full.jpg",
+    "cars/lancia-d50-1955/photos/2006-001phil-1955-b1-33-2-0005-full-1.jpg",
+    "cars/lancia-d50-1955/photos/2006-001phil-1955-b1-33-2-0012-full.jpg",
+    "cars/lancia-d50-1955/photos/20160621-164314523-ios.jpg",
+    "cars/lancia-d50-1955/photos/gpl-1954-spanish-gp-ascari-lancia-d50.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Lancia D50 1955 - narrative - Mike Lawther - Feb 10 2021",
+      "category": "AdoptaCar",
+      "path": "cars/lancia-d50-1955/articles/adoptacar/lancia-d50-1955-narrative-mike-lawther-feb-10-2021.pdf"
+    },
+    {
+      "title": "Lancia D50 1955 - template - Mike Lawther - Feb 10 2021",
+      "category": "AdoptaCar",
+      "path": "cars/lancia-d50-1955/articles/adoptacar/lancia-d50-1955-template-mike-lawther-feb-10-2021.pdf"
+    },
+    {
+      "title": "Lancia D50  GP Car - Auto Italia Article",
+      "category": "History",
+      "path": "cars/lancia-d50-1955/articles/history/lancia-d50-gp-car-auto-italia-article.pdf"
+    },
+    {
+      "title": "Lancia D50 TC 3-2021 Lawther",
+      "category": "History",
+      "path": "cars/lancia-d50-1955/articles/history/lancia-d50-tc-3-2021-lawther.pdf"
+    },
+    {
+      "title": "Lancia D50 and Mercedes-Benz W196 Exhibit-1",
+      "category": "History",
+      "path": "cars/lancia-d50-1955/articles/history/lancia-d50-and-mercedes-benz-w196-exhibit-1.pdf"
+    },
+    {
+      "title": "Lancia D50 Proof",
+      "category": "TappetClatter",
+      "path": "cars/lancia-d50-1955/articles/tappetclatter/lancia-d50-proof.pdf"
+    },
+    {
+      "title": "Lancia D50",
+      "category": "Training Materials",
+      "path": "cars/lancia-d50-1955/articles/training-materials/lancia-d50.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_127",
+      "category": "Training Materials",
+      "path": "cars/lancia-d50-1955/articles/training-materials/training-manual-may-2014-page-127.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1955-lancia-d50/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103286"
+  }
+}

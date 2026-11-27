@@ -1,0 +1,81 @@
+{
+  "id": "41",
+  "slug": "mercedes-grand-prix-car-1914",
+  "title": "Mercedes Grand Prix Car 1914",
+  "make": "Mercedes",
+  "model": "Type 18/100 Grand Prix",
+  "year": 1914,
+  "country": "Germany",
+  "gallery": "Revs",
+  "station": 9,
+  "gallery_seq": 4,
+  "descr": "Serial No. B.N.209 M.N.5: Four-cylinder in-line engine, single overhead camshaft, 4483cc(273.7 cubic inches), 115 HP at 2800 rpm",
+  "thumbnail": "/thumbs/mercedes-grand-prix-car-1914.webp",
+  "facts": [
+    "HEADLINE — An example of Mercedes’ methodical approach to early auto racing.",
+    "FACTS — “BIS” is German for spare or alternate, and this was the support car to the Mercedes entry in 1914 at the prestigious French Grand Prix, where the factory team swept the first three positions.",
+    "STORIES — 250,000 French spectators watched in stony silence as the Germans won; three weeks later, WWI began. By 2014, this car toured Europe along with the winning car, to celebrate that victory.",
+    "DESIGN & AESTHETICS — The motor’s advanced overhead valve design, adapted from aircraft engines, beat the twin-cam Peugeots.",
+    "NON-OBVIOUS INSIGHT — Also instrumental to the 1914 win was extensive pre-race testing, modifications to suit conditions and the first organized pit crew and signaling. Note the lap counter on the instrument bulkhead."
+  ],
+  "dash_photos": [
+    "cars/mercedes-grand-prix-car-1914/dash/dashboard-controls-page-65.png",
+    "cars/mercedes-grand-prix-car-1914/dash/mercedes-1914-gp-engine-exhaust-side-220x220-1.jpg",
+    "cars/mercedes-grand-prix-car-1914/dash/mercedes-1914-gp-engine-inlet-side-900x600-1.jpg"
+  ],
+  "gallery_photos": [
+    "cars/mercedes-grand-prix-car-1914/photos/1914mercedesgrandprix-01-1000.jpg",
+    "cars/mercedes-grand-prix-car-1914/photos/ludvigsen-pictures-archive-029.jpg",
+    "cars/mercedes-grand-prix-car-1914/photos/ludvigsen-pictures-archive-089.jpg",
+    "cars/mercedes-grand-prix-car-1914/photos/merc-collier-1-2.jpg",
+    "cars/mercedes-grand-prix-car-1914/photos/new-pictures-025.jpg",
+    "cars/mercedes-grand-prix-car-1914/photos/new-pictures-038.jpg",
+    "cars/mercedes-grand-prix-car-1914/photos/new-pictures-041.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Mercedes Grand Prix Race Car 1914 - Eddie Berrisford",
+      "category": "AdoptaCar",
+      "path": "cars/mercedes-grand-prix-car-1914/articles/adoptacar/mercedes-grand-prix-race-car-1914-eddie-berrisford.pdf"
+    },
+    {
+      "title": "MERCEDES-AT-LYON-–-APRIL-2014",
+      "category": "History",
+      "path": "cars/mercedes-grand-prix-car-1914/articles/history/mercedes-at-lyon-april-2014.pdf"
+    },
+    {
+      "title": "Mercedes 1914 gp Race History",
+      "category": "History",
+      "path": "cars/mercedes-grand-prix-car-1914/articles/history/mercedes-1914-gp-race-history.pdf"
+    },
+    {
+      "title": "Mercedes Grand Prix Car by Eddie Berisford",
+      "category": "History",
+      "path": "cars/mercedes-grand-prix-car-1914/articles/history/mercedes-grand-prix-car-by-eddie-berisford.pdf"
+    },
+    {
+      "title": "france1914",
+      "category": "History",
+      "path": "cars/mercedes-grand-prix-car-1914/articles/history/france1914.pdf"
+    },
+    {
+      "title": "Mercedes Grand Prix Race Car 1914 TC Dec 2012",
+      "category": "TappetClatter",
+      "path": "cars/mercedes-grand-prix-car-1914/articles/tappetclatter/mercedes-grand-prix-race-car-1914-tc-dec-2012.pdf"
+    },
+    {
+      "title": "T A P P E T Dec 2012.pdf_extract",
+      "category": "TappetClatter",
+      "path": "cars/mercedes-grand-prix-car-1914/articles/tappetclatter/t-a-p-p-e-t-dec-2012-pdf-extract.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_120",
+      "category": "Training Material",
+      "path": "cars/mercedes-grand-prix-car-1914/articles/training-material/training-manual-may-2014-page-120.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/merceded-grand-prix-car/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103284"
+  }
+}

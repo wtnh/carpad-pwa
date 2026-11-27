@@ -1,0 +1,63 @@
+{
+  "id": "14",
+  "slug": "porsche-behra-formula-ii-1958",
+  "title": "Porsche Behra Formula II 1958",
+  "make": "Porsche",
+  "model": "Behra Formula II",
+  "year": 1958,
+  "country": "Germany",
+  "gallery": "Revs",
+  "station": 10,
+  "gallery_seq": 14,
+  "descr": "Serial No. 550 032: Flat-four air-cooled engine, mounted midship, twin overhead camshafts, 1498 cc, 150 hp at 8200 rpm.",
+  "thumbnail": "/thumbs/porsche-behra-formula-ii-1958.webp",
+  "facts": [
+    "HEADLINE — A race driver’s personal project.",
+    "FACTS — Ferrari F1 driver Jean Behra dreamed up this one-off concept for a Formula 2 racer, based on the mechanicals of the 718 RSK Porsche and built with the aid of the factory. Barely completed in Spring of 1959, it was eligible for and entered in the Monaco Grand Prix, where Maria Theresa DeFillipis failed to qualify. After that it was competitive in several F2 races, driven by Hans Hermann and Behra. The car was bought by the American Camorodi team, where it ran in two F1 races in 1960 with Maston Gregory and Fred Gamble.",
+    "STORIES — Behra was a driver for Ferrari’s F1 team, but had a strained relationship with Enzo, made worse after Behra’s little Porsche bested the Ferrari factory cars in F2 races. Behra was fired from his F1 seat mid-1959, and was set to run this car in the F1 race at Avus but was was killed in an RSK in the warmup F2 race.",
+    "DESIGN & AESTHETICS — The 1.5 liter Fuhrmann four-cam engine was modified and fitted with larger carburetors, resulting in the 150 bhp Type 547/2. A Watt’s-linkage of two radius rods replaced the single trailing arm, better controlling the angle of the drive wheels during travel.",
+    "NON-OBVIOUS INSIGHT — 1n 1962, Dan Gurney won the French GP in a Porsche factory F1 car reminiscent of Behra’s 1958 F2 machine."
+  ],
+  "dash_photos": [
+    "cars/porsche-behra-formula-ii-1958/dash/behra-porsche-f2-engine-900x600-1.jpg",
+    "cars/porsche-behra-formula-ii-1958/dash/dashboard-controls-page-98.png",
+    "cars/porsche-behra-formula-ii-1958/dash/porsche-behra-f2-1958-page-1.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/porsche-behra-formula-ii-1958/photos/1962-porsche-type-804-formula-1-car-driven-by-dan-gurney-to-the-french-grand-prix-victory.jpg",
+    "cars/porsche-behra-formula-ii-1958/photos/20140708-144024953-ios.jpg",
+    "cars/porsche-behra-formula-ii-1958/photos/59pc12a-40.jpg",
+    "cars/porsche-behra-formula-ii-1958/photos/hans-herrmann-behra-porsche-1959-cupe-de-vitesse-at-reims.jpg",
+    "cars/porsche-behra-formula-ii-1958/photos/maria-teresa-de-filippis.jpg",
+    "cars/porsche-behra-formula-ii-1958/photos/rouen-7-12-1959-page-94.jpg",
+    "cars/porsche-behra-formula-ii-1958/photos/front-view.jpg",
+    "cars/porsche-behra-formula-ii-1958/photos/imagesbehra.jpg",
+    "cars/porsche-behra-formula-ii-1958/photos/imagesbehra2.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Porsche Behra (Marsh - May 19, 2015)",
+      "category": "AdoptaCar",
+      "path": "cars/porsche-behra-formula-ii-1958/articles/adoptacar/porsche-behra-marsh-may-19-2015.pdf"
+    },
+    {
+      "title": "Porsche Behra 1958 Race History",
+      "category": "History",
+      "path": "cars/porsche-behra-formula-ii-1958/articles/history/porsche-behra-1958-race-history.pdf"
+    },
+    {
+      "title": "PORSCHE BEHRA TC Sep 2014",
+      "category": "TappetClatter",
+      "path": "cars/porsche-behra-formula-ii-1958/articles/tappetclatter/porsche-behra-tc-sep-2014.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_131",
+      "category": "Training Materials",
+      "path": "cars/porsche-behra-formula-ii-1958/articles/training-materials/training-manual-may-2014-page-131.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1958-porsche-behra-formula-ii/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103289"
+  }
+}

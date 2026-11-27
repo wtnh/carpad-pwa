@@ -1,0 +1,82 @@
+{
+  "id": "59",
+  "slug": "mg-k3-magnette-1934",
+  "title": "MG K3 Magnette 1934",
+  "make": "MG",
+  "model": "K3 Magnette",
+  "year": 1934,
+  "country": "Great Britain",
+  "gallery": "Vitesse",
+  "station": 7,
+  "gallery_seq": 24,
+  "descr": "Serial No. K3025: Six-cylinder in-line engine, single overhead camshaft, 1086 cc, up to 120+ bhp at 6500 rpm. Roots-type Marshall supercharger. Four-speed E.N.V. preselector gearbox.",
+  "thumbnail": "/thumbs/mg-k3-magnette-1934.webp",
+  "facts": [
+    "HEADLINE — A nimble, powerful and relatively affordable sports racer.",
+    "FACTS — Drivetrain featured a supercharger, and a novel pre-selector gear shift mechanism that allowed advance selection-then-activation by pedal when needed.",
+    "STORIES — This model began to challenge other European sports racers in noted events such as the Mille Miglia, where it won class in 1933, and Le Mans, where it placed 4th overall in 1934.",
+    "DESIGN/AESTHETICS — This was the largest of three racing models from MG.",
+    "INSIGHT — The pinched-off tailpipe was called a Brooklands Exhaust, for noise-reduction at urban setting racetracks; there’s also a resonator mid-pipe."
+  ],
+  "dash_photos": [
+    "cars/mg-k3-magnette-1934/dash/20160702-134900642-ios.jpg",
+    "cars/mg-k3-magnette-1934/dash/dashboard-controls-page-71.png"
+  ],
+  "gallery_photos": [
+    "cars/mg-k3-magnette-1934/photos/k3-nuvrli-1.jpg",
+    "cars/mg-k3-magnette-1934/photos/k3-nvlri-tt.jpg",
+    "cars/mg-k3-magnette-1934/photos/ex135d.jpg",
+    "cars/mg-k3-magnette-1934/photos/mg-k3-2.jpg"
+  ],
+  "articles": [
+    {
+      "title": "MG K3 Magnette 025 1933",
+      "category": "AdoptaCar",
+      "path": "cars/mg-k3-magnette-1934/articles/adoptacar/mg-k3-magnette-025-1933.pdf"
+    },
+    {
+      "title": "K-3 Dossier-History Collection car",
+      "category": "History",
+      "path": "cars/mg-k3-magnette-1934/articles/history/k-3-dossier-history-collection-car.pdf"
+    },
+    {
+      "title": "K3 Magnette 1934-37",
+      "category": "History",
+      "path": "cars/mg-k3-magnette-1934/articles/history/k3-magnette-1934-37.pdf"
+    },
+    {
+      "title": "MG K-3 Magnette",
+      "category": "History",
+      "path": "cars/mg-k3-magnette-1934/articles/history/mg-k-3-magnette.pdf"
+    },
+    {
+      "title": "MG K3 magnette Race History",
+      "category": "History",
+      "path": "cars/mg-k3-magnette-1934/articles/history/mg-k3-magnette-race-history.pdf"
+    },
+    {
+      "title": "Brooklands Silencer",
+      "category": "TappetClatter",
+      "path": "cars/mg-k3-magnette-1934/articles/tappetclatter/brooklands-silencer.pdf"
+    },
+    {
+      "title": "MG K3 Brooklands Silencer Jan2019",
+      "category": "TappetClatter",
+      "path": "cars/mg-k3-magnette-1934/articles/tappetclatter/mg-k3-brooklands-silencer-jan2019.pdf"
+    },
+    {
+      "title": "TAPPET Apr2017 1934 MG",
+      "category": "TappetClatter",
+      "path": "cars/mg-k3-magnette-1934/articles/tappetclatter/tappet-apr2017-1934-mg.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_76",
+      "category": "Training Material",
+      "path": "cars/mg-k3-magnette-1934/articles/training-material/training-manual-may-2014-page-76.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1934-mg-magnette/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103327"
+  }
+}

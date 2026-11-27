@@ -1,0 +1,56 @@
+{
+  "id": "23",
+  "slug": "porsche-904-carrera-gts-silver-1964",
+  "title": "Porsche 904 Carrera GTS (Silver) 1964",
+  "make": "Porsche",
+  "model": "904 Carrera GTS (Silver)",
+  "year": 1964,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 8,
+  "descr": "Serial No. 904 018 1966cc twin overhead camshaft flat-four, air-cooled engine mounted midship, 180 hp at 7000 rpm",
+  "thumbnail": "/thumbs/porsche-904-carrera-gts-silver-1964.webp",
+  "facts": [
+    "HEADLINE — Porsche’s return to focusing on sports car racing.",
+    "FACTS — This was the successor to the long-in-the tooth 718s and 355B Carreras that had been carrying the banner in sports car racing while Porsche was preoccupied in Formula 1 and developing the 911.",
+    "STORIES — Briggs Cunningham owned and drove this in the 12 Hours of Sebring, to a class win in 1964 (9th overall), ‘65 (20th) and ‘66 (DNF), his last professional race.",
+    "DESIGN & AESTHETICS — 904 design was headed up by Dr. Porsche’s grandson/Ferry’s son “Butzi” while in his late 20s. Previous tube frame design was ditched for a quicker-to-produce steel perimeter box frame, with sheet metal underbody pulled up to meet a fiberglass body. Briggs designed a different fiberglass tail for this car, as the early vendor-supplied bodies used crack-prone sprayed chopped-fiber technology with significant weight variations. This was the first Porsche with double-wishbone and coil-over shocks front and rear, and the last Porsche to use the Type 547 Fuhrmann 4-cam engine, after a decade of fabrication (of less than 2,000 units).",
+    "NON-OBVIOUS INSIGHT — (1) This was the last time you could buy a race car off a Porsche showroom floor (for $7,425 in 1964). (2) At least 104 were built for homologation to allow racer versions to run in production car GT class. (3) In racing form, these could be called 904s, as Peugeot’s issue with having a zero in the middle of a number-name had to do only with street cars. (4) Top speed was 160, and difficult to drive."
+  ],
+  "dash_photos": [
+    "cars/porsche-904-carrera-gts-silver-1964/dash/dashboard-controls-page-87.png",
+    "cars/porsche-904-carrera-gts-silver-1964/dash/hoods-off-training-6-15-revised-page-22.jpeg",
+    "cars/porsche-904-carrera-gts-silver-1964/dash/porsche-904-carrera-gts-engine1-900x600.jpg"
+  ],
+  "gallery_photos": [
+    "cars/porsche-904-carrera-gts-silver-1964/photos/1966-sebring-904-porschea.jpg",
+    "cars/porsche-904-carrera-gts-silver-1964/photos/1966-sebringfitchcunningham.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Porsche 904 GTS",
+      "category": "History",
+      "path": "cars/porsche-904-carrera-gts-silver-1964/articles/history/porsche-904-gts.pdf"
+    },
+    {
+      "title": "Porsche 904 History Classic Porsche 12-2018",
+      "category": "History",
+      "path": "cars/porsche-904-carrera-gts-silver-1964/articles/history/porsche-904-history-classic-porsche-12-2018.pdf"
+    },
+    {
+      "title": "porsche 904 silver 1964 Race History",
+      "category": "History",
+      "path": "cars/porsche-904-carrera-gts-silver-1964/articles/history/porsche-904-silver-1964-race-history.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_153",
+      "category": "Training Materials",
+      "path": "cars/porsche-904-carrera-gts-silver-1964/articles/training-materials/training-manual-may-2014-page-153.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1964-porsche-904-carrera-gts/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103256"
+  }
+}

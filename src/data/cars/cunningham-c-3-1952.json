@@ -1,0 +1,51 @@
+{
+  "id": "71",
+  "slug": "cunningham-c-3-1952",
+  "title": "Cunningham C-3 1952",
+  "make": "Cunningham",
+  "model": "C3 Continental Coupe",
+  "year": 1952,
+  "country": "United States",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 34,
+  "descr": "Serial No. 5224: Chrysler eight-cylinder, hemi-head vee engine, four Zenith downdraft carburetors, 331.1 cubic inches, 220 hp at 4000 rpm.",
+  "thumbnail": "/thumbs/cunningham-c-3-1952.webp",
+  "facts": [
+    "HEADLINE — If you have to build a car, build the best",
+    "FACTS — Under Le Mans homologation rules, BSC had to build and sell at least 25 cars to be considered a manufacturer.  The C-3 was originally meant to be customer version of the C-2, adaptable for street or racing.",
+    "STORIES — Mechanicals were assembled at Cunningham’s West Palm Beach shop, and then shipped to Italy for out-sourced bodies. Cars were then shipped back to US for final assembly. Each promised at $12K, but cost at least $15K to build.",
+    "DESIGN/AESTHETICS — Design by Vignale coachworks was patterned after the Ferrari 212. Total production of 25 Vignale-bodied cars (20 coupes, 5 convertibles). Two more open cars were West Palm Beach-built prototypes.",
+    "INSIGHT — (1) A C-3 was in the 1953 edition of MOMA’s exhibit on best auto designs. (2) Examples of other owners: Nelson Rockefeller had one and Jay Leno has one. (3) This C-3 has been upgraded with disc brakes, fuel-injection, air conditioning, and harnesses."
+  ],
+  "dash_photos": [
+    "cars/cunningham-c-3-1952/dash/20160114-210342687-ios.jpg",
+    "cars/cunningham-c-3-1952/dash/cunningham-c3-dash-instructions.jpg"
+  ],
+  "gallery_photos": [
+    "cars/cunningham-c-3-1952/photos/1951ferrari212interbyvignale.png",
+    "cars/cunningham-c-3-1952/photos/2011-023ludv-1953-b1-37-0-0007.jpg",
+    "cars/cunningham-c-3-1952/photos/chassi-under-construction.jpg"
+  ],
+  "articles": [
+    {
+      "title": "CUNNINGHAM C3",
+      "category": "History",
+      "path": "cars/cunningham-c-3-1952/articles/history/cunningham-c3.pdf"
+    },
+    {
+      "title": "Cunningham C3 TC  Nov 2006",
+      "category": "TappetClatter",
+      "path": "cars/cunningham-c-3-1952/articles/tappetclatter/cunningham-c3-tc-nov-2006.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_88",
+      "category": "Training Material",
+      "path": "cars/cunningham-c-3-1952/articles/training-material/training-manual-may-2014-page-88.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1953-cunningham-c-3/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103339"
+  }
+}

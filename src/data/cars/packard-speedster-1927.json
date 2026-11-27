@@ -1,0 +1,49 @@
+{
+  "id": "25",
+  "slug": "packard-speedster-1927",
+  "title": "Packard Speedster 1927",
+  "make": "Packard",
+  "model": "Speedster Prototype",
+  "year": 1927,
+  "country": "United States",
+  "gallery": "Vitesse",
+  "station": 6,
+  "gallery_seq": 8,
+  "descr": "Serial No. 225007A: Eight-cylinder L-head in-line engine, nine main bearings, 384 cubic inches, 106 hp at 3200 rpm.",
+  "thumbnail": "/thumbs/packard-speedster-1927.webp",
+  "facts": [
+    "HEADLINE — A sporty aberration from a company known for big touring cars and stately convertibles.",
+    "FACTS — This was one of 4 prototype test mules built to establish what would become the 626 Speedster (1929-30).",
+    "STORIES — The brainchild of Packard chief engineer Jesse Vincent who was something of a “speed freak”. Vincent took Yale-bound Briggs Cunningham for a 100 mph test track drive - in the snow - that sold BSC.",
+    "DESIGN/AESTHETICS — After buying car, Briggs replaced 4-seat body with a version of the Packard speed record car that inspired Cunningham Cars of Rochester.",
+    "INSIGHT — Car was tested extensively on Yale dynamometer for the 2 years BSC was an engineering student there."
+  ],
+  "dash_photos": [
+    "cars/packard-speedster-1927/dash/1929-packard-roadster-instr-page-1.png",
+    "cars/packard-speedster-1927/dash/20160618-135717180-ios.jpg"
+  ],
+  "gallery_photos": [
+    "cars/packard-speedster-1927/photos/20160618-135727008-ios.jpg",
+    "cars/packard-speedster-1927/photos/jesse-vincent-speedster-626-packard-2.jpg",
+    "cars/packard-speedster-1927/photos/jesse-vincent-speedster-626-packard-3.jpg",
+    "cars/packard-speedster-1927/photos/jesse-vincent-speedster-on-test-track-1928-page-1.jpeg",
+    "cars/packard-speedster-1927/photos/p4230029.jpg",
+    "cars/packard-speedster-1927/photos/packard-indy-1923.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Packard Speedster 1927",
+      "category": "AdoptaCar",
+      "path": "cars/packard-speedster-1927/articles/adoptacar/packard-speedster-1927.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_59",
+      "category": "Training Material",
+      "path": "cars/packard-speedster-1927/articles/training-material/training-manual-may-2014-page-59.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1927-packard-speedster/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103314"
+  }
+}

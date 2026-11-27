@@ -1,0 +1,69 @@
+{
+  "id": "42",
+  "slug": "rolls-royce-silver-ghost-1914",
+  "title": "Rolls Royce Silver Ghost 1914",
+  "make": "Rolls Royce",
+  "model": "Silver Ghost Tourer by Kellner",
+  "year": 1914,
+  "country": "Great Britain",
+  "gallery": "Automobility",
+  "station": 3,
+  "gallery_seq": 4,
+  "descr": "Serial No. 65RB: Six-cylinder in-line engine, 7428 cc (453 cu.in.), 40/50 HP (48.6 R.A.C.)",
+  "thumbnail": "/thumbs/rolls-royce-silver-ghost-1914.webp",
+  "facts": [
+    "Set a standard for automotive reliability, refinement & excellence.",
+    "“Silver Ghost” came from a silver paint/silver brightwork Barker-bodied prototype and the car’s uncanny silence.",
+    "This London-Edinburgh sporting chassis featured higher performance, with a top speed of 80 mph.",
+    "This chassis would have cost $7,000, with Kellner body another $10,000. As per Rolls-Royce advertising: “The quality will remain long after the price is forgotten.”",
+    "6-cylinder motor in blocks of 3-cylinders each, with non-detachable L-head (valves on one side) and single carburetor.",
+    "Dual ignition: one distributor-based for starting with battery, the other magneto-based for running.",
+    "Over 6,500 built over 20-year run."
+  ],
+  "dash_photos": [
+    "cars/rolls-royce-silver-ghost-1914/dash/20150611-141509797-ios.jpg",
+    "cars/rolls-royce-silver-ghost-1914/dash/dashboard-controls-page-104.png",
+    "cars/rolls-royce-silver-ghost-1914/dash/dashboard-controls-page-105.png",
+    "cars/rolls-royce-silver-ghost-1914/dash/hoods-off-training-6-15-revised-page-30.jpeg",
+    "cars/rolls-royce-silver-ghost-1914/dash/revs-open-hoods-bullet-points-page-14.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/rolls-royce-silver-ghost-1914/photos/l-e-certificate.jpg",
+    "cars/rolls-royce-silver-ghost-1914/photos/pic-1-300-dpi.jpg",
+    "cars/rolls-royce-silver-ghost-1914/photos/pic-3-300-dpi.jpg",
+    "cars/rolls-royce-silver-ghost-1914/photos/pict-5-300-dpi.jpg",
+    "cars/rolls-royce-silver-ghost-1914/photos/rr-armored-car-ww1.jpg",
+    "cars/rolls-royce-silver-ghost-1914/photos/alpine-1.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Rolls-Royce Silver Ghost 1914",
+      "category": "AdoptaCar",
+      "path": "cars/rolls-royce-silver-ghost-1914/articles/adoptacar/rolls-royce-silver-ghost-1914.pdf"
+    },
+    {
+      "title": "RR-SG Reliability Trail",
+      "category": "History",
+      "path": "cars/rolls-royce-silver-ghost-1914/articles/history/rr-sg-reliability-trail.pdf"
+    },
+    {
+      "title": "Starting a 1914 Silver Ghost",
+      "category": "History",
+      "path": "cars/rolls-royce-silver-ghost-1914/articles/history/starting-a-1914-silver-ghost.pdf"
+    },
+    {
+      "title": "Rolls Royce Ghost TC  Nov 2008",
+      "category": "TappetClatter",
+      "path": "cars/rolls-royce-silver-ghost-1914/articles/tappetclatter/rolls-royce-ghost-tc-nov-2008.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_38",
+      "category": "Training Material",
+      "path": "cars/rolls-royce-silver-ghost-1914/articles/training-material/training-manual-may-2014-page-38.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1914-rolls-royce/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103232"
+  }
+}

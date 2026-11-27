@@ -1,0 +1,75 @@
+{
+  "id": "110",
+  "slug": "bentley-4-5-litre-supercharged-1931",
+  "title": "Bentley 4.5 Litre Supercharged 1931",
+  "make": "Bentley",
+  "model": "4 1/2 Litre Supercharged Sports Tourer",
+  "year": 1931,
+  "country": "Great Britain",
+  "gallery": "Vitesse",
+  "station": 6,
+  "gallery_seq": 16,
+  "descr": "Serial No. Serial No. MS3941, Engine No. MS3944: Four-cylinder in-line engine, single overhead camshaft, four valves per cylinder, Roots-type supercharger, 4396 cc (268.36 cubic inches), 240 hp at 4200 rpm.",
+  "thumbnail": "/thumbs/bentley-4-5-litre-supercharged-1931.webp",
+  "facts": [
+    "HEADLINE — Arguably the most legendary Bentley racer, despite never having won.",
+    "FACTS — W.O. was opposed to supercharging, but was pressured into building the “Blower” by those keeping Bentley afloat — playboy drivers Woolf Barnato & Tim Birkin (with Dorothy Paget’s money). Fifty “Blower Bentleys” were built for homologation. They were fast but fragile, as opposed to W.O. Bentley’s goal of building robust and durable cars with bigger motors to go faster.",
+    "STORIES — In 1930 Le Mans, a pair of “Blowers” set the pace, pushing favorite Rudy Caracciola’s SSK to break down. But when the “Blowers” also broke down, a Speed Six took the win.",
+    "DESIGN/AESTHETICS — This is one of 34 Vanden Plas-bodied Blowers, 26 of them four-seaters like this. It was ordered, in this paint scheme, by Nora Hardy MacCaw, an heiress and Bentley fan. The inner fenders are reminiscent of Christian Louboutin shoes with their red soles.",
+    "INSIGHT — This model gained new notoriety in the 50s and 60s, when Ian Fleming’s James Bond novels put 007 behind the wheel of a Blower Bentley. Today, a continuation model is being built by the factory’s commissioning division."
+  ],
+  "dash_photos": [
+    "cars/bentley-4-5-litre-supercharged-1931/dash/bentley-4-1-2-litre-supercharged-engine-exhaust-size-900x600.jpg",
+    "cars/bentley-4-5-litre-supercharged-1931/dash/bentley-4-1-2-litre-supercharged-supercharger-900x600.jpg",
+    "cars/bentley-4-5-litre-supercharged-1931/dash/dscn3857.jpg",
+    "cars/bentley-4-5-litre-supercharged-1931/dash/dashboard-controls-page-10.png"
+  ],
+  "gallery_photos": [
+    "cars/bentley-4-5-litre-supercharged-1931/photos/1929-bentley-4-1-2-litre-birkin-blower-1-3828578243.jpg",
+    "cars/bentley-4-5-litre-supercharged-1931/photos/66ec062873da18d638591711dd107a24.jpg",
+    "cars/bentley-4-5-litre-supercharged-1931/photos/blower-bentley.jpg",
+    "cars/bentley-4-5-litre-supercharged-1931/photos/birkin-bentley.jpg",
+    "cars/bentley-4-5-litre-supercharged-1931/photos/default.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Blower Bentley 1931 - Todd Murvine - Feb 11 2022",
+      "category": "AdoptaCar",
+      "path": "cars/bentley-4-5-litre-supercharged-1931/articles/adoptacar/blower-bentley-1931-todd-murvine-feb-11-2022.pdf"
+    },
+    {
+      "title": "Blower Bentley 1931 - template - Todd Murvine - Feb 11 2022",
+      "category": "AdoptaCar",
+      "path": "cars/bentley-4-5-litre-supercharged-1931/articles/adoptacar/blower-bentley-1931-template-todd-murvine-feb-11-2022.pdf"
+    },
+    {
+      "title": "Autocar article",
+      "category": "History",
+      "path": "cars/bentley-4-5-litre-supercharged-1931/articles/history/autocar-article.pdf"
+    },
+    {
+      "title": "BLOWER SALES RECEIPT 3-23-09 002",
+      "category": "History",
+      "path": "cars/bentley-4-5-litre-supercharged-1931/articles/history/blower-sales-receipt-3-23-09-002.jpg"
+    },
+    {
+      "title": "1931 Blower Bentley",
+      "category": "TappetClatter",
+      "path": "cars/bentley-4-5-litre-supercharged-1931/articles/tappetclatter/1931-blower-bentley.pdf"
+    },
+    {
+      "title": "2024 October TriviaBlower Bentley  Ryan",
+      "category": "TappetClatter",
+      "path": "cars/bentley-4-5-litre-supercharged-1931/articles/tappetclatter/2024-october-triviablower-bentley-ryan.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_65",
+      "category": "Training Material",
+      "path": "cars/bentley-4-5-litre-supercharged-1931/articles/training-material/training-manual-may-2014-page-65.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1931-bentley-4-12-supercharged/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103258"
+  }
+}

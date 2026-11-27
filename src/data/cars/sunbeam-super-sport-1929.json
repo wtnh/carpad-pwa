@@ -1,0 +1,62 @@
+{
+  "id": "33",
+  "slug": "sunbeam-super-sport-1929",
+  "title": "Sunbeam Super Sport 1929",
+  "make": "Sunbeam",
+  "model": "Super Sport",
+  "year": 1929,
+  "country": "Great Britain",
+  "gallery": "Shop",
+  "station": 11,
+  "gallery_seq": 11,
+  "descr": "Serial No. 4003 HG Six-cylinder in-line engine, twin overhead camshafts, seven main bearings, dry sump lubrication, 2916 cc, 90 hp at 3800 rpm.",
+  "thumbnail": "/thumbs/sunbeam-super-sport-1929.webp",
+  "facts": [
+    "HEADLINE — A wolf in sheep’s clothing.",
+    "FACTS — This stylish tourer was capable of 90 mph thanks to an exotic race car motor. It was the first use of a double overhead cam engine in a production car. Conceived to challenge Bentley’s dominance, the car’s price tag ($6,750) and complex engineering during the Depression limited the customer pool, so that only 315 were built.",
+    "STORIES — The company had a complicated history. The first cars were English and dated to 1899. A French designer came in in 1909, production ramped up, and racing versions began to spread acclaim. After payments for WWI support efforts dried up and the founder died, the company foundered in the 20s. At this time a convergence of British offshoots of the Darracq and Talbot companies tied together with Sunbeam, to become STD Motors. This led to the headiest days for the company, including signature Grand Prix wins and land speed records. With the Depression came the dissolution of STD, with part of the company going on to become Talbot-Lago, which went on to its own fame.",
+    "DESIGN & AESTHETICS — Dry-sump lubrication and non-detachable heads were among applications of racing features in a street car. The car sat long and low for its day, accentuated by cantilevered rear leaf springs. Enhancing the racing aesthetic of the car was the replacement of front wing fenders with cycle fenders that turned with the wheels. This particular car is off having a few inaccuracies addressed.",
+    "NON-OBVIOUS INSIGHT — This car’s motor was built in 1926, the chassis in ‘27, assembly was in ‘28, and it wasn’t sold until early 1929."
+  ],
+  "dash_photos": [
+    "cars/sunbeam-super-sport-1929/dash/20150611-171032712-ios.jpg",
+    "cars/sunbeam-super-sport-1929/dash/dashboard-controls-page-110.jpg",
+    "cars/sunbeam-super-sport-1929/dash/sunbeam-super-sport-1929-page-1.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/sunbeam-super-sport-1929/photos/20150602-134701516-ios.jpg",
+    "cars/sunbeam-super-sport-1929/photos/campbell1922saltburnnyorkshirewhales.jpg",
+    "cars/sunbeam-super-sport-1929/photos/picture-1955by-clive-millar.jpg"
+  ],
+  "articles": [
+    {
+      "title": "AAC_Sunbeam Super Sport 1929_Sayers_2011",
+      "category": "AdoptaCar",
+      "path": "cars/sunbeam-super-sport-1929/articles/adoptacar/aac-sunbeam-super-sport-1929-sayers-2011.pdf"
+    },
+    {
+      "title": "SUNBEAM TC Apr 2011",
+      "category": "TappetClatter",
+      "path": "cars/sunbeam-super-sport-1929/articles/tappetclatter/sunbeam-tc-apr-2011.pdf"
+    },
+    {
+      "title": "Sunbeam Apr 2011",
+      "category": "TappetClatter",
+      "path": "cars/sunbeam-super-sport-1929/articles/tappetclatter/sunbeam-apr-2011.pdf"
+    },
+    {
+      "title": "Sunbeam TC Dec2016 copy",
+      "category": "TappetClatter",
+      "path": "cars/sunbeam-super-sport-1929/articles/tappetclatter/sunbeam-tc-dec2016-copy.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_61",
+      "category": "Training Material",
+      "path": "cars/sunbeam-super-sport-1929/articles/training-material/training-manual-may-2014-page-61.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1929-sunbeam/",
+    "visitor_app": ""
+  }
+}

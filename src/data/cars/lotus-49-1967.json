@@ -1,0 +1,62 @@
+{
+  "id": "143",
+  "slug": "lotus-49-1967",
+  "title": "Lotus 49 1967",
+  "make": "Lotus",
+  "model": "49",
+  "year": 1967,
+  "country": "UK",
+  "gallery": "Revs",
+  "station": 11,
+  "gallery_seq": 6,
+  "descr": "S/N 49/R2, V-8 cyl,DOHC, 4 valve, Cosworth-Ford DFV, 2993cc 182.6 cu.in. 410 HP, Wt 1168 lb,95 in wheelbase.",
+  "thumbnail": "/thumbs/lotus-49-1967.webp",
+  "facts": [
+    "One of the most significant landmark-technology Grand Prix cars of all time, Conceived by Colin Chapman, designed by Maurice Phillippe",
+    "Featured monocoque body with engine acting as stressed member to support the rear suspension",
+    "Introduced the Cosworth-Ford DFV engine, a project supported by Ford and engineered by Keith Duckworth and Mike Costin",
+    "Jim Clark won the debut race for the car and engine at Zandvoort with Graham Hill winning the pole in the other Lotus 49",
+    "Jim Clark had not sat in the new car until he arrived at Zandvoort for the Dutch GP in June of 1967",
+    "The DFV engine was so successful that it became the 'standard' for F1, winning 155 times over 262 races between 1967 and 1985"
+  ],
+  "dash_photos": [
+    "cars/lotus-49-1967/dash/img-0030.jpg",
+    "cars/lotus-49-1967/dash/lotus-49-cosworth-7215.jpg",
+    "cars/lotus-49-1967/dash/engines-pages-dfv.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/lotus-49-1967/photos/clark-lotus-49-1967.jpg",
+    "cars/lotus-49-1967/photos/img-0031.jpg",
+    "cars/lotus-49-1967/photos/img-0032.jpg",
+    "cars/lotus-49-1967/photos/lotus-49-r2-clark-zandvoort.jpg",
+    "cars/lotus-49-1967/photos/lotus-49-97522.jpg",
+    "cars/lotus-49-1967/photos/lotus-49-cosworth-127778.jpg",
+    "cars/lotus-49-1967/photos/silverstone-67-clark.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Lotus 49 - Doug Nye",
+      "category": "History",
+      "path": "cars/lotus-49-1967/articles/history/lotus-49-doug-nye.pdf"
+    },
+    {
+      "title": "Lotus 49 Training Material",
+      "category": "History",
+      "path": "cars/lotus-49-1967/articles/history/lotus-49-training-material.pdf"
+    },
+    {
+      "title": "Lotus 49-R2 Race History",
+      "category": "History",
+      "path": "cars/lotus-49-1967/articles/history/lotus-49-r2-race-history.pdf"
+    },
+    {
+      "title": "Lotus 49 Training Material",
+      "category": "Training Material",
+      "path": "cars/lotus-49-1967/articles/training-material/lotus-49-training-material.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

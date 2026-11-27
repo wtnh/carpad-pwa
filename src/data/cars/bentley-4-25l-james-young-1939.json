@@ -1,0 +1,65 @@
+{
+  "id": "109",
+  "slug": "bentley-4-25l-james-young-1939",
+  "title": "Bentley 4.25L, James Young 1939",
+  "make": "Bentley",
+  "model": "4 ¼ Liter Fixed Head Coupe by James Young",
+  "year": 1939,
+  "country": "Great Britain",
+  "gallery": "Automobility",
+  "station": 6,
+  "gallery_seq": 17,
+  "descr": "Serial No. B-181-MX: Six-cylinder in-line engine, two valves per cylinder, side-mounted camshaft, 6.8:1 compression, 4257cc (259.76 cubic inches), approximately 125 hp at 3800 rpm. HP to WT Ratio: 30.00",
+  "thumbnail": "/thumbs/bentley-4-25l-james-young-1939.webp",
+  "facts": [
+    "HEADLINE — Under Rolls-Royce, Bentley was now promoted as “The Silent Sports Car”",
+    "FACTS — This car epitomizes stately, elegant styling and timeless grace in a “gentleman’s conveyance”.",
+    "STORIES — In 1951, this was one of eight cars featured in a NY Museum of Modern Art exhibit on excellence in automotive design.",
+    "DESIGN/AESTHETICS — This James Young coach works body was a hallmark of chiseled-edge styling on a flowing package. In the words of Briggs Cunningham: “The design runs the gamut of the razor edge, the slab side, and the compound curve schools, all beautifully integrated so that there are no conflictions”.",
+    "INSIGHT — (1) This was BSC’s daily driver into Manhattan. (2) Steering column has a fourth slider control, to adjust rear shocks for ride firmness."
+  ],
+  "dash_photos": [
+    "cars/bentley-4-25l-james-young-1939/dash/20150630-141846949-ios.jpg",
+    "cars/bentley-4-25l-james-young-1939/dash/dashboard-controls-page-12.png"
+  ],
+  "gallery_photos": [
+    "cars/bentley-4-25l-james-young-1939/photos/20150602-134113241-ios.jpg",
+    "cars/bentley-4-25l-james-young-1939/photos/automobile-quarterley-vol-2-no4-page-375.jpg"
+  ],
+  "articles": [
+    {
+      "title": "AAC_Bentley 4.25 Litre 1939_ McCarthy_2015_Data",
+      "category": "AdoptaCar",
+      "path": "cars/bentley-4-25l-james-young-1939/articles/adoptacar/aac-bentley-4-25-litre-1939-mccarthy-2015-data.pdf"
+    },
+    {
+      "title": "Bentley James Young 1939",
+      "category": "History",
+      "path": "cars/bentley-4-25l-james-young-1939/articles/history/bentley-james-young-1939.pdf"
+    },
+    {
+      "title": "James Young Bentley Handout",
+      "category": "History",
+      "path": "cars/bentley-4-25l-james-young-1939/articles/history/james-young-bentley-handout.pdf"
+    },
+    {
+      "title": "James Young Bentley",
+      "category": "TappetClatter",
+      "path": "cars/bentley-4-25l-james-young-1939/articles/tappetclatter/james-young-bentley.pdf"
+    },
+    {
+      "title": "TAPPET Jan2017.pdf_extract",
+      "category": "TappetClatter",
+      "path": "cars/bentley-4-25l-james-young-1939/articles/tappetclatter/tappet-jan2017-pdf-extract.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_42",
+      "category": "Training Material",
+      "path": "cars/bentley-4-25l-james-young-1939/articles/training-material/training-manual-may-2014-page-42.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1939-bentley-4-14-litre/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103323"
+  }
+}

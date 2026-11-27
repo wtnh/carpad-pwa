@@ -1,0 +1,71 @@
+{
+  "id": "88",
+  "slug": "maserati-tipo-60-birdcage-1961",
+  "title": "Maserati Tipo 60 Birdcage 1961",
+  "make": "Maserati",
+  "model": "Tipo 60 “Birdcage”",
+  "year": 1961,
+  "country": "Italy",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 41,
+  "descr": "Serial No. 2468: Four-cylinder in-line engine, dual overhead camshafts, two valves per cylinder, 1990.2cc, 200 hp at 7800 rpm.",
+  "thumbnail": "/thumbs/maserati-tipo-60-birdcage-1961.webp",
+  "facts": [
+    "HEADLINE — One of the last of the classic front-engine sports racers.",
+    "FACTS —  Six T60s and 16 T61s (with 2890cc engine) were built 1959-61. Great performance but poor reliability. Still, a T60 won in its first outing in ’59, and T61s with larger engines won ’60 and ’61 Nurburgring 1000K. Briggs and Jim Kimberly finished 8th overall (3rd in class) at the 1961 Le Mans in this car.",
+    "STORIES — Driver/journalist Denise McCluggage dubbed it the “Birdcage.”",
+    "DESIGN/AESTHETICS — Some 200 finger-width tubes formed the intricate space frame chassis. The rationale was: The more tubes used the thinner they can be. And the frame weighed less than 70 lbs., but proved too fragile and complex, plus it was hard to get to the engine. This body had a larger fuel tank and a Kamm tail.",
+    "INSIGHT — The long windscreen set on a low body met height requirements."
+  ],
+  "dash_photos": [
+    "cars/maserati-tipo-60-birdcage-1961/dash/20151024-134049278-ios.jpg",
+    "cars/maserati-tipo-60-birdcage-1961/dash/20151024-134101851-ios.jpg",
+    "cars/maserati-tipo-60-birdcage-1961/dash/dashboard-controls-page-63.png",
+    "cars/maserati-tipo-60-birdcage-1961/dash/maserati-tipo-60-birdcage-1961-page-1.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/maserati-tipo-60-birdcage-1961/photos/106-61seb-31maser-briggs-barc.jpg",
+    "cars/maserati-tipo-60-birdcage-1961/photos/20160627-065640.jpg",
+    "cars/maserati-tipo-60-birdcage-1961/photos/bsc-3-1961-bochrock-photo.jpg",
+    "cars/maserati-tipo-60-birdcage-1961/photos/momo-at-1961-le-mans-with-cunningham.jpeg",
+    "cars/maserati-tipo-60-birdcage-1961/photos/t-63001.jpg",
+    "cars/maserati-tipo-60-birdcage-1961/photos/t-63006.jpg"
+  ],
+  "articles": [
+    {
+      "title": "CUNNINGHAM RACE HISTORY- Maserati T-60 SS# 2468",
+      "category": "History",
+      "path": "cars/maserati-tipo-60-birdcage-1961/articles/history/cunningham-race-history-maserati-t-60-ss-2468.pdf"
+    },
+    {
+      "title": "Maserati Birdcage SCD 2021",
+      "category": "History",
+      "path": "cars/maserati-tipo-60-birdcage-1961/articles/history/maserati-birdcage-scd-2021.pdf"
+    },
+    {
+      "title": "Maserati Birdcage Tipos 60 and 61 Melissen",
+      "category": "History",
+      "path": "cars/maserati-tipo-60-birdcage-1961/articles/history/maserati-birdcage-tipos-60-and-61-melissen.pdf"
+    },
+    {
+      "title": "Maserati tipo 60 wins first race",
+      "category": "History",
+      "path": "cars/maserati-tipo-60-birdcage-1961/articles/history/maserati-tipo-60-wins-first-race.pdf"
+    },
+    {
+      "title": "maserati tipo 60 - 1961 Race Record",
+      "category": "History",
+      "path": "cars/maserati-tipo-60-birdcage-1961/articles/history/maserati-tipo-60-1961-race-record.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_94",
+      "category": "Training Materials",
+      "path": "cars/maserati-tipo-60-birdcage-1961/articles/training-materials/training-manual-may-2014-page-94.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1961-maserati-tipo-60/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103345"
+  }
+}

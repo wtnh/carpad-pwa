@@ -1,0 +1,70 @@
+{
+  "id": "12",
+  "slug": "elva-porsche-1963",
+  "title": "Elva Porsche 1963",
+  "make": "Elva",
+  "model": "Porsche",
+  "year": 1963,
+  "country": "Germany",
+  "gallery": "Porsche",
+  "station": 2,
+  "gallery_seq": 7,
+  "descr": "Serial No. 70/069: Flat four air-cooled engine, mounted midship, twin overhead camshafts, 1679 cc, 183 hp.",
+  "thumbnail": "/thumbs/elva-porsche-1963.webp",
+  "facts": [
+    "HEADLINE — Another collaboration from Porsche’s preoccupation with F1.",
+    "FACTS — Elva was a British sports racer manufacturer. This was offered in the US as the replacement to the six-year run of the 718, with 19 made.",
+    "STORIES — Revs volunteer Bill Wuesthoff and Augie Pabst won the USRRC Road America 500 in another Elva Porsche; this car was campaigned by Joe Pendergast.",
+    "DESIGN & AESTHETICS — Elva took the small Mark VII, with a tubular frame and fiberglass body, and redesigned the rear to accept the Fuhrmann four-cam Porsche engine.",
+    "NON-OBVIOUS INSIGHT — (1) At a total of 975 pounds, it is the lightest car in the collection. (2) The name Elva is from the French phrase elle va (“she goes”)."
+  ],
+  "dash_photos": [
+    "cars/elva-porsche-1963/dash/20160528-131540470-ios.jpg",
+    "cars/elva-porsche-1963/dash/dashboard-controls-page-100.png",
+    "cars/elva-porsche-1963/dash/elva-porsche-engine-bay-900x600.jpg"
+  ],
+  "gallery_photos": [
+    "cars/elva-porsche-1963/photos/1963-sept-elkart-lake-wisc-roand-amercia-500-pabst.jpg",
+    "cars/elva-porsche-1963/photos/1963-sept-elkart-2.jpg",
+    "cars/elva-porsche-1963/photos/1963-sept-elkart-3.jpg",
+    "cars/elva-porsche-1963/photos/1963-sept-elkart-5.jpg",
+    "cars/elva-porsche-1963/photos/20160524-164154261-ios.jpg",
+    "cars/elva-porsche-1963/photos/20160528-131553578-ios.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Elva Porsche 1963",
+      "category": "AdoptaCar",
+      "path": "cars/elva-porsche-1963/articles/adoptacar/elva-porsche-1963.pdf"
+    },
+    {
+      "title": "The Elva Porsche Saga KARL LUDVIGSEN (1)",
+      "category": "History",
+      "path": "cars/elva-porsche-1963/articles/history/the-elva-porsche-saga-karl-ludvigsen-1.pdf"
+    },
+    {
+      "title": "The Elva Porsche Saga KARL LUDVIGSEN",
+      "category": "History",
+      "path": "cars/elva-porsche-1963/articles/history/the-elva-porsche-saga-karl-ludvigsen.pdf"
+    },
+    {
+      "title": "2023 April Mythbusters Elva Porsche Wharton",
+      "category": "TappetClatter",
+      "path": "cars/elva-porsche-1963/articles/tappetclatter/2023-april-mythbusters-elva-porsche-wharton.pdf"
+    },
+    {
+      "title": "2024 February Elva and Porsche 917 Engine  Vincent",
+      "category": "TappetClatter",
+      "path": "cars/elva-porsche-1963/articles/tappetclatter/2024-february-elva-and-porsche-917-engine-vincent.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_150",
+      "category": "Training Materials",
+      "path": "cars/elva-porsche-1963/articles/training-materials/training-manual-may-2014-page-150.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1963-elva-porsche/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103255"
+  }
+}

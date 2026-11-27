@@ -1,0 +1,67 @@
+{
+  "id": "95",
+  "slug": "alfa-romeo-gtz-1964",
+  "title": "Alfa Romeo GTZ 1964",
+  "make": "Alfa Romeo",
+  "model": "GTZ",
+  "year": 1964,
+  "country": "Italy",
+  "gallery": "Lobby",
+  "station": 1,
+  "gallery_seq": 4,
+  "descr": "Serial No. 750052: Four-cylinder in-line engine, double overhead camshafts, 1570 cc, 175 bhp at 6500 rpm",
+  "thumbnail": "/thumbs/alfa-romeo-gtz-1964.webp",
+  "facts": [
+    "HEADLINE — The resurgence of Alfa Romeo racing.",
+    "FACTS — This was the 1.6 liter GT class winner at the 1964 12 Hours of Sebring and 13th overall, with Chuck Stoddard and former Revs volunteer Jim Kaser “crash-box” shifting for the last several hours due to a faulty clutch.",
+    "STORIES — (1) The “secret sauce” of this already capable car was the highly modified motor from Italian tuner Abarth. (2) Their company logo represented various aspects of the company’s roots in Milan, especially the cross of the municipality and the serpent that is the historic symbol of the city.",
+    "DESIGN & AESTHETICS — (1) The Giulia TZ was a derivation of the Giulietta SZ [see Vitesse Gallery] that Alfa Romeo built after Zagato redid a crashed Sprint Veloce. For this car, Zagato designed a similar curving aluminum body around a 100-pound tube frame, and added a Kamm tail. (2) Autodelta’s chief engineer Carlo Chiti had a convoluted process where the cars were built through three different locations. This motivated Alfa to buy out Autodelta, if for no other reason than to streamline the process.",
+    "NON-OBVIOUS INSIGHT — (1) This car was “freshened” in 2019, which included a repaint to how it looked at Sebring in 1964 — with a hood of red that was inexplicably different from the red of the rest of the car. The car’s accumulated battle scars were retained, with hundreds of stone chip and sandblasting marks painstakingly covered prior to repainting, then revealed again. (2) Revs volunteer Bill Wuesthoff drove one of the three sister cars to this at the 1964 Sebring 12 Hours. It DNF’d after 70 laps."
+  ],
+  "dash_photos": [
+    "cars/alfa-romeo-gtz-1964/dash/20160618-141033999-ios.jpg",
+    "cars/alfa-romeo-gtz-1964/dash/alfa-gtz-engine-1024x683.jpg",
+    "cars/alfa-romeo-gtz-1964/dash/dashboard-controls-page-5.png",
+    "cars/alfa-romeo-gtz-1964/dash/hoods-off-training-6-15-revised-page-5.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/alfa-romeo-gtz-1964/photos/143dd85.jpg",
+    "cars/alfa-romeo-gtz-1964/photos/izqeki.jpg"
+  ],
+  "articles": [
+    {
+      "title": "ALFA GTZ 1964",
+      "category": "AdoptaCar",
+      "path": "cars/alfa-romeo-gtz-1964/articles/adoptacar/alfa-gtz-1964.pdf"
+    },
+    {
+      "title": "1964 Alfa Romeo GTZ Archaeological Restoration",
+      "category": "History",
+      "path": "cars/alfa-romeo-gtz-1964/articles/history/1964-alfa-romeo-gtz-archaeological-restoration.pdf"
+    },
+    {
+      "title": "Jim Kaser interview 1964 Sebring class win",
+      "category": "History",
+      "path": "cars/alfa-romeo-gtz-1964/articles/history/jim-kaser-interview-1964-sebring-class-win.pdf"
+    },
+    {
+      "title": "Ownership Trail AR TZ 64",
+      "category": "History",
+      "path": "cars/alfa-romeo-gtz-1964/articles/history/ownership-trail-ar-tz-64.pdf"
+    },
+    {
+      "title": "TZ condensed overview-www.alfa-models.com",
+      "category": "History",
+      "path": "cars/alfa-romeo-gtz-1964/articles/history/tz-condensed-overview-www-alfa-models-com.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_110",
+      "category": "Training Materials",
+      "path": "cars/alfa-romeo-gtz-1964/articles/training-materials/training-manual-may-2014-page-110.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1964-alfa-romeo-gtz/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103269"
+  }
+}

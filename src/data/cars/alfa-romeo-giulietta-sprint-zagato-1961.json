@@ -1,0 +1,34 @@
+{
+  "id": "150",
+  "slug": "alfa-romeo-giulietta-sprint-zagato-1961",
+  "title": "Alfa Romeo Giulietta Sprint Zagato 1961",
+  "make": "Alfa Romeo",
+  "model": "Giulietta Sprint Zagato",
+  "year": 1961,
+  "country": "Italy",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 45,
+  "descr": "Serial No. 10126-00069: Four-cylinder in-line engine, double overhead camshafts 1290 cc, 127 hp at 7400 rpm",
+  "thumbnail": "/thumbs/alfa-romeo-giulietta-sprint-zagato-1961.webp",
+  "facts": [
+    "HEADLINE — A car born from a crash.",
+    "FACTS — Sprint Zagatos dominated every race and hillclimb in which they were entered, winning the World Sports Car GT 1.3 liter Championship in 1962 and ’63. Despite being a low-production numbers sports racer, they were available from any Alfa Romeo agent.",
+    "STORIES — In 1956 the Leto Di Priolo brothers asked Zagato to create a new, ultra-lite body for the Giulietta Sprint Veloce they’d just crashed in the Mille Miglia. The resulting custom body was 320 lbs. lighter, and subsequent copies drew customers away from Alfa Romeo. So Alfa commissioned Zagato to create a production version.",
+    "DESIGN/AESTHETICS — Designed by Ercole Spada, the SZ’s hand-formed aluminum body wrapped around a chassis of thin steel rods. This coda tonda or “round tail” body shed weight by having a spartan interior, plastic side windows and no bumpers.",
+    "INSIGHT — This car was restored in 2006, and donated by Barron G. Collier II in 2023. While it does not have a race history, it’s a great example of bold Zagato styling at the height of sports car racing in the 60s."
+  ],
+  "dash_photos": [],
+  "gallery_photos": [],
+  "articles": [
+    {
+      "title": "2023 September 1961 Alfa Guilietta SZ Lanoway",
+      "category": "General",
+      "path": "cars/alfa-romeo-giulietta-sprint-zagato-1961/articles/general/2023-september-1961-alfa-guilietta-sz-lanoway.pdf"
+    }
+  ],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

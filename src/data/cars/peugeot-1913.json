@@ -1,0 +1,83 @@
+{
+  "id": "40",
+  "slug": "peugeot-1913",
+  "title": "Peugeot 1913",
+  "make": "Peugeot",
+  "model": "Type L3 Coupe de l'Auto Voiturette",
+  "year": 1913,
+  "country": "France",
+  "gallery": "Revs",
+  "station": 9,
+  "gallery_seq": 3,
+  "descr": "Four-cylinder in-line engine, double overhead camshafts, four valves per cylinder, 2980 cc (183 cubic inches), 90 hp at 2900 rpm.",
+  "thumbnail": "/thumbs/peugeot-1913.webp",
+  "facts": [
+    "HEADLINE — The forerunner of the modern engines we use today.",
+    "FACTS — This car won the  smaller Voiturette (“VWAH-ter-yet”) class of the 1913 French Grand Prix. (That same year, another Peugeot with the same engine design won the Indianapolis 500, by 13 minutes.) At the 1914 Indy 500, this car led 77 laps before finishing a close second to a Delage with an engine twice as large, and sporting a similar engine design. US reporters nicknamed this car “Le Bebe” (Baby) because of its size and light weight.",
+    "STORIES — Peugeot factory drivers Jules Goux (“SHEW-el Goo”), Georges Boillot (“SCHorge BWA-low”) and Paulo Zuccarelli, and draftsman Ernest Henry developed the first DOHC  architecture in 1912 as a secret project within Peugeot. The resulting engine was not immediately favored by Peugeot —  their own engineers called the skunkworks group “Les Charlatans” — and the company even had them vying with another outside design effort, headed by Ettore Bugatti. The Charlatans’ design won out, but even then Peugeot didn’t protect the rights to the design. As a result, the motor became the inspiration for new designs by many others, as seen elsewhere in the gallery.",
+    "DESIGN & AESTHETICS — The double overhead cam architecture “breathed” more efficiently, providing greater horsepower than competitor’s motors of larger size. The radical ideas by “Les Charlatans” included monoblock construction, four valves per cylinder, and pentroof cylinder chambers with central spark.",
+    "NON-OBVIOUS INSIGHT — (1) The manifolds and other elements of the motor are original — however the iron block is not. The original block had been cracked and poorly repaired at some point. After three years and some $50K spent in trying to save the original black, Revs had it scanned and a sand printed mold was made to create two new Iron blocks; one of them is in the car. (2) The size of this engine is nearly the same as the Model T, though this has four times the horsepower."
+  ],
+  "dash_photos": [
+    "cars/peugeot-1913/dash/20150425-133507763-ios.jpg",
+    "cars/peugeot-1913/dash/20150425-133514538-ios.jpg",
+    "cars/peugeot-1913/dash/20150425-133601746-ios.jpg",
+    "cars/peugeot-1913/dash/dashboard-controls-page-81.png",
+    "cars/peugeot-1913/dash/hoods-off-training-6-15-revised-page-15.jpeg",
+    "cars/peugeot-1913/dash/revs-open-hoods-bullet-points-page-27.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/peugeot-1913/photos/boillot-provence-1913.jpg",
+    "cars/peugeot-1913/photos/duray-indy-1914.jpg",
+    "cars/peugeot-1913/photos/goux-brooklands-1913-a.jpg",
+    "cars/peugeot-1913/photos/goux-brooklands-1913.jpg",
+    "cars/peugeot-1913/photos/p3123484.jpg",
+    "cars/peugeot-1913/photos/boillot-cda-1913.jpg"
+  ],
+  "articles": [
+    {
+      "title": "AAC_Peugeot 1913_Cooper_2015",
+      "category": "AdoptaCar",
+      "path": "cars/peugeot-1913/articles/adoptacar/aac-peugeot-1913-cooper-2015.pdf"
+    },
+    {
+      "title": "Carl Fisher war escape 8-13-1914",
+      "category": "History",
+      "path": "cars/peugeot-1913/articles/history/carl-fisher-war-escape-8-13-1914.pdf"
+    },
+    {
+      "title": "Coupe DE L-Auto  Road Race-1913",
+      "category": "History",
+      "path": "cars/peugeot-1913/articles/history/coupe-de-l-auto-road-race-1913.pdf"
+    },
+    {
+      "title": "The Grand Prix Peugeots-(The Classic Twin Cam Engine)",
+      "category": "History",
+      "path": "cars/peugeot-1913/articles/history/the-grand-prix-peugeots-the-classic-twin-cam-engine.pdf"
+    },
+    {
+      "title": "peugeot - 1913 Race History",
+      "category": "History",
+      "path": "cars/peugeot-1913/articles/history/peugeot-1913-race-history.pdf"
+    },
+    {
+      "title": "1913 Peugeot TC Nov 2015",
+      "category": "TappetClatter",
+      "path": "cars/peugeot-1913/articles/tappetclatter/1913-peugeot-tc-nov-2015.pdf"
+    },
+    {
+      "title": "PEUGEOT Coupe de l'Auto 1913 TC Jul 1997",
+      "category": "TappetClatter",
+      "path": "cars/peugeot-1913/articles/tappetclatter/peugeot-coupe-de-l-auto-1913-tc-jul-1997.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_119",
+      "category": "Training Material",
+      "path": "cars/peugeot-1913/articles/training-material/training-manual-may-2014-page-119.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1913-peugeot/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103279"
+  }
+}

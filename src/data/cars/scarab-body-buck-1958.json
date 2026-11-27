@@ -1,0 +1,29 @@
+{
+  "id": "122",
+  "slug": "scarab-body-buck-1958",
+  "title": "Scarab Body Buck 1958",
+  "make": "Scarab",
+  "model": "Body Buck",
+  "year": 1958,
+  "country": "USA",
+  "gallery": "Vitesse",
+  "station": 8,
+  "gallery_seq": 51,
+  "descr": "Laser cut Plywood sections of Cad drawing of the body shape desired",
+  "thumbnail": "/thumbs/scarab-body-buck-1958.webp",
+  "facts": [
+    "Since each Scarab was unique the Cad drawings were created using pictures of the car as well as physical measurements available",
+    "Original body not repairable after a vintage racing accident at Laguna Seca in August of 2010"
+  ],
+  "dash_photos": [],
+  "gallery_photos": [
+    "cars/scarab-body-buck-1958/photos/img-0058.jpg",
+    "cars/scarab-body-buck-1958/photos/img-0059.jpg",
+    "cars/scarab-body-buck-1958/photos/img-0060.jpg"
+  ],
+  "articles": [],
+  "links": {
+    "revs_website": "",
+    "visitor_app": ""
+  }
+}

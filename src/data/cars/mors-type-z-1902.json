@@ -1,0 +1,58 @@
+{
+  "id": "36",
+  "slug": "mors-type-z-1902",
+  "title": "Mors Type Z 1902",
+  "make": "Mors",
+  "model": "Type Z",
+  "year": 1902,
+  "country": "France",
+  "gallery": "Revs",
+  "station": 9,
+  "gallery_seq": 1,
+  "descr": "Serial No. Z30003: Four-cylinder engine, 9236cc (573 cubic inches), magneto ignition. 60 hp at 1400 rpm.",
+  "thumbnail": "/thumbs/mors-type-z-1902.webp",
+  "facts": [
+    "HEADLINE — A survivor from the earliest days of racing.",
+    "FACTS — This was a state-of-the-art racer, capable of 75 mph. In fact, a sister car set the land speed record in 1902, at 76.08 mph.",
+    "STORIES — The side-saddle riding mechanic was kept busy during race: hand-pressurizing the fuel tank, spray oiling the “splash lubrication” motor, and lubricating the chassis. With the engine’s “open” lubrication, oil was everywhere and helped to make the (rear-only) brakes basically useless.",
+    "DESIGN & AESTHETICS — The car has a frame and body made of wood, with ground clearance dictated in part by a large flywheel, and chain-drive. Dual chain drives driven by flex shafts running from a central differential. This was one of the earliest applications of pneumatic shock absorbers on all four wheels.",
+    "NON-OBVIOUS INSIGHT — The steering wheel features a kill-switch button to help slow the car in turns. The tube tires, of natural rubber, had cotton cord and were prone to failure (note rear tire debris-scrapers). The original pneumatic tires with pressures of 80-90 psi can’t be replicated today, so these are solid."
+  ],
+  "dash_photos": [
+    "cars/mors-type-z-1902/dash/dashboard-controls-page-74.png",
+    "cars/mors-type-z-1902/dash/mors-1902-type-z-engine-left-side-900x600.jpg",
+    "cars/mors-type-z-1902/dash/mors-1902-type-z-engine-right-side-220x220.jpg"
+  ],
+  "gallery_photos": [
+    "cars/mors-type-z-1902/photos/1902-mors-arrival.jpg",
+    "cars/mors-type-z-1902/photos/mors-18.jpg",
+    "cars/mors-type-z-1902/photos/mors-26.jpg",
+    "cars/mors-type-z-1902/photos/mors-29.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Mors Type Z 1902",
+      "category": "AdoptaCar",
+      "path": "cars/mors-type-z-1902/articles/adoptacar/mors-type-z-1902.pdf"
+    },
+    {
+      "title": "Ardennes 1902 - Mitch Sayers - proof",
+      "category": "History",
+      "path": "cars/mors-type-z-1902/articles/history/ardennes-1902-mitch-sayers-proof.pdf"
+    },
+    {
+      "title": "More on MORS",
+      "category": "TappetClatter",
+      "path": "cars/mors-type-z-1902/articles/tappetclatter/more-on-mors.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_117",
+      "category": "Training Material",
+      "path": "cars/mors-type-z-1902/articles/training-material/training-manual-may-2014-page-117.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1902-mors-type-z/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103277"
+  }
+}

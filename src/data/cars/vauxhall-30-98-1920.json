@@ -1,0 +1,48 @@
+{
+  "id": "32",
+  "slug": "vauxhall-30-98-1920",
+  "title": "Vauxhall 30-98 1920",
+  "make": "Vauxhall",
+  "model": " 30/98 Type E Velox",
+  "year": 1920,
+  "country": "Great Britain",
+  "gallery": "Vitesse",
+  "station": 5,
+  "gallery_seq": 6,
+  "descr": "Serial No. E311 Four-cylinder in-line side valve engine, 4526 cc, 90 hp at 2800 rpm.",
+  "thumbnail": "/thumbs/vauxhall-30-98-1920.webp",
+  "facts": [
+    "HEADLINE — A touring car from the company that created what’s considered to be the very first sports car (the 1910 Prince Henry).",
+    "FACTS — Model designation referred to “taxable” horsepower, derived from a formula of actual horsepower, piston bore and cylinder count.",
+    "STORIES — Despite early use of front-wheel (drum) brakes, the car was difficult to stop; helped give rise to the “downshift first, brake as a last resort” practice of driving in Britain.",
+    "DESIGN/AESTHETICS — A direct competitor with Bentley’s 3-Liter, and a popular gentleman’s hill-climb car once stripped of its unnecessary bits (windscreen, fenders, top…).",
+    "INSIGHT — Velox is Latin for “swift or fleet”, and by the time Miles Collier bought the car in 2000 as a bookend to Quicksilver, it had been actively enjoyed by several enthusiasts down through the years."
+  ],
+  "dash_photos": [
+    "cars/vauxhall-30-98-1920/dash/1920-vauxhall-hoods-up.png",
+    "cars/vauxhall-30-98-1920/dash/20150804-161150038-ios.jpg",
+    "cars/vauxhall-30-98-1920/dash/20150806-164711063-ios.jpg",
+    "cars/vauxhall-30-98-1920/dash/20150806-164831718-ios.jpg",
+    "cars/vauxhall-30-98-1920/dash/dashboard-controls-vaux1920.jpeg",
+    "cars/vauxhall-30-98-1920/dash/revs-open-hoods-bullet-points-page-17.jpeg"
+  ],
+  "gallery_photos": [
+    "cars/vauxhall-30-98-1920/photos/20151207-143605131-ios.jpg"
+  ],
+  "articles": [
+    {
+      "title": "Vauxhall (1920) 30-98 Profile #32",
+      "category": "History",
+      "path": "cars/vauxhall-30-98-1920/articles/history/vauxhall-1920-30-98-profile-32.pdf"
+    },
+    {
+      "title": "Training Manual (May 2014)_Page_57",
+      "category": "Training Material",
+      "path": "cars/vauxhall-30-98-1920/articles/training-material/training-manual-may-2014-page-57.jpeg"
+    }
+  ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/the-collection/1920-vauxhall/",
+    "visitor_app": "https://revs.stqry.app/3/list/10137/story/103316"
+  }
+}
