@@ -82,7 +82,7 @@ const openArticles = (car: CarRecord) => {
       <aside class="drw">
         <div class="dhead"><b>Reference & Tools</b><button @click="menuOpen=false">✕</button></div>
         <div v-if="!activeCat" class="dlist">
-          <button v-for="(_,c) in refCats" :key="c" @click="activeCat=c" class="dit">📁 {{ c }} ›</button>
+          <button v-for="(_,c) in refCats" :key="c" @click="activeCat=String(c)" class="dit">📁 {{ c }} ›</button>
           <hr/>
           <a v-for="l in extLinks" :key="l.label" :href="l.url" target="_blank" class="dit">🔗 {{ l.label }} ↗</a>
         </div>

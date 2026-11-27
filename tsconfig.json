@@ -1,1 +1,15 @@
-{"compilerOptions":{"target":"ES2020","module":"ESNext","lib":["ES2020","DOM"],"moduleResolution":"bundler","strict":true,"noEmit":true,"jsx":"preserve","resolveJsonModule":true},"include":["src/**/*.ts","src/**/*.vue"]}
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "types": ["vite/client"],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noEmit": true,
+    "jsx": "preserve",
+    "resolveJsonModule": true
+  },
+  "include": ["src/**/*.ts", "src/**/*.vue"]
+}
