@@ -3,6 +3,14 @@ import vue from '@vitejs/plugin-vue';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
+  build: {
+    rollupOptions: {
+      input: {
+        main: 'index.html',
+        admin: 'admin/index.html'
+      }
+    }
+  },
   plugins: [
     vue(),
     VitePWA({
