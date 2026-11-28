@@ -3,7 +3,7 @@ backend:
   name: github
   repo: wtnh/carpad-pwa
   branch: main
-  base_url: https://workers.dev
+  base_url: https://carpad-oauth.whit-turner.workers.dev
 
 media_folder: "public/thumbs"
 public_folder: "/thumbs"
