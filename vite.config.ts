@@ -19,6 +19,7 @@ export default defineConfig({
       manifest: { name: 'Revs CarPad', short_name: 'CarPad', theme_color: '#1a202c', display: 'standalone' },
       workbox: {
         globPatterns: ['**/*.{js,css,html,webp,json}'],
+        globIgnores: ['**/admin*'],
         maximumFileSizeToCacheInBytes: 5242880,
         navigateFallbackDenylist: [/^\/admin/]
       }
