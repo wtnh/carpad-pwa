@@ -72,6 +72,7 @@ const openArticles = (car: CarRecord) => {
 
 <template>
   <div class="shell">
+    <div class="top-wrap">
     <header class="bar">
       <button @click="menuOpen=!menuOpen;activeCat=null" class="mbtn">☰</button>
       <b>Revs CarPad ({{ list.length }})</b>
@@ -105,6 +106,7 @@ const openArticles = (car: CarRecord) => {
       <span class="st-lbl">Jump to Station <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="12" x2="20" y2="12"/><polyline points="14 6 20 12 14 18"/></svg></span>
       <button v-for="s in 11" :key="s" @click="jump(s)" class="st">{{ s===11?'SHOP':s }}</button>
     </nav>
+    </div>
     <main class="list">
       <article v-for="c in list" :key="c.slug" :id="`c-${c.slug}`" class="card" :class="{ open: open===c.slug }">
         <div class="row" @click="open=open===c.slug?null:c.slug">
@@ -173,9 +175,9 @@ const openArticles = (car: CarRecord) => {
 <style>
 *{box-sizing:border-box;margin:0;padding:0}body{font-family:sans-serif;background:#edf2f7;color:#1a202c}
 .shell{max-width:900px;margin:0 auto}.in{padding:6px 8px;border-radius:5px;border:none}
-.bar{position:sticky;top:0;z-index:20;background:#1a202c;color:#fff;padding:8px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.top-wrap{position:sticky;top:0;z-index:20;background:#1a202c}.bar{background:#1a202c;color:#fff;padding:max(8px,env(safe-area-inset-top)) 8px 8px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
 .mbtn{background:#2d3748;color:#fff;border:none;border-radius:5px;padding:6px 10px;font-size:1.1rem;cursor:pointer}
-.st-bar{position:sticky;top:46px;z-index:15;background:#2d3748;padding:6px 8px;display:flex;gap:5px;align-items:center;overflow-x:auto}.st-lbl{color:#e2e8f0;font-size:.82rem;font-weight:600;display:inline-flex;align-items:center;gap:4px;white-space:nowrap;margin-right:2px}
+.st-bar{background:#2d3748;padding:6px 8px;display:flex;gap:5px;align-items:center;overflow-x:auto;-webkit-overflow-scrolling:touch}.st-lbl{color:#e2e8f0;font-size:.82rem;font-weight:600;display:inline-flex;align-items:center;gap:4px;white-space:nowrap;margin-right:2px}
 .st{background:#4a5568;color:#fff;border:none;border-radius:4px;padding:5px 10px;font-size:.85rem;font-weight:600;cursor:pointer}
 .dbg{position:fixed;inset:0;background:#0009;z-index:40;display:flex}
 .drw{background:#fff;width:300px;max-width:85vw;height:100%;display:flex;flex-direction:column}
@@ -186,7 +188,7 @@ const openArticles = (car: CarRecord) => {
 .dbk{background:#edf2f7;border:none;padding:8px;border-radius:6px;font-weight:600;text-align:left;cursor:pointer}
 .dcat{font-weight:700;padding:6px 4px;color:#2b6cb0}
 .list{padding:8px;display:flex;flex-direction:column;gap:8px}
-.card{background:#fff;border-radius:8px;box-shadow:0 1px 3px #0002;scroll-margin-top:84px}
+.card{background:#fff;border-radius:8px;box-shadow:0 1px 3px #0002;scroll-margin-top:115px}
 .card.open{box-shadow:0 4px 12px #0002}.row{display:flex;align-items:center;gap:12px;padding:8px 10px;cursor:pointer}
 .th{width:105px;height:70px;object-fit:cover;border-radius:6px;background:#cbd5e0;flex-shrink:0}.info{flex:1}.ctry{display:block;color:#718096;margin-top:2px}
 .chev{width:38px;height:38px;border-radius:50%;background:#edf2f7;color:#2d3748;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:transform .22s,background .2s,color .2s}
@@ -201,7 +203,7 @@ const openArticles = (car: CarRecord) => {
 .ait{display:flex;justify-content:space-between;align-items:center;padding:12px;background:#fff;border:1px solid #e2e8f0;border-radius:6px;text-align:left;font-size:.95rem;color:#1a202c;cursor:pointer}
 .mod{position:fixed;inset:0;background:#000e;z-index:50;display:flex;align-items:center;justify-content:center;padding:6px}
 .mbox{background:#1a202c;color:#fff;width:100%;max-width:960px;border-radius:8px;display:flex;flex-direction:column;overflow:hidden}
-.mbox.full{height:94vh}.mhead{padding:10px 12px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #2d3748}
+.mbox.full{height:94vh;height:94dvh}.mhead{position:sticky;top:0;z-index:20;background:#1a202c;padding:max(10px,env(safe-area-inset-top)) 12px 10px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #2d3748}
 .hb{display:flex;gap:8px}.hb .bg{background:#3182ce}
 .mgrid{padding:12px;overflow-y:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
 .mgrid img{width:100%;border-radius:6px;cursor:zoom-in}
