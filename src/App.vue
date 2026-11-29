@@ -46,8 +46,13 @@ const step = (d: number) => {
   if (gal.value && zIdx.value !== null)
     zIdx.value = (zIdx.value + d + gal.value.u.length) % gal.value.u.length;
 };
-const showDoc = (t: string, p: string) =>
-  /\.(jpg|jpeg|png|webp|gif)$/i.test(p) ? showGal(t, [p]) : (doc.value = { t, u: `${R2}/${p}` });
+const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+const showDoc = (t: string, p: string) => {
+  if (/\.(jpg|jpeg|png|webp|gif)$/i.test(p)) { showGal(t, [p]); return; }
+  const url = `${R2}/${p}`;
+  if (isMobile) { window.open(url, "_blank", "noopener"); return; }
+  doc.value = { t, u: url };
+};
 
 const openArticles = (car: CarRecord) => {
   if (car.articles.length === 1) {
