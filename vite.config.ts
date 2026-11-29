@@ -6,20 +6,29 @@ export default defineConfig({
   build: {
     target: 'es2015',
     cssTarget: 'chrome61',
-    modulePreload: { polyfill: false },
+    modulePreload: false,
     rollupOptions: {
       input: {
         main: 'index.html',
         admin: 'admin/index.html'
+      },
+      output: {
+        inlineDynamicImports: false
       }
     }
   },
   plugins: [
     vue(),
     {
-      name: 'strip-crossorigin',
-      transformIndexHtml(html) {
-        return html.replace(/ crossorigin/g, '');
+      name: 'classic-script-fallback',
+      enforce: 'post',
+      generateBundle(_, bundle) {
+        const html = bundle['index.html'];
+        if (html && html.type === 'asset' && typeof html.source === 'string') {
+          html.source = html.source
+            .replace(/ crossorigin/g, '')
+            .replace(/<script type="module" src="([^"]+)"><\/script>/g, '<script defer src="$1"></script>');
+        }
       }
     },
     VitePWA({
