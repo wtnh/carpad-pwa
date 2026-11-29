@@ -69,7 +69,7 @@ const showDoc = async (t: string, p: string) => {
   await nextTick();
   try {
     const lib = await loadPdfJs();
-    const pdf = await lib.getDocument(url).promise;
+    const pdf = await lib.getDocument({ url, disableRange: true, disableStream: true }).promise;
     if (!doc.value || doc.value.u !== url || !pdfBox.value) return;
     pdfBox.value.innerHTML = '';
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
