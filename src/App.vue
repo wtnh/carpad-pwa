@@ -92,7 +92,7 @@ const showDoc = async (t: string, p: string) => {
 };
 
 const openArticles = (car: CarRecord) => {
-  if (car.articles.length === 1) { showDoc(car.articles.title, car.articles.path); return; }
+  if (car.articles.length === 1) { showDoc(car.articles[0].title, car.articles[0].path); return; }
   const groups: Record<string, CarArticle[]> = {};
   for (const a of car.articles) (groups[a.category || 'General'] ||= []).push(a);
   docList.value = { t: `${car.title} — Articles (${car.articles.length})`, groups };
