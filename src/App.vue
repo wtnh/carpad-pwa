@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, computed, nextTick } from 'vue';
+import { ref, computed } from 'vue';
 import type { CarRecord, CarArticle } from './types';
 import menuData from './data/menu.json';
 
@@ -11,8 +11,8 @@ const sort = ref('station-asc'), q = ref(''), open = ref<string|null>(null);
 const menuOpen = ref(false), activeCat = ref<string|null>(null);
 const gal = ref<{t:string,u:string[]}|null>(null), zIdx = ref<number|null>(null);
 const docList = ref<{t:string,groups:Record<string,CarArticle[]>}|null>(null);
-const doc = ref<{t:string,u:string,loading:boolean,err:string}|null>(null);
-const pdfBox = ref<HTMLElement|null>(null), pdfZoom = ref(1);
+const doc = ref<{t:string,u:string}|null>(null);
+const pdfZoom = ref(1);
 
 const refCats = Object.fromEntries((menuData.categories || []).map(c => [c.name, c.items]));
 const extLinks = menuData.external_links || [];
@@ -48,47 +48,15 @@ const step = (d: number) => {
     zIdx.value = (zIdx.value + d + gal.value.u.length) % gal.value.u.length;
 };
 
-let pdfLib: any = null;
-const loadPdfJs = () => pdfLib ? Promise.resolve(pdfLib) : new Promise((res, rej) => {
-  const s = document.createElement('script');
-  s.src = 'https://cloudflare.com';
-  s.onload = () => {
-    pdfLib = (window as any).pdfjsLib;
-    pdfLib.GlobalWorkerOptions.workerSrc = 'https://cloudflare.com';
-    res(pdfLib);
-  };
-  s.onerror = rej;
-  document.head.appendChild(s);
-});
-
-const showDoc = async (t: string, p: string) => {
+const isAndroid = /Android/i.test(navigator.userAgent);
+const showDoc = (t: string, p: string) => {
   if (/\.(jpg|jpeg|png|webp|gif)$/i.test(p)) { showGal(t, [p]); return; }
   const url = `${R2}/${p}`;
   pdfZoom.value = 1;
-  doc.value = { t, u: url, loading: true, err: '' };
-  await nextTick();
-  try {
-    const lib = await loadPdfJs();
-    const pdf = await lib.getDocument({ url, disableRange: true, disableStream: true }).promise;
-    if (!doc.value || doc.value.u !== url || !pdfBox.value) return;
-    pdfBox.value.innerHTML = '';
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    const boxW = Math.min(pdfBox.value.clientWidth - 16, 860);
-    for (let n = 1; n <= pdf.numPages; n++) {
-      const page = await pdf.getPage(n);
-      const vp0 = page.getViewport({ scale: 1 });
-      const scale = (boxW / vp0.width) * dpr;
-      const vp = page.getViewport({ scale });
-      const canvas = document.createElement('canvas');
-      canvas.width = vp.width; canvas.height = vp.height;
-      canvas.style.width = `${boxW}px`; canvas.style.height = `${(vp.height / vp.width) * boxW}px`;
-      pdfBox.value.appendChild(canvas);
-      await page.render({ canvasContext: canvas.getContext('2d')!, viewport: vp }).promise;
-    }
-    if (doc.value) doc.value.loading = false;
-  } catch (e: any) {
-    if (doc.value) { doc.value.loading = false; doc.value.err = e?.message || 'Unable to render PDF'; }
-  }
+  doc.value = {
+    t,
+    u: isAndroid ? `https://google.com{encodeURIComponent(url)}` : url
+  };
 };
 
 const openArticles = (car: CarRecord) => {
@@ -98,6 +66,7 @@ const openArticles = (car: CarRecord) => {
   docList.value = { t: `${car.title} — Articles (${car.articles.length})`, groups };
 };
 </script>
+
 <template>
   <div class="shell">
     <div class="top-wrap">
@@ -203,9 +172,7 @@ const openArticles = (car: CarRecord) => {
           </div>
         </div>
         <div class="dscroll">
-          <div v-if="doc.loading" class="pmsg">Loading PDF...</div>
-          <div v-if="doc.err" class="pmsg">{{ doc.err }} — <a :href="doc.u" target="_blank" style="color:#63b3ed">Open Direct ↗</a></div>
-          <div ref="pdfBox" class="pcanv" :style="{ zoom: pdfZoom }"></div>
+          <iframe :src="doc.u" class="dframe" :style="{ width: `${100/pdfZoom}%`, height: `${100/pdfZoom}%`, transform: `scale(${pdfZoom})`, transformOrigin: '0 0' }"></iframe>
         </div>
       </div>
     </div>
@@ -252,7 +219,6 @@ const openArticles = (car: CarRecord) => {
 .mgrid img{width:100%;border-radius:6px;cursor:zoom-in}.zv{position:relative;flex:1;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#000}
 .zs{width:100%;height:100%;overflow:auto;display:flex;align-items:center;justify-content:center;touch-action:pinch-zoom pan-x pan-y}.zi{max-width:100%;max-height:100%;object-fit:contain}
 .nb{position:absolute;top:50%;transform:translateY(-50%);background:#000a;color:#fff;border:1px solid #fff4;border-radius:50%;width:44px;height:44px;font-size:1.8rem;cursor:pointer;z-index:10}.nb.l{left:10px}.nb.r{right:10px}
-.dscroll{flex:1;width:100%;overflow:auto;-webkit-overflow-scrolling:touch;background:#2d3748;touch-action:pan-x pan-y pinch-zoom}
-.pcanv{display:flex;flex-direction:column;align-items:center;gap:10px;padding:10px}.pcanv canvas{background:#fff;box-shadow:0 2px 8px #0006;display:block}
-.pmsg{padding:24px;text-align:center;color:#e2e8f0;font-weight:600}
+.dscroll{flex:1;width:100%;overflow:auto;-webkit-overflow-scrolling:touch;background:#fff}
+.dframe{width:100%;height:100%;border:none;background:#fff;display:block}
 </style>
