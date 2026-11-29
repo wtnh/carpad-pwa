@@ -4,8 +4,9 @@ import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
   build: {
-    target: 'chrome80',
-    cssTarget: 'chrome80',
+    target: 'es2015',
+    cssTarget: 'chrome61',
+    modulePreload: { polyfill: false },
     rollupOptions: {
       input: {
         main: 'index.html',
@@ -15,6 +16,12 @@ export default defineConfig({
   },
   plugins: [
     vue(),
+    {
+      name: 'strip-crossorigin',
+      transformIndexHtml(html) {
+        return html.replace(/ crossorigin/g, '');
+      }
+    },
     VitePWA({
       registerType: 'autoUpdate',
       injectRegister: 'script',
