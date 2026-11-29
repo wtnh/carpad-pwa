@@ -52,11 +52,9 @@ const isAndroid = /Android/i.test(navigator.userAgent);
 const showDoc = (t: string, p: string) => {
   if (/\.(jpg|jpeg|png|webp|gif)$/i.test(p)) { showGal(t, [p]); return; }
   const url = `${R2}/${p}`;
+  if (isAndroid) { window.open(url, "_blank", "noopener"); return; }
   pdfZoom.value = 1;
-  doc.value = {
-    t,
-    u: isAndroid ? `https://google.com{encodeURIComponent(url)}` : url
-  };
+  doc.value = { t, u: url };
 };
 
 const openArticles = (car: CarRecord) => {
