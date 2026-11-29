@@ -201,9 +201,9 @@ const openArticles = (car: CarRecord) => {
 .alist{padding:12px;overflow-y:auto;max-height:75vh;display:flex;flex-direction:column;gap:12px;background:#f7fafc;color:#1a202c}
 .agrp{display:flex;flex-direction:column;gap:6px}.acat{font-size:.8rem;font-weight:700;text-transform:uppercase;color:#4a5568;letter-spacing:.04em}
 .ait{display:flex;justify-content:space-between;align-items:center;padding:12px;background:#fff;border:1px solid #e2e8f0;border-radius:6px;text-align:left;font-size:.95rem;color:#1a202c;cursor:pointer}
-.mod{position:fixed;inset:0;background:#000e;z-index:50;display:flex;align-items:center;justify-content:center;padding:6px}
+.mod{position:fixed;inset:0;background:#000e;z-index:50;display:flex;align-items:center;justify-content:center;padding:0;touch-action:none}
 .mbox{background:#1a202c;color:#fff;width:100%;max-width:960px;border-radius:8px;display:flex;flex-direction:column;overflow:hidden}
-.mbox.full{height:94vh;height:94dvh}.mhead{position:sticky;top:0;z-index:20;background:#1a202c;padding:max(10px,env(safe-area-inset-top)) 12px 10px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #2d3748}
+.mbox.full{height:100vh;height:100dvh;max-width:100%;border-radius:0}.mhead{position:sticky;top:0;z-index:20;background:#1a202c;padding:max(10px,env(safe-area-inset-top)) 12px 10px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #2d3748}
 .hb{display:flex;gap:8px}.hb .bg{background:#3182ce}
 .mgrid{padding:12px;overflow-y:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
 .mgrid img{width:100%;border-radius:6px;cursor:zoom-in}
@@ -211,5 +211,5 @@ const openArticles = (car: CarRecord) => {
 .zs{width:100%;height:100%;overflow:auto;display:flex;align-items:center;justify-content:center;touch-action:pinch-zoom pan-x pan-y}
 .zi{max-width:100%;max-height:100%;object-fit:contain}
 .nb{position:absolute;top:50%;transform:translateY(-50%);background:#000a;color:#fff;border:1px solid #fff4;border-radius:50%;width:44px;height:44px;font-size:1.8rem;cursor:pointer;z-index:10}
-.nb.l{left:10px}.nb.r{right:10px}.dframe{flex:1;width:100%;border:none;background:#fff}
+.nb.l{left:10px}.nb.r{right:10px}.dframe{flex:1;width:100%;height:100%;border:none;background:#fff;touch-action:pan-x pan-y pinch-zoom}
 </style>
