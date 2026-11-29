@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, computed } from 'vue';
+import { ref, computed, onMounted, onUnmounted } from 'vue';
 import type { CarRecord, CarArticle } from './types';
 import menuData from './data/menu.json';
 
@@ -12,6 +12,11 @@ const menuOpen = ref(false), activeCat = ref<string|null>(null);
 const gal = ref<{t:string,u:string[]}|null>(null), zIdx = ref<number|null>(null);
 const docList = ref<{t:string,groups:Record<string,CarArticle[]>}|null>(null);
 const doc = ref<{t:string,u:string}|null>(null);
+const pdfZoom = ref(1);
+const vvTop = ref(0);
+const syncVV = () => { vvTop.value = window.visualViewport ? window.visualViewport.offsetTop : 0; };
+onMounted(() => { window.visualViewport?.addEventListener("scroll", syncVV); window.visualViewport?.addEventListener("resize", syncVV); });
+onUnmounted(() => { window.visualViewport?.removeEventListener("scroll", syncVV); window.visualViewport?.removeEventListener("resize", syncVV); });
 
 const refCats = Object.fromEntries((menuData.categories || []).map(c => [c.name, c.items]));
 const extLinks = menuData.external_links || [];
@@ -50,6 +55,7 @@ const isAndroid = /Android/i.test(navigator.userAgent);
 const showDoc = (t: string, p: string) => {
   if (/\.(jpg|jpeg|png|webp|gif)$/i.test(p)) { showGal(t, [p]); return; }
   const url = `${R2}/${p}`;
+  pdfZoom.value = 1;
   doc.value = {
     t,
     u: isAndroid ? `https://google.com{encodeURIComponent(url)}` : url
@@ -166,8 +172,18 @@ const openArticles = (car: CarRecord) => {
     </div>
     <div v-if="doc" class="mod" @click.self="doc=null">
       <div class="mbox full">
-        <div class="mhead"><b>{{ doc.t }}</b><button @click="doc=null">✕ Close</button></div>
-        <iframe :src="doc.u" class="dframe"></iframe>
+        <div class="mhead" :style="{ transform: `translateY(${vvTop}px)` }">
+          <b class="mtitle">{{ doc.t }}</b>
+          <div class="hb">
+            <button @click="pdfZoom=Math.max(0.75,+(pdfZoom-0.25).toFixed(2))" class="zb">−</button>
+            <button @click="pdfZoom=1" class="zb">{{ Math.round(pdfZoom*100) }}%</button>
+            <button @click="pdfZoom=Math.min(3,+(pdfZoom+0.25).toFixed(2))" class="zb">+</button>
+            <button @click="doc=null">✕ Close</button>
+          </div>
+        </div>
+        <div class="dscroll">
+          <iframe :src="doc.u" class="dframe" :style="{ width: `${100/pdfZoom}%`, height: `${100/pdfZoom}%`, transform: `scale(${pdfZoom})`, transformOrigin: '0 0' }"></iframe>
+        </div>
       </div>
     </div>
   </div>
@@ -204,12 +220,12 @@ const openArticles = (car: CarRecord) => {
 .mod{position:fixed;inset:0;background:#000e;z-index:50;display:flex;align-items:center;justify-content:center;padding:0;touch-action:none}
 .mbox{background:#1a202c;color:#fff;width:100%;max-width:960px;border-radius:8px;display:flex;flex-direction:column;overflow:hidden}
 .mbox.full{height:100vh;height:100dvh;max-width:100%;border-radius:0}.mhead{position:sticky;top:0;z-index:20;background:#1a202c;padding:max(10px,env(safe-area-inset-top)) 12px 10px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #2d3748}
-.hb{display:flex;gap:8px}.hb .bg{background:#3182ce}
+.mtitle{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-right:8px;font-size:.9rem}.hb{display:flex;gap:6px;flex-shrink:0}.hb .bg{background:#3182ce}.hb .zb{background:#4a5568;padding:6px 10px}
 .mgrid{padding:12px;overflow-y:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
 .mgrid img{width:100%;border-radius:6px;cursor:zoom-in}
 .zv{position:relative;flex:1;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#000}
 .zs{width:100%;height:100%;overflow:auto;display:flex;align-items:center;justify-content:center;touch-action:pinch-zoom pan-x pan-y}
 .zi{max-width:100%;max-height:100%;object-fit:contain}
 .nb{position:absolute;top:50%;transform:translateY(-50%);background:#000a;color:#fff;border:1px solid #fff4;border-radius:50%;width:44px;height:44px;font-size:1.8rem;cursor:pointer;z-index:10}
-.nb.l{left:10px}.nb.r{right:10px}.dframe{flex:1;width:100%;height:100%;border:none;background:#fff;touch-action:pan-x pan-y pinch-zoom}
+.nb.l{left:10px}.nb.r{right:10px}.dscroll{flex:1;width:100%;overflow:auto;-webkit-overflow-scrolling:touch;background:#fff}.dframe{width:100%;height:100%;border:none;background:#fff;display:block}
 </style>
