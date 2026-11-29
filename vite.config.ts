@@ -4,6 +4,8 @@ import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
   build: {
+    target: ['es2019', 'chrome87'],
+    cssTarget: 'chrome87',
     rollupOptions: {
       input: {
         main: 'index.html',
