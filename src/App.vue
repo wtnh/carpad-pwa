@@ -13,8 +13,11 @@ const gal = ref<{t:string,u:string[]}|null>(null), zIdx = ref<number|null>(null)
 const docList = ref<{t:string,groups:Record<string,CarArticle[]>}|null>(null);
 const doc = ref<{t:string,u:string}|null>(null);
 const pdfZoom = ref(1);
-const vvTop = ref(0);
-const syncVV = () => { vvTop.value = window.visualViewport ? window.visualViewport.offsetTop : 0; };
+const vv = ref({ x: 0, y: 0, s: 1 });
+const syncVV = () => {
+  const v = window.visualViewport;
+  vv.value = v ? { x: v.offsetLeft, y: v.offsetTop, s: v.scale } : { x: 0, y: 0, s: 1 };
+};
 onMounted(() => { window.visualViewport?.addEventListener("scroll", syncVV); window.visualViewport?.addEventListener("resize", syncVV); });
 onUnmounted(() => { window.visualViewport?.removeEventListener("scroll", syncVV); window.visualViewport?.removeEventListener("resize", syncVV); });
 
@@ -172,7 +175,7 @@ const openArticles = (car: CarRecord) => {
     </div>
     <div v-if="doc" class="mod" @click.self="doc=null">
       <div class="mbox full">
-        <div class="mhead" :style="{ transform: `translateY(${vvTop}px)` }">
+        <div class="mhead" :style="vv.s > 1.01 ? { position: 'fixed', top: 0, left: 0, width: `${vv.s * 100}%`, transform: `translate(${vv.x}px, ${vv.y}px) scale(${1 / vv.s})`, transformOrigin: '0 0' } : {}">
           <b class="mtitle">{{ doc.t }}</b>
           <div class="hb">
             <button @click="pdfZoom=Math.max(0.75,+(pdfZoom-0.25).toFixed(2))" class="zb">−</button>
