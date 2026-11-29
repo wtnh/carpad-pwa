@@ -6,11 +6,11 @@
     <title>Revs CarPad</title>
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app"><p style="padding:20px;font-family:sans-serif;color:#4a5568;">Loading Revs CarPad...</p></div>
     <script>
-      window.addEventListener('error', function(e) {
-        document.body.innerHTML = '<pre style="padding:16px;color:#b91c1c;white-space:pre-wrap;font-size:14px;">JS Error: ' + (e.message || e) + '</pre>';
-      });
+      window.onerror = function(msg, url, line) {
+        document.body.innerHTML = '<pre style="padding:16px;color:#b91c1c;white-space:pre-wrap;font-size:14px;">Error: ' + msg + ' (Line ' + line + ')</pre>';
+      };
     </script>
     <script type="module" src="/src/main.ts"></script>
   </body>
