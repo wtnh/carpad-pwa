@@ -9,6 +9,7 @@ export default {
 
     const cookie = request.headers.get("Cookie") || "";
     const hasCookie = cookie.includes("carpad_auth=" + token);
+    const cookieHeader = "carpad_auth=" + token + "; Path=/; Max-Age=34560000; HttpOnly; Secure; SameSite=Lax";
 
     if (url.searchParams.get("key") === token) {
       url.searchParams.delete("key");
@@ -16,7 +17,7 @@ export default {
         status: 302,
         headers: {
           Location: url.toString(),
-          "Set-Cookie": "carpad_auth=" + token + "; Path=/; Max-Age=31536000; HttpOnly; Secure; SameSite=Lax",
+          "Set-Cookie": cookieHeader,
         },
       });
     }
@@ -34,6 +35,9 @@ export default {
     const res = await env.ASSETS.fetch(request);
     const headers = new Headers(res.headers);
     headers.set("X-Robots-Tag", "noindex, nofollow");
+    if (hasCookie) {
+      headers.append("Set-Cookie", cookieHeader);
+    }
     return new Response(res.body, { status: res.status, headers });
   },
 };
