@@ -22,7 +22,7 @@ export default {
       });
     }
 
-    if (!hasCookie && !url.pathname.startsWith("/admin")) {
+    if (!hasCookie && !url.pathname.startsWith("/admin") && !url.pathname.startsWith("/thumbs/")) {
       return new Response("Access restricted. Please open CarPad using your volunteer invite link.", {
         status: 403,
         headers: {
