@@ -105,7 +105,7 @@ const openArticles = (car: CarRecord) => {
     <main class="list">
       <article v-for="c in list" :key="c.slug" :id="`c-${c.slug}`" class="card" :class="{ open: open===c.slug }">
         <div class="row" @click="open=open===c.slug?null:c.slug">
-          <img :src="c.thumbnail" class="th"/>
+          <img :src="c.thumbnail?.replace(/^\//, '')" class="th"/>
           <div class="info">
             <h3>{{ c.title }}</h3>
             <small>{{ c.station===11?'SHOP':`Station ${c.station}` }}<span v-if="c.gallery"> • {{ c.gallery }}</span></small>
