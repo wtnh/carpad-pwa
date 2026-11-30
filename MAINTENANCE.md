@@ -1,9 +1,9 @@
 # Revs CarPad — System Architecture & Handoff Guide
 
 ## 1. Live URLs
-- **Public App (Invite Link):** `https://workers.dev<ACCESS_TOKEN>`
+- **Public App (Invite Link):** https://carpad-pwa.revscarpad.workers.dev/?key=REVS-CARPAD-2027
   *(Opening once with `?key=` sets a 400-day sliding cookie; subsequent visits do not need `?key=`.)*
-- **Web Content Editor (Decap CMS):** `https://workers.dev`
+- **Web Content Editor (Decap CMS):** https://carpad-pwa.revscarpad.workers.dev/admin/#/collections/cars
   *(Log in with GitHub. Any collaborator added to `wtnh/carpad-pwa` on GitHub can edit cars and menus.)*
 
 ## 2. Where Everything Lives (All Free Tier)
