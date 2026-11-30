@@ -1,0 +1,39 @@
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    const token = env.ACCESS_TOKEN;
+
+    if (!token) {
+      return env.ASSETS.fetch(request);
+    }
+
+    const cookie = request.headers.get("Cookie") || "";
+    const hasCookie = cookie.includes("carpad_auth=" + token);
+
+    if (url.searchParams.get("key") === token) {
+      url.searchParams.delete("key");
+      return new Response(null, {
+        status: 302,
+        headers: {
+          Location: url.toString(),
+          "Set-Cookie": "carpad_auth=" + token + "; Path=/; Max-Age=31536000; HttpOnly; Secure; SameSite=Lax",
+        },
+      });
+    }
+
+    if (!hasCookie && !url.pathname.startsWith("/admin")) {
+      return new Response("Access restricted. Please open CarPad using your volunteer invite link.", {
+        status: 403,
+        headers: {
+          "Content-Type": "text/plain; charset=utf-8",
+          "X-Robots-Tag": "noindex, nofollow",
+        },
+      });
+    }
+
+    const res = await env.ASSETS.fetch(request);
+    const headers = new Headers(res.headers);
+    headers.set("X-Robots-Tag", "noindex, nofollow");
+    return new Response(res.body, { status: res.status, headers });
+  },
+};
