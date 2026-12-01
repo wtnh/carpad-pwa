@@ -1,16 +1,14 @@
 {
-  "id": "150",
-  "slug": "velocipede-1869",
   "title": "Velocipede 1869",
   "make": "Velocipede",
   "model": "",
   "year": null,
   "country": "",
+  "station": 3,
+  "gallery_seq": 1,
   "gallery": "",
-  "station": 11,
-  "gallery_seq": 999,
-  "descr": "",
   "thumbnail": "/thumbs/velocipede-1869.webp",
+  "descr": "",
   "facts": [
     "{",
     "Direct pedal drive on front wheel, twist grip rear wheel brake.",
@@ -22,11 +20,11 @@
     "Nicknamed the Bone Shaker from its harsh ride (see iron-shod wheels).",
     "}"
   ],
-  "dash_photos": [],
   "gallery_photos": [
     "cars/velocipede-1869/photos/pierre-lallemant-1870.jpg",
     "cars/velocipede-1869/photos/velociped.png"
   ],
+  "dash_photos": [],
   "articles": [
     {
       "title": "Training Manual (May 2014)_Page_33",
@@ -37,5 +35,7 @@
   "links": {
     "revs_website": "",
     "visitor_app": ""
-  }
+  },
+  "slug": "velocipede-1869",
+  "id": "150"
 }
