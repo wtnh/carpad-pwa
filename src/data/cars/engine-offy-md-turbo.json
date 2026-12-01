@@ -1,32 +1,30 @@
 {
-  "id": "61",
-  "slug": "engine-offy-md-turbo",
   "title": "Engine Offy-MD Turbo",
   "make": "Engine",
   "model": "",
   "year": null,
   "country": "",
-  "gallery": "",
   "station": 11,
   "gallery_seq": 999,
-  "descr": "",
+  "gallery": "",
   "thumbnail": "/thumbs/engine-offy-md-turbo.webp",
+  "descr": "",
   "facts": [
-    "{",
     "Offenhauser/Meyer-Drake Indy Turbo 1959",
     "In-line 4 Cyl Twin Overhead Cam 180 cu.in.",
     "Test Mule engine used during the development of the Scarab F1 engine by Meyer Drake.",
     "Later became development engine for Offy loyalists turbo testing for Indy.",
-    "Developed 1200 hp in testing and led to resurgence of Offy engines from 1972 to 1976 at Indy.",
-    "}"
+    "Developed 1200 hp in testing and led to resurgence of Offy engines from 1972 to 1976 at Indy."
   ],
+  "gallery_photos": [],
   "dash_photos": [
     "cars/engine-offy-md-turbo/dash/1959-m-d-indy-turbo-page-21.jpeg"
   ],
-  "gallery_photos": [],
   "articles": [],
   "links": {
     "revs_website": "",
     "visitor_app": ""
-  }
+  },
+  "slug": "engine-offy-md-turbo",
+  "id": "61"
 }
