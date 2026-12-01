@@ -36,17 +36,16 @@ function CarPreview({ entry, getAsset }: any) {
     if (!file) return;
     const token = getGithubToken();
     if (!token) { setUpStatus("Error: Please log in to Decap CMS first."); return; }
-    const cleanName = file.name.trim().replace(/\s+/g, "-");
+    const cleanName = file.name.trim().normalize("NFKD").replace(/[^a-zA-Z0-9._-]+/g, "-").replace(/-+/g, "-");
     const targetPath = `${folder}/${cleanName}`;
     setUpStatus(`Uploading ${cleanName}...`);
     setUploadedPath("");
     try {
-      const res = await fetch(`${OAUTH_URL}/upload`, {
+      const res = await fetch(`${OAUTH_URL}/upload?path=${encodeURIComponent(targetPath)}`, {
         method: "POST",
         headers: {
           Authorization: `Bearer ${token}`,
           "Content-Type": file.type || "application/octet-stream",
-          "X-Upload-Path": targetPath,
         },
         body: file,
       });
