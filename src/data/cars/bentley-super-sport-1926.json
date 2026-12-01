@@ -1,16 +1,14 @@
 {
-  "id": "47",
-  "slug": "bentley-super-sport-1926",
   "title": "Bentley Super Sport 1926",
   "make": "Bentley",
   "model": "Super Sport",
   "year": 1926,
   "country": "Great Britain",
-  "gallery": "Vitesse",
   "station": 6,
   "gallery_seq": 13,
+  "gallery": "Vitesse",
+  "thumbnail": "/thumbs/bentlyss.webp",
   "descr": "Serial No. NR 516: Four-cylinder in-line engine, single overhead camshaft, four valves per cylinder, 2996 cc, 80-82 hp at 3500 rpm.",
-  "thumbnail": "/thumbs/bentley-super-sport-1926.webp",
   "facts": [
     "HEADLINE — A “Baby Bentley” racer for upper-crust privateer drivers.",
     "FACTS — A true 100 mph-capable car, one of 18 factory cars built on shorter 9-foot chassis.",
@@ -18,13 +16,13 @@
     "DESIGN/AESTHETICS - This Surbico (Surbiton Coach & Motor Works) body is a nautically-inspired  design, from its rounded front radiator, marine wind screen, and wood boat-tail rear to wind-swept fenders.",
     "INSIGHT - W.O. Bentley was steeped in locomotive and aviation design, and his powerful and dependable engines reflected this."
   ],
-  "dash_photos": [
-    "cars/bentley-super-sport-1926/dash/bentley-3-liter-dash.jpg",
-    "cars/bentley-super-sport-1926/dash/bentley-super-sport-engine-900x600-1.jpg"
-  ],
   "gallery_photos": [
     "cars/bentley-super-sport-1926/photos/bowers-pic-3308-high-resolution-hayes.jpg",
     "cars/bentley-super-sport-1926/photos/surbico-ad.jpg"
+  ],
+  "dash_photos": [
+    "cars/bentley-super-sport-1926/dash/bentley-3-liter-dash.jpg",
+    "cars/bentley-super-sport-1926/dash/bentley-super-sport-engine-900x600-1.jpg"
   ],
   "articles": [
     {
@@ -41,5 +39,7 @@
   "links": {
     "revs_website": "https://revsinstitute.org/the-collection/1926-bentley-super-sport/",
     "visitor_app": ""
-  }
+  },
+  "slug": "bentley-super-sport-1926",
+  "id": "47"
 }
