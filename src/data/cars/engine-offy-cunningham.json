@@ -1,31 +1,29 @@
 {
-  "id": "60",
-  "slug": "engine-offy-cunningham",
   "title": "Engine Offy Cunningham",
   "make": "Engine",
   "model": "",
   "year": null,
   "country": "",
+  "station": 8,
+  "gallery_seq": 3,
   "gallery": "",
-  "station": 11,
-  "gallery_seq": 999,
-  "descr": "",
   "thumbnail": "/thumbs/engine-offy-cunningham.webp",
+  "descr": "",
   "facts": [
-    "{",
     "Offenhauser C6R Racing Engine 1955",
     "Straight 4 Cyl Twin Overhead Cam 180 cu.in.",
     "Engine destroked to 180 cu.in. converted to pump gas generator and starter added for LeMans.",
-    "Engine unfortunately burned a valve after 19 hr due to insufficient cooling vs Alcohol fuel used at Indy.",
-    "}"
+    "Engine unfortunately burned a valve after 19 hr due to insufficient cooling vs Alcohol fuel used at Indy."
   ],
+  "gallery_photos": [],
   "dash_photos": [
     "cars/engine-offy-cunningham/dash/engines-pages-page-11.jpeg"
   ],
-  "gallery_photos": [],
   "articles": [],
   "links": {
     "revs_website": "",
     "visitor_app": ""
-  }
+  },
+  "slug": "engine-offy-cunningham",
+  "id": "60"
 }
