@@ -2,6 +2,21 @@ import React, { useState } from 'react';
 import CMS from 'decap-cms-app';
 
 const h = React.createElement;
+const OAUTH_URL = "https://workers.dev";
+
+function getGithubToken(): string {
+  try {
+    const raw = localStorage.getItem("netlify-cms-user") || localStorage.getItem("decap-cms-user");
+    return raw ? JSON.parse(raw).token || "" : "";
+  } catch { return ""; }
+}
+
+function getCarFolder(d: any, slug: string): string {
+  const sample = (d.gallery_photos?.[0] || d.dash_photos?.[0] || d.articles?.[0]?.path || "");
+  if (sample.includes("/")) return sample.slice(0, sample.lastIndexOf("/"));
+  return `cars/${slug || "uploads"}`;
+}
+
 const R2 = (import.meta as any).env?.VITE_R2_URL || '';
 
 function CarPreview({ entry, getAsset }: any) {
@@ -9,8 +24,41 @@ function CarPreview({ entry, getAsset }: any) {
   const [zoom, setZoom] = useState<string | null>(null);
   const [artList, setArtList] = useState<Record<string, any[]> | null>(null);
   const [doc, setDoc] = useState<{ t: string; u: string } | null>(null);
+  const [upStatus, setUpStatus] = useState<string>("");
+  const [uploadedPath, setUploadedPath] = useState<string>("");
 
   const d = entry.get('data').toJS();
+  const slug = entry.get('slug') || "uploads";
+  const folder = getCarFolder(d, slug);
+
+  const handleR2Upload = async (e: any) => {
+    const file: File | undefined = e.target?.files?.[0];
+    if (!file) return;
+    const token = getGithubToken();
+    if (!token) { setUpStatus("Error: Please log in to Decap CMS first."); return; }
+    const cleanName = file.name.trim().replace(/\s+/g, "-");
+    const targetPath = `${folder}/${cleanName}`;
+    setUpStatus(`Uploading ${cleanName}...`);
+    setUploadedPath("");
+    try {
+      const res = await fetch(`${OAUTH_URL}/upload`, {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${token}`,
+          "Content-Type": file.type || "application/octet-stream",
+          "X-Upload-Path": targetPath,
+        },
+        body: file,
+      });
+      if (!res.ok) throw new Error(await res.text());
+      setUpStatus("Uploaded! Copy path & paste into list:");
+      setUploadedPath(targetPath);
+    } catch (err: any) {
+      setUpStatus(`Upload failed: ${err.message || err}`);
+    } finally {
+      e.target.value = "";
+    }
+  };
   const facts: string[] = d.facts || [];
   const photos: string[] = d.gallery_photos || [];
   const dash: string[] = d.dash_photos || [];
@@ -33,7 +81,26 @@ function CarPreview({ entry, getAsset }: any) {
     setArtList(groups);
   };
 
-  return h('div', { className: 'card' },
+  return h('div', null,
+    h('div', { className: 'r2bar' },
+      h('div', { className: 'r2top' },
+        h('span', null, `R2 Folder: ${folder}/`),
+        h('label', { className: 'r2btn' },
+          "⬆ Upload Photo / PDF to R2",
+          h('input', { type: 'file', accept: ".jpg,.jpeg,.png,.webp,.pdf", style: { display: "none" }, onChange: handleR2Upload })
+        )
+      ),
+      upStatus ? h('div', { className: 'r2msg' },
+        h('span', null, upStatus),
+        uploadedPath ? h('code', { className: 'r2code' }, uploadedPath) : null,
+        uploadedPath ? h('button', {
+          type: 'button',
+          className: 'r2copy',
+          onClick: () => { navigator.clipboard?.writeText(uploadedPath); setUpStatus("Copied to clipboard!"); }
+        }, "Copy Path") : null
+      ) : null
+    ),
+    h('div', { className: 'card' },
     h('div', { className: 'row' },
       thumb ? h('img', { src: thumb, className: 'th' }) : null,
       h('div', { className: 'info' },
@@ -73,6 +140,7 @@ function CarPreview({ entry, getAsset }: any) {
         h('iframe', { src: doc.u, className: 'pframe' })
       ) : null
     )
+  )
   );
 }
 CMS.registerPreviewStyle(`
@@ -82,6 +150,12 @@ CMS.registerPreviewStyle(`
   .dit { display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; background: #f7fafc; border: 1px solid #e2e8f0; border-radius: 6px; text-align: left; text-decoration: none; color: #1a202c; font-size: 0.9rem; cursor: pointer; }
   .dbk { background: #edf2f7; border: none; padding: 8px 10px; border-radius: 6px; font-weight: 600; text-align: left; cursor: pointer; }
   .dcat { font-weight: 700; padding: 4px 2px; color: #2b6cb0; font-size: 0.95rem; }
+  .r2bar { background: #1a202c; color: #fff; padding: 10px 12px; border-radius: 8px; margin-bottom: 12px; max-width: 720px; font-size: 0.85rem; }
+  .r2top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .r2btn { background: #2f855a; color: #fff; padding: 6px 12px; border-radius: 5px; font-weight: 600; cursor: pointer; display: inline-block; }
+  .r2msg { margin-top: 8px; padding-top: 8px; border-top: 1px solid #2d3748; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .r2code { background: #2d3748; padding: 3px 6px; border-radius: 4px; font-family: monospace; color: #9ae6b4; }
+  .r2copy { background: #3182ce; color: #fff; border: none; border-radius: 4px; padding: 4px 10px; font-weight: 600; cursor: pointer; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #edf2f7; color: #1a202c; padding: 14px; margin: 0; }
   .card { background: #fff; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.12); overflow: hidden; max-width: 720px; }
   .row { display: flex; align-items: center; gap: 12px; padding: 10px; }
