@@ -30,6 +30,7 @@ collections:
       - { label: "Thumbnail", name: "thumbnail", widget: "image", required: false }
       - { label: "Mechanical Summary", name: "descr", widget: "text", required: false }
       - { label: "Car Facts", name: "facts", widget: "list", field: { label: "Fact", name: "fact", widget: "string" } }
+      - { label: "Upload Media to R2", name: "_r2_upload", widget: "r2_uploader", required: false }
       - { label: "Photos Button (R2 Image Paths)", name: "gallery_photos", widget: "list", required: false, field: { label: "R2 Path", name: "path", widget: "string" } }
       - { label: "Dash & Engine Button (R2 Image Paths)", name: "dash_photos", widget: "list", required: false, field: { label: "R2 Path", name: "path", widget: "string" } }
       - label: "Articles & PDF Buttons"

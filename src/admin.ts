@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import CMS from 'decap-cms-app';
 
 const h = React.createElement;
-const OAUTH_URL = "https://workers.dev";
+const OAUTH_URL = ["https:", "", "carpad-oauth.revscarpad.workers.dev"].join("/");
 
 function getGithubToken(): string {
   try {
