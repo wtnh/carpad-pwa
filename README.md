@@ -7,12 +7,13 @@ Revs CarPad is a self-contained, offline-capable Progressive Web App (PWA) built
 ## 1. High-Level Architecture (How It All Hangs Together)
 
 ```text
-+-------------------------------------------------------------------+
++--------------------------------------------------------------------------------------+
 
-|                     USER / TABLET BROWSER                         |
-|  - Public App:  https://carpad-pwa.revscarpad.workers.dev         |
-|  - Web Editor:  https://workers.dev  |
-+---------------------------------+---------------------------------+
+|                     USER / TABLET BROWSER                                            |
+|  - Public App:  https://carpad-pwa.revscarpad.workers.dev                            |
+|  - Web Editor:  https://carpad-pwa.revscarpad.workers.dev/admin/#/collections/cars)  |
+| (web editor requires a GitHub account added as a collaborator with wtnh - see below  |
++---------------------------------+----------------------------------------------------+
                                   |
                                   v
 +-------------------------------------------------------------------+
