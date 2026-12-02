@@ -1,26 +1,20 @@
 {
-  "id": "81",
-  "slug": "cooper-climax-t-43-1957",
   "title": "Cooper Climax T-43 1957",
   "make": "Cooper",
   "model": "Climax T-43",
   "year": 1957,
   "country": "Great Britain",
-  "gallery": "Revs",
   "station": 10,
   "gallery_seq": 13,
-  "descr": "Serial No. F2-7-57: Four-cylinder in-line engine, twin overhead camshafts, 1960 cc, 180 bhp at 6500 rpm.",
+  "gallery": "Revs",
   "thumbnail": "/thumbs/cooper-climax-t-43-1957.webp",
+  "descr": "Serial No. F2-7-57: Four-cylinder in-line engine, twin overhead camshafts, 1960 cc, 180 bhp at 6500 rpm.",
   "facts": [
     "HEADLINE — This car ushered in the modern mid-engine revolution in open wheel racing.",
     "FACTS — The car was the brainchild of Charles and John Cooper, British tuners and builders of small racers based on motorcycle engine-transmissions. From an improbable win with a private team and a borrowed driver, Cooper would go on to claim the F1 Constructor’s Championship in 1959 and ‘60. By 1962, all F1 cars would be mid-engine.",
     "STORIES — Against all odds, Stirling Moss won the Argentine GP in 1958, proving the design strategy of handling over power. Among his obstacles were: Being underpowered versus the dominant Ferraris and Maseratis, wheels with lug-nuts preventing a fast pit stop, a balky clutch, cording tires, and even getting poked in the eye the day before. (Incidentally, Moss’ usual F1 ride that season was with Vanwall, but they didn’t go to Argentina, freeing Moss up to drive in a one-only for Rob Walker.)",
     "DESIGN & AESTHETICS — The mid-engine design was the first post-War application in open wheel racing (the placement was tried in Ferdinand Porsche designs for Benz in the ‘20s, by Auto Union and Alfa Romeo in the ‘30s, and Harry Miller also had a rear engine Indy car in the ‘30s).",
     "NON-OBVIOUS INSIGHT — The two-liter Climax motor was derived from a portable fire pumper engine, and front and rear suspension with transverse leaf springs was inspired by a Fiat 500."
-  ],
-  "dash_photos": [
-    "cars/cooper-climax-t-43-1957/dash/cooper-climax-t43-engine-900x600-1.jpg",
-    "cars/cooper-climax-t-43-1957/dash/dashboard-layout-page-1.jpeg"
   ],
   "gallery_photos": [
     "cars/cooper-climax-t-43-1957/photos/09.jpg",
@@ -29,7 +23,12 @@
     "cars/cooper-climax-t-43-1957/photos/gpl-1958-aregntine-gp-katie-moss-horace-gould-injured-moss.jpg",
     "cars/cooper-climax-t-43-1957/photos/gpl-1958-argentine-gp-moss-cooper-laurels.jpg",
     "cars/cooper-climax-t-43-1957/photos/gpl1958-argentine-gp-moss-cooper-wins.jpg",
-    "cars/cooper-climax-t-43-1957/photos/oran-park-4-july-002-1.jpg"
+    "cars/cooper-climax-t-43-1957/photos/oran-park-4-july-002-1.jpg",
+    "cars/cooper-climax-t-43-1957/photos/CooperClimaxExposed.jpg"
+  ],
+  "dash_photos": [
+    "cars/cooper-climax-t-43-1957/dash/cooper-climax-t43-engine-900x600-1.jpg",
+    "cars/cooper-climax-t-43-1957/dash/dashboard-layout-page-1.jpeg"
   ],
   "articles": [
     {
@@ -81,5 +80,7 @@
   "links": {
     "revs_website": "https://revsinstitute.org/the-collection/1957-cooper-climax/",
     "visitor_app": "https://revs.stqry.app/3/list/10137/story/103288"
-  }
+  },
+  "slug": "cooper-climax-t-43-1957",
+  "id": "81"
 }
