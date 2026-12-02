@@ -24,40 +24,8 @@ function CarPreview({ entry, getAsset }: any) {
   const [zoom, setZoom] = useState<string | null>(null);
   const [artList, setArtList] = useState<Record<string, any[]> | null>(null);
   const [doc, setDoc] = useState<{ t: string; u: string } | null>(null);
-  const [upStatus, setUpStatus] = useState<string>("");
-  const [uploadedPath, setUploadedPath] = useState<string>("");
 
   const d = entry.get('data').toJS();
-  const slug = entry.get('slug') || "uploads";
-  const folder = getCarFolder(d, slug);
-
-  const handleR2Upload = async (e: any) => {
-    const file: File | undefined = e.target?.files?.[0];
-    if (!file) return;
-    const token = getGithubToken();
-    if (!token) { setUpStatus("Error: Please log in to Decap CMS first."); return; }
-    const cleanName = file.name.trim().normalize("NFKD").replace(/[^a-zA-Z0-9._-]+/g, "-").replace(/-+/g, "-");
-    const targetPath = `${folder}/${cleanName}`;
-    setUpStatus(`Uploading ${cleanName}...`);
-    setUploadedPath("");
-    try {
-      const res = await fetch(`${OAUTH_URL}/upload?path=${encodeURIComponent(targetPath)}`, {
-        method: "POST",
-        headers: {
-          Authorization: `Bearer ${token}`,
-          "Content-Type": file.type || "application/octet-stream",
-        },
-        body: file,
-      });
-      if (!res.ok) throw new Error(await res.text());
-      setUpStatus("Uploaded! Copy path & paste into list:");
-      setUploadedPath(targetPath);
-    } catch (err: any) {
-      setUpStatus(`Upload failed: ${err.message || err}`);
-    } finally {
-      e.target.value = "";
-    }
-  };
   const facts: string[] = d.facts || [];
   const photos: string[] = d.gallery_photos || [];
   const dash: string[] = d.dash_photos || [];
@@ -80,26 +48,7 @@ function CarPreview({ entry, getAsset }: any) {
     setArtList(groups);
   };
 
-  return h('div', null,
-    h('div', { className: 'r2bar' },
-      h('div', { className: 'r2top' },
-        h('span', null, `R2 Folder: ${folder}/`),
-        h('label', { className: 'r2btn' },
-          "⬆ Upload Photo / PDF to R2",
-          h('input', { type: 'file', accept: ".jpg,.jpeg,.png,.webp,.pdf", style: { display: "none" }, onChange: handleR2Upload })
-        )
-      ),
-      upStatus ? h('div', { className: 'r2msg' },
-        h('span', null, upStatus),
-        uploadedPath ? h('code', { className: 'r2code' }, uploadedPath) : null,
-        uploadedPath ? h('button', {
-          type: 'button',
-          className: 'r2copy',
-          onClick: () => { navigator.clipboard?.writeText(uploadedPath); setUpStatus("Copied to clipboard!"); }
-        }, "Copy Path") : null
-      ) : null
-    ),
-    h('div', { className: 'card' },
+  return h('div', { className: 'card' },
     h('div', { className: 'row' },
       thumb ? h('img', { src: thumb, className: 'th' }) : null,
       h('div', { className: 'info' },
@@ -139,7 +88,6 @@ function CarPreview({ entry, getAsset }: any) {
         h('iframe', { src: doc.u, className: 'pframe' })
       ) : null
     )
-  )
   );
 }
 CMS.registerPreviewStyle(`
@@ -216,6 +164,92 @@ function MenuPreview({ entry }: any) {
         )
   );
 }
+
+
+function R2UploaderControl({ entry, forID }: any) {
+  const [status, setStatus] = useState("");
+  const [path, setPath] = useState("");
+  const d = entry?.get("data")?.toJS?.() || {};
+  const slug = entry?.get("slug") || "uploads";
+  const folder = getCarFolder(d, slug);
+
+  const onFile = async (e: any) => {
+    const file: File | undefined = e.target?.files?.[0];
+    if (!file) return;
+    const token = getGithubToken();
+    if (!token) { setStatus("Please log in to Decap CMS first."); return; }
+    const cleanName = file.name.trim().normalize("NFKD").replace(/[^a-zA-Z0-9._-]+/g, "-").replace(/-+/g, "-");
+    const targetPath = `${folder}/${cleanName}`;
+    setStatus(`Uploading ${cleanName}...`);
+    setPath("");
+    try {
+      const res = await fetch(`${OAUTH_URL}/upload?path=${encodeURIComponent(targetPath)}`, {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${token}`,
+          "Content-Type": file.type || "application/octet-stream",
+        },
+        body: file,
+      });
+      if (!res.ok) throw new Error(await res.text());
+      setStatus("Uploaded! Copy path and paste into a list below:");
+      setPath(targetPath);
+    } catch (err: any) {
+      setStatus(`Upload failed: ${err.message || err}`);
+    } finally {
+      e.target.value = "";
+    }
+  };
+
+  return h("div", {
+    id: forID,
+    style: {
+      background: "#1a202c",
+      color: "#fff",
+      padding: "12px 14px",
+      borderRadius: "6px",
+      fontSize: "13px",
+    }
+  },
+    h("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: "8px", flexWrap: "wrap" } },
+      h("span", { style: { color: "#e2e8f0" } }, `Target R2 Folder: ${folder}/`),
+      h("label", {
+        style: {
+          background: "#2f855a",
+          color: "#fff",
+          padding: "7px 14px",
+          borderRadius: "5px",
+          fontWeight: "600",
+          cursor: "pointer",
+          display: "inline-block"
+        }
+      },
+        "⬆ Upload Photo / PDF to R2",
+        h("input", { type: "file", accept: ".jpg,.jpeg,.png,.webp,.pdf", style: { display: "none" }, onChange: onFile })
+      )
+    ),
+    status ? h("div", {
+      style: {
+        marginTop: "10px",
+        paddingTop: "8px",
+        borderTop: "1px solid #2d3748",
+        display: "flex",
+        alignItems: "center",
+        gap: "8px",
+        flexWrap: "wrap"
+      }
+    },
+      h("span", null, status),
+      path ? h("code", { style: { background: "#2d3748", padding: "3px 6px", borderRadius: "4px", color: "#9ae6b4" } }, path) : null,
+      path ? h("button", {
+        type: "button",
+        onClick: () => { navigator.clipboard?.writeText(path); setStatus("Copied to clipboard!"); },
+        style: { background: "#3182ce", color: "#fff", border: "none", borderRadius: "4px", padding: "4px 10px", fontWeight: "600", cursor: "pointer" }
+      }, "Copy Path") : null
+    ) : null
+  );
+}
+CMS.registerWidget("r2_uploader", R2UploaderControl);
 
 CMS.registerPreviewTemplate('cars', CarPreview);
 CMS.registerPreviewTemplate('aux_menu', MenuPreview);
