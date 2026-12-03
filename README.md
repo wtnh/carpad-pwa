@@ -116,3 +116,31 @@ git push origin main
 ### E. Rotating Access or Inviting Future Collaborators
 * **Revoke/Rotate Volunteer Link:** Edit `ACCESS_TOKEN` under **Cloudflare → `carpad-pwa` → Settings → Variables and Secrets** to a new passphrase. All existing cookies immediately stop working until users open the new `?key=` link.
 * **Add Another Content Editor (When Ready):** In GitHub (`wtnh/carpad-pwa`), go to **Settings → Collaborators → Add people** and enter their GitHub username.
+
+### F. Deploying to Older Android Tablets (Android 5.1.1 / Legacy Devices)
+
+Older Android devices (e.g., Samsung Galaxy Tab A6 running Android 5.1.1) lack modern Let's Encrypt root CAs (such as **ISRG Root YE** / **ISRG Root X2**) in their system trust stores, causing Chrome to display `NET::ERR_CERT_AUTHORITY_INVALID` and drop the 400-day `carpad_auth` cookie.
+
+Follow these steps to manually trust the Let's Encrypt root CA on legacy tablets:
+
+1. **Download the Root Certificate:**
+   * Go to [Let's Encrypt Certificates](https://letsencrypt.org/certificates/).
+   * Under **ISRG Root YE**, download the **pem** (or **der**) file under *Certificate details (self-signed)*.
+
+2. **Transfer to Tablet via ADB:**
+   * Connect the tablet to your Mac via USB and enable **USB Debugging** in Developer Options.
+   * Open Terminal and push the certificate to the tablet's Downloads folder:
+     ```bash
+     adb push /path/to/isrg-root-ye.pem /sdcard/Download/
+     ```
+
+3. **Install Credentials in Android Settings:**
+   * On the tablet, open **Settings** → **Lock screen and security** → **Other security settings**.
+   * Tap **Install from device storage** and select the `.pem` file from `Download`.
+   * Set **Credential Use** to **VPN and apps**, name the certificate (e.g., `ISRG Root YE`), and confirm (set a screen lock PIN if prompted).
+   * Verify it appears under **View security certificates** → **User** tab.
+
+4. **Verify Access:**
+   * Force-close and reopen Chrome.
+   * Navigate to your invite link: `https://carpad-pwa.revscarpad.workers.dev/?key=<YOUR_SECRET_KEY>`.
+   * Confirm HTTPS renders trusted (no red warning) and the `carpad_auth` cookie saves properly across reloads.
