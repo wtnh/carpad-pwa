@@ -1,16 +1,14 @@
 {
-  "id": "70",
-  "slug": "cunningham-c-1prototype-1951",
-  "title": "Cunningham C-1Prototype 1951",
+  "title": "Cunningham C-1 Prototype 1951",
   "make": "Cunningham",
   "model": "C-1 Prototype",
   "year": 1951,
   "country": "United States",
-  "gallery": "Vitesse",
   "station": 8,
   "gallery_seq": 33,
-  "descr": "Serial No. 5101: Cadillac eight-cylinder, 90 degree vee engine, overhead valves, 331 cubic inches, 220 hp.",
+  "gallery": "Vitesse",
   "thumbnail": "/thumbs/cunningham-c-1prototype-1951.webp",
+  "descr": "Serial No. 5101: Cadillac eight-cylinder, 90 degree vee engine, overhead valves, 331 cubic inches, 220 hp.",
   "facts": [
     "HEADLINE — The start of Briggs Cunningham’s effort to build his own race cars.",
     "FACTS — Something of a “hot rod” with an assortment of suspension and other parts pulled from various cars - a modified 331 cu-in. Cadillac V8, and an aluminum body on a massive tube steel frame, Ford-based coil spring front suspension, Oldsmobile rear springs, de Dion rear axle, Cadillac brakes, Borrani wire wheels, windshield from an unknown donor.",
@@ -18,16 +16,16 @@
     "DESIGN/AESTHETICS — Designed by Bob Blake, it’s body is reminiscent of the Ferrari Barchetta and AC Bristol, and hints at two-seat V8 powered American sports cars to come, such as the early Corvette and Cobra.",
     "INSIGHT — Built at the former Frick-Tappet machine shop in West Palm Beach, which became BSC’s base of operations."
   ],
-  "dash_photos": [
-    "cars/cunningham-c-1prototype-1951/dash/dashboard-controls-page-30.png",
-    "cars/cunningham-c-1prototype-1951/dash/hoods-off-training-6-15-revised-page-9.jpeg",
-    "cars/cunningham-c-1prototype-1951/dash/revs-open-hoods-bullet-points-page-20.jpeg"
-  ],
   "gallery_photos": [
     "cars/cunningham-c-1prototype-1951/photos/c2r-1951.jpg",
     "cars/cunningham-c-1prototype-1951/photos/pic-oct-1951-3.jpg",
     "cars/cunningham-c-1prototype-1951/photos/pic-oct-1951-5.jpg",
     "cars/cunningham-c-1prototype-1951/photos/cunninghamc1.jpg"
+  ],
+  "dash_photos": [
+    "cars/cunningham-c-1prototype-1951/dash/dashboard-controls-page-30.png",
+    "cars/cunningham-c-1prototype-1951/dash/hoods-off-training-6-15-revised-page-9.jpeg",
+    "cars/cunningham-c-1prototype-1951/dash/revs-open-hoods-bullet-points-page-20.jpeg"
   ],
   "articles": [
     {
@@ -64,5 +62,7 @@
   "links": {
     "revs_website": "https://revsinstitute.org/the-collection/1951-cunningham-c-1/",
     "visitor_app": "https://revs.stqry.app/3/list/10137/story/103338"
-  }
+  },
+  "slug": "cunningham-c-1prototype-1951",
+  "id": "70"
 }
