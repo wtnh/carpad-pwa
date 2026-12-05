@@ -1,0 +1,20 @@
+{
+  "title": "Active Matter - Citroen",
+  "make": "Citroen",
+  "model": "DS-19",
+  "year": 1956,
+  "station": 4,
+  "gallery_seq": 1,
+  "gallery": "Active Matter",
+  "thumbnail": "/thumbs/active-matter-citroen.webp",
+  "facts": [
+    "The Active Matter Lab is a flexible, working space where we can share more about what goes on behind the scenes to keep Active Matter operational. We plan to install many types of cars and feature many types of skills in this space over the years."
+  ],
+  "articles": [
+    {
+      "category": "General",
+      "path": "cars/uploads/Draft_Training_AML.pdf",
+      "title": "Training"
+    }
+  ]
+}
