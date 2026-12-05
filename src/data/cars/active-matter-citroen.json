@@ -8,6 +8,14 @@
   "gallery_seq": 1,
   "gallery": "Active Matter",
   "thumbnail": "/thumbs/active-matter-citroen.webp",
+  "facts": [
+    "The Active Matter Lab is a flexible, working space where we can share more about what goes on behind the scenes to keep Active Matter operational. We plan to install many types of cars and feature many types of skills in this space over the years.",
+    "This current installation is called, “Meet Tortilla: an archaeological automobile.” “Tortilla” is the nickname for this 1956 Citroën DS 19, one of the earliest chassis to enter the US in early 1957.",
+    "The Big Idea: A car is an archaeological site, just like any other place of past human activity.",
+    "While the DS 19 was forward-thinking in engineering and design, this is not why Tortilla is an archaeological automobile. Rather, it sat undisturbed in a family garage 1960-2010, preserving clues in its materiality (archaeology). Additionally, there is a robust written record (history) which we can use to validate our archaeological findings. These include records from the family that bought the car c. 1958, and records from the subsequent owner who commissioned a sympathetic mechanical restoration of the car c. 2011-2014.",
+    "Research is a crucial part of how we keep Active Matter on the road.",
+    "New technologies that assist us include forensic paint analysis (for archaeological investigation) and 3D printing (for making rapid prototypes of replacement parts before we produce it in the final material)."
+  ],
   "articles": [
     {
       "category": "General",
