@@ -1,0 +1,18 @@
+{
+  "title": "Active Matter - Citroen",
+  "make": "Citroen",
+  "model": "DS-19",
+  "year": 1956,
+  "country": "France",
+  "station": 4,
+  "gallery_seq": 1,
+  "gallery": "Active Matter",
+  "thumbnail": "/thumbs/active-matter-citroen.webp",
+  "articles": [
+    {
+      "category": "General",
+      "path": "cars/uploads/Draft_Training_AML.pdf",
+      "title": "Draft Training Guide"
+    }
+  ]
+}
