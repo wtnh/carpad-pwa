@@ -17,6 +17,8 @@ const pdfZoom = ref(1);
 const refCats = Object.fromEntries((menuData.categories || []).map(c => [c.name, c.items]));
 const extLinks = menuData.external_links || [];
 
+const getSlug = (c: CarRecord) => c.slug || c.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+
 const list = computed(() => {
   const s = q.value.toLowerCase().trim();
   const f = s ? cars.filter(c =>
@@ -34,10 +36,10 @@ const list = computed(() => {
 
 const jump = (st: number) => {
   sort.value = 'station-asc'; q.value = '';
-  requestAnimationFrame(() =>
-    document.getElementById(`c-${list.value.find(c => c.station === st)?.slug}`)
-      ?.scrollIntoView({ behavior: 'smooth' })
-  );
+  requestAnimationFrame(() => {
+    const car = list.value.find(c => c.station === st);
+    if (car) document.getElementById(`c-${getSlug(car)}`)?.scrollIntoView({ behavior: 'smooth' });
+  });
 };
 const showGal = (t: string, p: string[]) => {
   gal.value = { t, u: p.map(x => `${R2}/${x}`) };
@@ -58,10 +60,10 @@ const showDoc = (t: string, p: string) => {
 };
 
 const openArticles = (car: CarRecord) => {
-  if (car.articles.length === 1) { showDoc(car.articles[0].title, car.articles[0].path); return; }
+  if (car.articles?.length === 1) { showDoc(car.articles[0].title, car.articles[0].path); return; }
   const groups: Record<string, CarArticle[]> = {};
-  for (const a of car.articles) (groups[a.category || 'General'] ||= []).push(a);
-  docList.value = { t: `${car.title} — Articles (${car.articles.length})`, groups };
+  for (const a of car.articles || []) (groups[a.category || 'General'] ||= []).push(a);
+  docList.value = { t: `${car.title} — Articles (${car.articles?.length || 0})`, groups };
 };
 </script>
 
@@ -103,27 +105,27 @@ const openArticles = (car: CarRecord) => {
       </aside>
     </div>
     <main class="list">
-      <article v-for="c in list" :key="c.slug" :id="`c-${c.slug}`" class="card" :class="{ open: open===c.slug }">
-        <div class="row" @click="open=open===c.slug?null:c.slug">
+      <article v-for="c in list" :key="getSlug(c)" :id="`c-${getSlug(c)}`" class="card" :class="{ open: open===getSlug(c) }">
+        <div class="row" @click="open=open===getSlug(c)?null:getSlug(c)">
           <img :src="c.thumbnail?.replace(/^\//, '')" class="th"/>
           <div class="info">
             <h3>{{ c.title }}</h3>
             <small>{{ c.station===11?'SHOP':`Station ${c.station}` }}<span v-if="c.gallery"> • {{ c.gallery }}</span></small>
             <small v-if="c.country" class="ctry">{{ c.country }}</small>
           </div>
-          <span class="chev" :class="{ rot: open===c.slug }">
+          <span class="chev" :class="{ rot: open===getSlug(c) }">
             <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
           </span>
         </div>
-        <div v-if="open===c.slug" class="det">
+        <div v-if="open===getSlug(c)" class="det">
           <p v-if="c.descr" class="dsc">{{ c.descr }}</p>
           <ul><li v-for="(f,i) in c.facts" :key="i">{{ f }}</li></ul>
           <div class="btns">
-            <button v-if="c.gallery_photos.length" @click="showGal(c.title,c.gallery_photos)">Photos ({{ c.gallery_photos.length }})</button>
-            <button v-if="c.dash_photos.length" @click="showGal(c.title,c.dash_photos)">Dash/Engine ({{ c.dash_photos.length }})</button>
-            <button v-if="c.articles.length" @click="openArticles(c)" class="doc">Articles & Docs ({{ c.articles.length }})</button>
-            <a v-if="c.links.revs_website" :href="c.links.revs_website" target="_blank">Revs Web ↗</a>
-            <a v-if="c.links.visitor_app" :href="c.links.visitor_app" target="_blank">Visitor App ↗</a>
+            <button v-if="c.gallery_photos?.length" @click="showGal(c.title,c.gallery_photos)">Photos ({{ c.gallery_photos.length }})</button>
+            <button v-if="c.dash_photos?.length" @click="showGal(c.title,c.dash_photos)">Dash/Engine ({{ c.dash_photos.length }})</button>
+            <button v-if="c.articles?.length" @click="openArticles(c)" class="doc">Articles & Docs ({{ c.articles.length }})</button>
+            <a v-if="c.links?.revs_website" :href="c.links.revs_website" target="_blank">Revs Web ↗</a>
+            <a v-if="c.links?.visitor_app" :href="c.links.visitor_app" target="_blank">Visitor App ↗</a>
           </div>
         </div>
       </article>
