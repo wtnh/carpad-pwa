@@ -17,12 +17,8 @@
     "Research is a crucial part of how we keep Active Matter on the road.",
     "New technologies that assist us include forensic paint analysis (for archaeological investigation) and 3D printing (for making rapid prototypes of replacement parts before we produce it in the final material)."
   ],
-  "gallery_photos": [
-    "cars/uploads/Cooper-Climax-T43-overhead-body-off.webp"
-  ],
-  "dash_photos": [
-    "cars/uploads/Cooper-Climax-T43-overhead-body-off.webp"
-  ],
+  "gallery_photos": [],
+  "dash_photos": [],
   "articles": [
     {
       "category": "General",
