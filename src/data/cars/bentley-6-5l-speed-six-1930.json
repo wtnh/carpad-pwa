@@ -1,26 +1,20 @@
 {
-  "id": "108",
-  "slug": "bentley-6-5l-speed-six-1930",
   "title": "Bentley 6.5L Speed Six 1930",
   "make": "Bentley",
   "model": "6 1/2 Litre Speed 6",
   "year": 1930,
   "country": "Great Britain",
-  "gallery": "Vitesse",
   "station": 6,
   "gallery_seq": 19,
-  "descr": "Serial No. HM2856: Six-cylinder in-line engine, single port block, single overhead camshaft, four valves per cylinder, 6597 cc (402.5 cubic inches), 180 hp at 3500 rpm.",
+  "gallery": "Vitesse",
   "thumbnail": "/thumbs/bentley-6-5l-speed-six-1930.webp",
+  "descr": "Serial No. HM2856: Six-cylinder in-line engine, single port block, single overhead camshaft, four valves per cylinder, 6597 cc (402.5 cubic inches), 180 hp at 3500 rpm.",
   "facts": [
     "HEADLINE — A great example of W.O. Bentley’s philosophy of “build a bigger motor to go faster”.",
     "FACTS — Racing versions of the Speed Six were capable of top speeds of 125 mph, thanks to a motor developed by Harry Weslake.",
     "STORIES — Speed Sixes won Le Mans in 1929 and 1930, on the heels of two earlier wins, cementing Bentley as the car to beat in the 20s.",
     "DESIGN/AESTHETICS — Rexene (a type of chemically-derived oil-cloth “skin”) was used over much of the wood-framed body, to give more flexibility and lightness, and to help “quiet” the frame. (Process has recently been renewed with restored equipment, and this car received new skin from it.)",
     "INSIGHT — This race version was ordered by British female racer Jill Scott, in the mold of the Le Mans winners. It was a four-seater with a top, due to rules at the time for larger engine size; this was one of four race versions built with a longer 134” (11’2”) frame (of 182 total Speed Sixes built 1928-30)."
-  ],
-  "dash_photos": [
-    "cars/bentley-6-5l-speed-six-1930/dash/20141025-154921597-ios.jpg",
-    "cars/bentley-6-5l-speed-six-1930/dash/dashboard-controls-page-13.png"
   ],
   "gallery_photos": [
     "cars/bentley-6-5l-speed-six-1930/photos/1947-gransden-lodge-event.jpg",
@@ -29,6 +23,10 @@
     "cars/bentley-6-5l-speed-six-1930/photos/imgp0102.jpg",
     "cars/bentley-6-5l-speed-six-1930/photos/marechal-at-kensington-gardens-london-11-jun-1949.jpg",
     "cars/bentley-6-5l-speed-six-1930/photos/marechal-at-vscc-gransden-lodge-1947.jpg"
+  ],
+  "dash_photos": [
+    "cars/bentley-6-5l-speed-six-1930/dash/20141025-154921597-ios.jpg",
+    "cars/bentley-6-5l-speed-six-1930/dash/dashboard-controls-page-13.png"
   ],
   "articles": [
     {
@@ -45,10 +43,17 @@
       "title": "Training Manual (May 2014)_Page_72",
       "category": "Training Material",
       "path": "cars/bentley-6-5l-speed-six-1930/articles/training-material/training-manual-may-2014-page-72.jpeg"
+    },
+    {
+      "category": "Adoptacar",
+      "title": "Adopt a Car - Lamphear 2026",
+      "path": "cars/bentley-6-5l-speed-six-1930/photos/Bentley-Speed-Six-1930-narrative-Fred-Lamphear-Dec-3-2026.pdf"
     }
   ],
   "links": {
     "revs_website": "https://revsinstitute.org/the-collection/1930-6-12-litre-speed-six/",
     "visitor_app": ""
-  }
+  },
+  "slug": "bentley-6-5l-speed-six-1930",
+  "id": "108"
 }
