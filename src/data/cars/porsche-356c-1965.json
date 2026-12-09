@@ -1,16 +1,14 @@
 {
-  "id": "98",
-  "slug": "porsche-356c-1965",
   "title": "Porsche 356C 1965",
   "make": "Porsche",
   "model": "356C 1600SC Coupe",
   "year": 1965,
   "country": "Germany",
-  "gallery": "Porsche",
-  "station": 11,
+  "station": 2,
   "gallery_seq": 11,
-  "descr": "Serial No. 221877: Flat-four air-cooled pushrod engine, rear-mounted, 1582 cc, 95 hp at 5800 rpm.",
+  "gallery": "Porsche",
   "thumbnail": "/thumbs/porsche-356c-1965.webp",
+  "descr": "Serial No. 221877: Flat-four air-cooled pushrod engine, rear-mounted, 1582 cc, 95 hp at 5800 rpm.",
   "facts": [
     "HEADLINE — The end of an era.",
     "FACTS — This was one of the last 356s produced. It was a custom order with many extras, including a gas-fueled cabin heater and limited-slip differential, and deletions of things like the front badge and radio.",
@@ -18,14 +16,14 @@
     "DESIGN & AESTHETICS — Disc brakes now replaced drum brakes, and the 1600 cc pushrod engine was the highest displacement of the series that started off 30% smaller.",
     "NON-OBVIOUS INSIGHT — The only car in the Miles Collier Collection that’s a “one-owner” (it was Mr. Collier’s high school graduation present)."
   ],
+  "gallery_photos": [
+    "cars/porsche-356c-1965/photos/janis-joplin-s-1965-porsche-356-c-goes-under-the-hammer-get-it-while-you-can-photo-gallery-15.jpg"
+  ],
   "dash_photos": [
     "cars/porsche-356c-1965/dash/dashboard-controls-page-83.png",
     "cars/porsche-356c-1965/dash/hoods-off-training-6-15-revised-page-23.jpeg",
     "cars/porsche-356c-1965/dash/porsche-356-c-engine-900x600.jpg",
     "cars/porsche-356c-1965/dash/revs-open-hoods-bullet-points-page-6.jpeg"
-  ],
-  "gallery_photos": [
-    "cars/porsche-356c-1965/photos/janis-joplin-s-1965-porsche-356-c-goes-under-the-hammer-get-it-while-you-can-photo-gallery-15.jpg"
   ],
   "articles": [
     {
@@ -57,5 +55,7 @@
   "links": {
     "revs_website": "https://revsinstitute.org/the-collection/1965-porsche-356c/",
     "visitor_app": "https://revs.stqry.app/3/list/10137/story/103261"
-  }
+  },
+  "slug": "porsche-356c-1965",
+  "id": "98"
 }
