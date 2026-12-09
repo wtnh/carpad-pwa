@@ -21,7 +21,9 @@
     "cars/uploads/IMG_3213.png",
     "cars/uploads/IMG_3212.png"
   ],
-  "dash_photos": [],
+  "dash_photos": [
+    "cars/uploads/Citroen-Engine-Bay.webp"
+  ],
   "articles": [
     {
       "category": "General",
