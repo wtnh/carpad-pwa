@@ -1,16 +1,14 @@
 {
-  "id": "33",
-  "slug": "sunbeam-super-sport-1929",
   "title": "Sunbeam Super Sport 1929",
   "make": "Sunbeam",
   "model": "Super Sport",
   "year": 1929,
   "country": "Great Britain",
-  "gallery": "Shop",
-  "station": 11,
-  "gallery_seq": 11,
+  "station": 6,
+  "gallery_seq": 2,
+  "gallery": "Vitesse",
+  "thumbnail": "/thumbs/1929-sunbeam-super-sport.webp",
   "descr": "Serial No. 4003 HG Six-cylinder in-line engine, twin overhead camshafts, seven main bearings, dry sump lubrication, 2916 cc, 90 hp at 3800 rpm.",
-  "thumbnail": "/thumbs/sunbeam-super-sport-1929.webp",
   "facts": [
     "HEADLINE — A wolf in sheep’s clothing.",
     "FACTS — This stylish tourer was capable of 90 mph thanks to an exotic race car motor. It was the first use of a double overhead cam engine in a production car. Conceived to challenge Bentley’s dominance, the car’s price tag ($6,750) and complex engineering during the Depression limited the customer pool, so that only 315 were built.",
@@ -18,15 +16,15 @@
     "DESIGN & AESTHETICS — Dry-sump lubrication and non-detachable heads were among applications of racing features in a street car. The car sat long and low for its day, accentuated by cantilevered rear leaf springs. Enhancing the racing aesthetic of the car was the replacement of front wing fenders with cycle fenders that turned with the wheels. This particular car is off having a few inaccuracies addressed.",
     "NON-OBVIOUS INSIGHT — This car’s motor was built in 1926, the chassis in ‘27, assembly was in ‘28, and it wasn’t sold until early 1929."
   ],
-  "dash_photos": [
-    "cars/sunbeam-super-sport-1929/dash/20150611-171032712-ios.jpg",
-    "cars/sunbeam-super-sport-1929/dash/dashboard-controls-page-110.jpg",
-    "cars/sunbeam-super-sport-1929/dash/sunbeam-super-sport-1929-page-1.jpeg"
-  ],
   "gallery_photos": [
     "cars/sunbeam-super-sport-1929/photos/20150602-134701516-ios.jpg",
     "cars/sunbeam-super-sport-1929/photos/campbell1922saltburnnyorkshirewhales.jpg",
     "cars/sunbeam-super-sport-1929/photos/picture-1955by-clive-millar.jpg"
+  ],
+  "dash_photos": [
+    "cars/sunbeam-super-sport-1929/dash/20150611-171032712-ios.jpg",
+    "cars/sunbeam-super-sport-1929/dash/dashboard-controls-page-110.jpg",
+    "cars/sunbeam-super-sport-1929/dash/sunbeam-super-sport-1929-page-1.jpeg"
   ],
   "articles": [
     {
@@ -58,5 +56,7 @@
   "links": {
     "revs_website": "https://revsinstitute.org/the-collection/1929-sunbeam/",
     "visitor_app": ""
-  }
+  },
+  "slug": "sunbeam-super-sport-1929",
+  "id": "33"
 }
