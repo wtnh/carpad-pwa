@@ -1,0 +1,18 @@
+{
+  "title": "1923 Lancia Lambda Torpedo",
+  "make": "Lancia",
+  "year": 1923,
+  "country": "Itally",
+  "station": 6,
+  "gallery_seq": 2,
+  "gallery": "Vitesse",
+  "thumbnail": "/thumbs/1923-lancia-lambda-torpedo.webp",
+  "descr": "Narrow angle (14 degree) V4 engine, two valves per cylinder, single overhead camshaft, 2120 cc, 49 hp at 3250 rpm. Wheelbase: 122 inches; Weight 2690 pounds.",
+  "articles": [
+    {
+      "category": "General",
+      "title": "Lancia Plaque Text",
+      "path": "cars/uploads/1923-Lancia.pdf"
+    }
+  ]
+}
