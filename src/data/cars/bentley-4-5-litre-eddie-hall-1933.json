@@ -1,16 +1,14 @@
 {
-  "id": "111",
-  "slug": "bentley-4-5-litre-eddie-hall-1933",
-  "title": "Bentley 4.5 Litre _Eddie Hall_ 1933",
+  "title": "Bentley 4.5 Litre \"Eddie Hall\" 1933",
   "make": "Bentley",
   "model": "1933 Bentley 4 ¼ Liter Racing Car by Offord",
   "year": 1933,
   "country": "Great Britain",
-  "gallery": "Vitesse",
   "station": 6,
   "gallery_seq": 18,
-  "descr": "Serial No. B35AE: Six-cylinder in-line engine, two valves per cylinder, side-mounted camshaft, 9.0:1 compression, 4257 cc (259.76 cubic inches), 167 hp.",
+  "gallery": "Vitesse",
   "thumbnail": "/thumbs/bentley-4-5-litre-eddie-hall-1933.webp",
+  "descr": "Serial No. B35AE: Six-cylinder in-line engine, two valves per cylinder, side-mounted camshaft, 9.0:1 compression, 4257 cc (259.76 cubic inches), 167 hp.",
   "facts": [
     "HEADLINE — A legendary, and unlikely, Bentley achievement at the 1950 Le Mans.",
     "FACTS — In 1932 Bentley became the sporting image of Rolls-Royce, with traditional Bentley characteristics: robust, durable and powerful.",
@@ -18,14 +16,14 @@
     "DESIGN/AESTHETICS — Original motor was a 3 1/2 liter, replaced by a 4 1/2 liter in 1936. This two-seater Offord body replaced the original four-seat body. At Le Mans, Eddie Hall raced this with a coupe top added and a streamlined grill. [-see photo on wall-]",
     "INSIGHT — At the finish of the 1950 Le Mans, 11th-place finisher Briggs Cunningham bought this car from Eddie Hall."
   ],
+  "gallery_photos": [
+    "cars/bentley-4-5-litre-eddie-hall-1933/photos/eh-bentley.jpg",
+    "cars/bentley-4-5-litre-eddie-hall-1933/photos/eddie-hall-188.jpg"
+  ],
   "dash_photos": [
     "cars/bentley-4-5-litre-eddie-hall-1933/dash/20150623-135959331-ios.jpg",
     "cars/bentley-4-5-litre-eddie-hall-1933/dash/instruction-01.jpeg",
     "cars/bentley-4-5-litre-eddie-hall-1933/dash/instruction.jpeg"
-  ],
-  "gallery_photos": [
-    "cars/bentley-4-5-litre-eddie-hall-1933/photos/eh-bentley.jpg",
-    "cars/bentley-4-5-litre-eddie-hall-1933/photos/eddie-hall-188.jpg"
   ],
   "articles": [
     {
@@ -67,5 +65,7 @@
   "links": {
     "revs_website": "https://revsinstitute.org/the-collection/1933-bentley/",
     "visitor_app": "https://revs.stqry.app/3/list/10137/story/103324"
-  }
+  },
+  "slug": "bentley-4-5-litre-eddie-hall-1933",
+  "id": "111"
 }
