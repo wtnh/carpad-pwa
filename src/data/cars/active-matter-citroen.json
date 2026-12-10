@@ -29,6 +29,21 @@
       "category": "General",
       "path": "cars/uploads/Draft_Training_AML.pdf",
       "title": "Training"
+    },
+    {
+      "category": "General",
+      "title": "Hydraulic Diagram",
+      "path": "cars/uploads/Citroen-DS-19-Hydralic-Circuit-Diagram_compressed.pdf"
+    },
+    {
+      "category": "General",
+      "title": "Technical Specs",
+      "path": "cars/uploads/DS19-review-tech-specs-Motor-1956_compressed.pdf"
+    },
+    {
+      "category": "General",
+      "title": "Gooding Auction Listing",
+      "path": "cars/uploads/DS19-1956-Gooding-auction-listing-2023_compressed.pdf"
     }
   ],
   "slug": "active-matter-citroen",
