@@ -56,7 +56,7 @@ Revs CarPad is a self-contained, offline-capable Progressive Web App (PWA) built
 | `index.html`                        | App entry point with mobile viewport and iOS notch/Dynamic Island safe-area settings. |
 | `src/App.vue`                       | Entire Vue 3 frontend: search/sort header, sticky `Jump to Station` bar, expandable car cards, photo lightbox, PDF modal, and Auxiliary Menu                                         drawer. |
 | `src/types.ts`                      | TypeScript interfaces defining the structure of each car record and menu item. |
-| `src/data/cars/*.json`              | **152 individual JSON files** (one per vehicle). Edited automatically by Decap CMS or directly on your Mac. |
+| `src/data/cars/*.json`              | **152 individual JSON files** (one per vehicle + engines). Edited automatically by Decap CMS or directly on your Mac. |
 | `src/data/menu.json`                | Controls the folders, PDFs, and external links (including the Tally feedback form) inside the top-left `☰` drawer. |
 | `public/thumbs/*.webp`              | Small pre-cached card thumbnails bundled directly into the PWA for instant offline scrolling. |
 | `admin/index.html` & `src/admin.ts` | Entry point and custom live-preview templates for Decap CMS (`/admin/index.html`). |
