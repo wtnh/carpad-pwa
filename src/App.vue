@@ -1,11 +1,10 @@
 <script setup lang="ts">
 import { ref, computed, nextTick, watch } from 'vue';
-// @ts-ignore
-import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.js';
+import * as pdfjsLib from 'pdfjs-dist';
 import type { CarRecord, CarArticle } from './types';
 import menuData from './data/menu.json';
 
-pdfjsLib.GlobalWorkerOptions.workerSrc = '/pdf.worker.min.js';
+(pdfjsLib as any).GlobalWorkerOptions.workerSrc = '/pdf.worker.min.js';
 
 const mods = import.meta.glob('./data/cars/*.json', { eager: true });
 const cars: CarRecord[] = Object.values(mods).map((m: any) => m.default || m);
@@ -88,7 +87,7 @@ const renderIosPdf = async (url: string) => {
   host.innerHTML = '';
 
   try {
-    const loadingTask = pdfjsLib.getDocument(url);
+    const loadingTask = (pdfjsLib as any).getDocument(url);
     const pdf = await loadingTask.promise;
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
