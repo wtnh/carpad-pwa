@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, computed } from 'vue';
+import { ref, computed, nextTick, watch } from 'vue';
 import type { CarRecord, CarArticle } from './types';
 import menuData from './data/menu.json';
 
@@ -13,6 +13,9 @@ const gal = ref<{t:string,u:string[]}|null>(null), zIdx = ref<number|null>(null)
 const docList = ref<{t:string,groups:Record<string,CarArticle[]>}|null>(null);
 const doc = ref<{t:string,u:string}|null>(null);
 const pdfZoom = ref(1);
+const pdfPagesEl = ref<HTMLElement | null>(null);
+const pdfLoading = ref(false);
+const pdfError = ref('');
 
 const refCats = Object.fromEntries((menuData.categories || []).map(c => [c.name, c.items]));
 const extLinks = menuData.external_links || [];
@@ -51,13 +54,79 @@ const step = (d: number) => {
 };
 
 const isAndroid = /Android/i.test(navigator.userAgent);
+const isIOS = /iPad|iPhone|iPod/i.test(navigator.userAgent);
+
 const showDoc = (t: string, p: string) => {
   if (/\.(jpg|jpeg|png|webp|gif)$/i.test(p)) { showGal(t, [p]); return; }
   const url = `${R2}/${p}`;
   if (isAndroid) { window.open(url, "_blank", "noopener"); return; }
   pdfZoom.value = 1;
+  pdfError.value = '';
   doc.value = { t, u: url };
 };
+
+const closeDoc = () => {
+  doc.value = null;
+  pdfError.value = '';
+  pdfLoading.value = false;
+  if (pdfPagesEl.value) pdfPagesEl.value.innerHTML = '';
+};
+
+const renderIosPdf = async (url: string) => {
+  pdfLoading.value = true;
+  pdfError.value = '';
+  await nextTick();
+  const host = pdfPagesEl.value;
+  if (!host) {
+    pdfLoading.value = false;
+    return;
+  }
+  host.innerHTML = '';
+
+  try {
+    const pdfjsLib = await import('pdfjs-dist');
+    pdfjsLib.GlobalWorkerOptions.workerSrc = new URL(
+      'pdfjs-dist/build/pdf.worker.min.js',
+      import.meta.url
+    ).toString();
+
+    const loadingTask = pdfjsLib.getDocument(url);
+    const pdf = await loadingTask.promise;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+    for (let pageNum = 1; pageNum <= pdf.numPages; pageNum++) {
+      const page = await pdf.getPage(pageNum);
+      const viewport = page.getViewport({ scale: 1 });
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.floor(viewport.width * dpr);
+      canvas.height = Math.floor(viewport.height * dpr);
+      canvas.style.width = '100%';
+      canvas.style.height = 'auto';
+      canvas.style.display = 'block';
+      canvas.style.marginBottom = '10px';
+
+      const ctx = canvas.getContext('2d');
+      if (ctx) {
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        await page.render({ canvasContext: ctx, viewport }).promise;
+      }
+      host.appendChild(canvas);
+    }
+  } catch {
+    pdfError.value = 'Could not display PDF inline on this device.';
+  } finally {
+    pdfLoading.value = false;
+  }
+};
+
+watch(
+  () => doc.value?.u,
+  (url) => {
+    if (url && isIOS) {
+      void renderIosPdf(url);
+    }
+  }
+);
 
 const openArticles = (car: CarRecord) => {
   if (car.articles?.length === 1) { showDoc(car.articles[0].title, car.articles[0].path); return; }
@@ -160,7 +229,7 @@ const openArticles = (car: CarRecord) => {
         </div>
       </div>
     </div>
-    <div v-if="doc" class="mod" @click.self="doc=null">
+    <div v-if="doc" class="mod" @click.self="closeDoc">
       <div class="mbox full">
         <div class="mhead">
           <b class="mtitle">{{ doc.t }}</b>
@@ -168,11 +237,27 @@ const openArticles = (car: CarRecord) => {
             <button @click="pdfZoom=Math.max(0.75,+(pdfZoom-0.25).toFixed(2))" class="zb">−</button>
             <button @click="pdfZoom=1" class="zb">{{ Math.round(pdfZoom*100) }}%</button>
             <button @click="pdfZoom=Math.min(3,+(pdfZoom+0.25).toFixed(2))" class="zb">+</button>
-            <button @click="doc=null">✕ Close</button>
+            <button @click="closeDoc">✕ Close</button>
           </div>
         </div>
         <div class="dscroll">
-          <iframe :src="doc.u" class="dframe" :style="{ width: `${100/pdfZoom}%`, height: `${100/pdfZoom}%`, transform: `scale(${pdfZoom})`, transformOrigin: '0 0' }"></iframe>
+          <template v-if="isIOS">
+            <p v-if="pdfLoading" style="padding:12px;color:#1a202c">Loading PDF…</p>
+            <p v-else-if="pdfError" style="padding:12px;color:#b91c1c">
+              {{ pdfError }} <a :href="doc.u" target="_blank" rel="noopener">Open in browser</a>
+            </p>
+            <div
+              ref="pdfPagesEl"
+              style="padding:10px"
+              :style="{ transform: `scale(${pdfZoom})`, transformOrigin: '0 0' }"
+            ></div>
+          </template>
+          <iframe
+            v-else
+            :src="doc.u"
+            class="dframe"
+            :style="{ width: `${100/pdfZoom}%`, height: `${100/pdfZoom}%`, transform: `scale(${pdfZoom})`, transformOrigin: '0 0' }"
+          ></iframe>
         </div>
       </div>
     </div>
