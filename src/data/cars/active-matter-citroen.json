@@ -46,6 +46,9 @@
       "path": "cars/uploads/DS19-1956-Gooding-auction-listing-2023_compressed.pdf"
     }
   ],
+  "links": {
+    "revs_website": "https://revsinstitute.org/blog/new-active-matter-lab-dissects-history-of-a-well-loved-citroen-ds19"
+  },
   "slug": "active-matter-citroen",
   "id": 999
 }
